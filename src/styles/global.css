@@ -1152,7 +1152,7 @@ footer p a:hover { color: var(--text); }
 
 /* ── Nordic Chess Festival banner (partner) ── */
 .ncf-banner{--ncf-white:#f0ede8;--ncf-ice:#7ec8e3;--ncf-ice-bright:#a8dced;--ncf-muted:#b0b0b0;--ncf-line:rgba(255,255,255,.09);
-position:relative;display:flex;align-items:stretch;justify-content:space-between;gap:24px;min-height:120px;margin:16px 0 20px;border:1px solid var(--ncf-line);border-radius:4px;overflow:hidden;
+position:relative;display:flex;align-items:stretch;justify-content:space-between;gap:24px;min-height:120px;margin:0;border:1px solid var(--ncf-line);border-radius:4px;overflow:hidden;
 background:radial-gradient(120% 160% at 0% 0%,#15181b 0%,#0a0a0a 60%);color:var(--ncf-white);font-family:'DM Sans',system-ui,sans-serif;text-decoration:none}
 .ncf-banner *{box-sizing:border-box}
 .ncf-body{display:flex;flex-direction:column;justify-content:center;gap:6px;padding:16px 0 16px 28px;min-width:0}
@@ -1166,10 +1166,15 @@ background:radial-gradient(120% 160% at 0% 0%,#15181b 0%,#0a0a0a 60%);color:var(
 .ncf-face{position:relative;width:120px;overflow:hidden;background:#111}
 .ncf-face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ncf-face::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(10,10,10,.35))}
-@media(max-width:760px){.ncf-banner{flex-direction:column-reverse;gap:0;min-height:0;margin:10px 0 12px}
+@media(max-width:760px){.ncf-wrap{margin:10px 0 12px}.ncf-banner{flex-direction:column-reverse;gap:0;min-height:0}
 .ncf-body{padding:14px 16px 16px;gap:5px}.ncf-title{font-size:23px}
 .ncf-meta{font-size:clamp(8px,2.75vw,11px);letter-spacing:.1em}.ncf-tag{display:none}.ncf-cta{margin-top:4px}
 .ncf-faces{width:100%}.ncf-face{flex:1;width:auto;height:76px}}
+.ncf-wrap{position:relative;margin:16px 0 20px}
+@media(max-width:760px){.ncf-wrap{margin:10px 0 12px}}
+.ncf-close{position:absolute;top:5px;left:5px;z-index:2;width:18px;height:18px;padding:0;border:0;border-radius:50%;background:rgba(10,10,10,.65);color:#b0b0b0;font:inherit;font-size:13px;line-height:18px;text-align:center;cursor:pointer}
+.ncf-close:hover{color:#f0ede8;background:rgba(10,10,10,.9)}
+.ncf-hidden .ncf-wrap,.ncf-hidden .ncf-slot{display:none}
 /* Reserves the banner's height while the script fills the slot, so nothing jumps. */
 .ncf-slot{display:flow-root;min-height:178px}
 @media(max-width:760px){.ncf-slot{min-height:201px}}

@@ -3,7 +3,7 @@
 // src/lib/ncfBanner.ts, styles scoped to .ncf-banner in global.css, photos in
 // public/ncf-banner/).
 //
-// Rendered into the page by default. With `client`, the page only carries an
+// Rendered into the page by default (the "x" hides it sitewide for a week). With `client`, the page only carries an
 // empty slot that a small shared script fills in: used on the ~60k tournament
 // pages, where repeating the markup would add around 90 MB to the site.
 import { bannerHTML } from '../lib/ncfBanner.ts';
@@ -16,9 +16,17 @@ const { lang = 'en', client = false } = Astro.props;
 {client
   ? <div class="ncf-slot" data-lang={lang}></div>
   : <Fragment set:html={bannerHTML(lang)} />}
-{client && <script>
+<script>
   import { bannerHTML } from '../lib/ncfBanner.ts';
+  // Tournament pages: fill the slot (unless the banner is hidden).
   document.querySelectorAll<HTMLElement>('.ncf-slot').forEach((el) => {
     el.innerHTML = bannerHTML(el.dataset.lang || 'en');
   });
-</script>}
+  // The close button hides the banner on every page for a week. Layouts/Base.astro
+  // checks the same key before the page paints, so it doesn't flash back in.
+  document.addEventListener('click', (e) => {
+    if (!(e.target as Element).closest('.ncf-close')) return;
+    try { localStorage.setItem('ctc-ncf-hidden-until', String(Date.now() + 7 * 24 * 60 * 60 * 1000)); } catch (err) {}
+    document.documentElement.classList.add('ncf-hidden');
+  });
+</script>

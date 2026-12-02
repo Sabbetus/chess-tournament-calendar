@@ -74,6 +74,13 @@ const pawnIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"
     "url": "https://chesstournamentcalendar.com"
   })} />
 
+  <!-- Festival banner hidden by the visitor (a week): marked before first paint so it never flashes. -->
+  <script is:inline>
+    try {
+      if (Number(localStorage.getItem('ctc-ncf-hidden-until')) > Date.now()) document.documentElement.classList.add('ncf-hidden');
+    } catch (e) {}
+  </script>
+
   <!-- Auto-redirect to preferred language, from any page. Runs everywhere
        (not just English pages) because a visitor can land directly on a
        mismatched-locale page — e.g. Google ranking and serving our Spanish
