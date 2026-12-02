@@ -68,6 +68,14 @@ for (const p of pages) {
 check(/data-tooltip|hover-tooltip/.test(read('index.html')), 'homepage has the tooltip element');
 check(/id="tournament-list"/.test(read('index.html')), 'homepage has the tournament list');
 
+// The Nordic Chess Festival banner is on every page type: rendered into the
+// page, or (tournament pages) as the slot a shared script fills.
+for (const p of ['index.html', 'fi/index.html', 'country/finland/index.html', 'continent/europe/index.html', 'about/index.html', 'privacy/index.html', 'contact/index.html']) {
+  check(/class="ncf-banner"/.test(read(p)), `${p}: has the festival banner`);
+}
+const slotSlug = sample[0].slug;
+check(/class="ncf-slot"/.test(read(`tournament/${slotSlug}/index.html`)), 'tournament page has the banner slot');
+
 // Data feeds are valid and non-trivial.
 check(json(join(dist, 'data/tournaments.json')).length >= live.length * 0.9, 'tournaments.json shipped');
 check(existsSync(join(dist, 'llms.txt')) && existsSync(join(dist, 'robots.txt')), 'llms.txt and robots.txt shipped');

@@ -1,0 +1,68 @@
+// Nordic Chess Festival partner banner: copy per language (from the banner
+// package) and the one markup template, used both when a page is rendered at
+// build time and by the script that fills the banner slot on tournament pages.
+const COPY: Record<string, { href: string; meta: string; tag: string; tagEm: string; cta: string }> = {
+  "en": {
+    "href": "https://nordicchess.fi/?utm_source=chesstournamentcalendar.com&utm_medium=banner&utm_campaign=festival-2027",
+    "meta": "9-round open in Finland · June 2027",
+    "tag": "Grandmasters, content creators",
+    "tagEm": "and you, across the board",
+    "cta": "Learn more & register →"
+  },
+  "fi": {
+    "href": "https://nordicchess.fi/fi/?utm_source=chesstournamentcalendar.com&utm_medium=banner&utm_campaign=festival-2027",
+    "meta": "9 kierroksen avoin turnaus · kesäkuu 2027",
+    "tag": "Suurmestareita, sisällöntuottajia",
+    "tagEm": "ja sinä, laudan toisella puolella",
+    "cta": "Lue lisää ja ilmoittaudu →"
+  },
+  "es": {
+    "href": "https://nordicchess.fi/?utm_source=chesstournamentcalendar.com&utm_medium=banner&utm_campaign=festival-2027",
+    "meta": "Open de 9 rondas en Finlandia · junio 2027",
+    "tag": "Grandes maestros, creadores de contenido",
+    "tagEm": "y tú, al otro lado del tablero",
+    "cta": "Más información e inscripción →"
+  },
+  "pt": {
+    "href": "https://nordicchess.fi/?utm_source=chesstournamentcalendar.com&utm_medium=banner&utm_campaign=festival-2027",
+    "meta": "Open de 9 rondas na Finlândia · junho de 2027",
+    "tag": "Grandes mestres, criadores de conteúdo",
+    "tagEm": "e você, do outro lado do tabuleiro",
+    "cta": "Saiba mais e inscreva-se →"
+  },
+  "de": {
+    "href": "https://nordicchess.fi/?utm_source=chesstournamentcalendar.com&utm_medium=banner&utm_campaign=festival-2027",
+    "meta": "9-Runden-Open in Finnland · Juni 2027",
+    "tag": "Großmeister, Content Creator",
+    "tagEm": "und du, am anderen Brett",
+    "cta": "Mehr erfahren und anmelden →"
+  },
+  "cs": {
+    "href": "https://nordicchess.fi/?utm_source=chesstournamentcalendar.com&utm_medium=banner&utm_campaign=festival-2027",
+    "meta": "Open na 9 kol ve Finsku · červen 2027",
+    "tag": "Velmistři, tvůrci obsahu",
+    "tagEm": "a vy, naproti u šachovnice",
+    "cta": "Více informací a registrace →"
+  }
+};
+
+const FACES: [string, string][] = [
+  ['nigel-short', 'Nigel Short'],
+  ['eric-rosen', 'Eric Rosen'],
+  ['bodhana-sivanandan', 'Bodhana Sivanandan'],
+  ['alexandra-prado', 'Alexandra Prado'],
+];
+
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+
+export function bannerHTML(lang: string): string {
+  const c = COPY[lang] ?? COPY.en;
+  const faces = FACES.map(([file, name]) =>
+    `<span class="ncf-face"><img src="/ncf-banner/${file}.webp" width="440" height="400" alt="${esc(name)}" loading="lazy"></span>`).join('');
+  return `<a class="ncf-banner" href="${esc(c.href)}" lang="${esc(lang)}" target="_blank" rel="noopener">`
+    + `<div class="ncf-body"><div class="ncf-meta">${esc(c.meta)}</div>`
+    + `<p class="ncf-title">Nordic <em>Chess</em> Festival</p>`
+    + `<p class="ncf-tag">${esc(c.tag)} <em>${esc(c.tagEm)}</em></p>`
+    + `<span class="ncf-cta">${esc(c.cta)}</span></div>`
+    + `<div class="ncf-faces">${faces}</div></a>`;
+}

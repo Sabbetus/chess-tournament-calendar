@@ -1,8 +1,10 @@
 ---
+import NcfBanner from '../components/NcfBanner.astro';
 import Base from '../layouts/Base.astro';
 import PrivacyContent from '../components/PrivacyContent.astro';
 ---
 
 <Base title="Chess Tournament Calendar — Privacy Policy" description="What Chess Tournament Calendar collects, who it goes to, and how to opt out. Plain English, no boilerplate." lang="en" currentPath="privacy">
+  <NcfBanner lang="en" />
   <PrivacyContent contactHref="/contact/" />
 </Base>

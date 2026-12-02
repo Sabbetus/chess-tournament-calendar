@@ -1,4 +1,5 @@
 ---
+import NcfBanner from '../components/NcfBanner.astro';
 import Base from '../layouts/Base.astro';
 import { getTranslations } from '../i18n/index.ts';
 const t = getTranslations('en');
@@ -6,6 +7,7 @@ const t = getTranslations('en');
 
 <Base title="Chess Tournament Calendar — Contact & Feedback" description="Get in touch about the Chess Tournament Calendar — feedback, corrections, or tournament submissions." lang="en" currentPath="contact">
   <h1 class="page-title">{t.contact_title}</h1>
+  <NcfBanner lang="en" />
   <p class="intro">{t.contact_intro}</p>
 
   <form id="contact-form" class="contact-form">

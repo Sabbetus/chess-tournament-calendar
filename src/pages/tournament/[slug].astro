@@ -1,4 +1,5 @@
 ---
+import NcfBanner from '../../components/NcfBanner.astro';
 import Base from '../../layouts/Base.astro';
 import MapEmbed from '../../components/MapEmbed.astro';
 import archiveData from '../../../public/data/archive.json';
@@ -266,6 +267,8 @@ const eventSchema = {
       {tr.add_other_cal}
     </button>
   </div>
+
+  <NcfBanner lang={lang} client />
 
   <div class="section-label">{tr.section_location}</div>
   <MapEmbed

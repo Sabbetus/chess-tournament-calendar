@@ -1170,4 +1170,6 @@ background:radial-gradient(120% 160% at 0% 0%,#15181b 0%,#0a0a0a 60%);color:var(
 .ncf-body{padding:14px 16px 16px;gap:5px}.ncf-title{font-size:23px}
 .ncf-meta{font-size:clamp(8px,2.75vw,11px);letter-spacing:.1em}.ncf-tag{display:none}.ncf-cta{margin-top:4px}
 .ncf-faces{width:100%}.ncf-face{flex:1;width:auto;height:76px}}
-
+/* Reserves the banner's height while the script fills the slot, so nothing jumps. */
+.ncf-slot{display:flow-root;min-height:178px}
+@media(max-width:760px){.ncf-slot{min-height:201px}}
