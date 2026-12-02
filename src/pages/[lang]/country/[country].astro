@@ -1,5 +1,4 @@
 ---
-import NcfBanner from '../../../components/NcfBanner.astro';
 import Base from '../../../layouts/Base.astro';
 import TournamentListPage from '../../../components/TournamentListPage.astro';
 import { featuredData } from '../../../lib/featured.ts';
@@ -204,8 +203,6 @@ const breadcrumbSchema = {
     </button>
   </h1>
   {summary && <p class="country-summary">{summary}</p>}
-  <NcfBanner lang={lang} />
-
   <script>
     import { isFavorite, toggleFavorite } from '../../../scripts/favorites.ts';
     const btn = document.getElementById('favorite-toggle') as HTMLButtonElement;

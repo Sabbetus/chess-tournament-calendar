@@ -1,6 +1,5 @@
 ---
 import Base from '../layouts/Base.astro';
-import NcfBanner from '../components/NcfBanner.astro';
 import TournamentListPage from '../components/TournamentListPage.astro';
 import { featuredData } from '../lib/featured.ts';
 import tournamentsData from '../../public/data/tournaments.json';
@@ -104,8 +103,6 @@ const basePath = '';
   <script type="application/ld+json" set:html={JSON.stringify(eventSchema)} />
 
   <p class="intro">{t.intro}</p>
-  <NcfBanner lang={lang} />
-
   <TournamentListPage
     t={t}
     lang={lang}

@@ -1,5 +1,4 @@
 ---
-import NcfBanner from '../../components/NcfBanner.astro';
 import Base from '../../layouts/Base.astro';
 import { getTranslations, SUPPORTED_LANGS } from '../../i18n/index.ts';
 
@@ -77,8 +76,6 @@ const c = content[lang];
 
 <Base title={`${t.site_title} — ${c.title}`} description={t.site_description} lang={lang} currentPath="about">
   <h1 class="page-title">{c.title}</h1>
-  <NcfBanner lang={lang} />
-
   <div class="prose">
     <p class="lede">{c.lede}</p>
 

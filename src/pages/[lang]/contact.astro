@@ -1,5 +1,4 @@
 ---
-import NcfBanner from '../../components/NcfBanner.astro';
 import Base from '../../layouts/Base.astro';
 import { getTranslations, SUPPORTED_LANGS } from '../../i18n/index.ts';
 
@@ -13,7 +12,6 @@ const t = getTranslations(lang);
 
 <Base title={`${t.site_title} — ${t.contact_title}`} description={t.site_description} lang={lang} currentPath="contact">
   <h1 class="page-title">{t.contact_title}</h1>
-  <NcfBanner lang={lang} />
   <p class="intro">{t.contact_intro}</p>
 
   <form id="contact-form" class="contact-form">

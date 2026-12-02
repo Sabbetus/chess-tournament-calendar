@@ -1,5 +1,4 @@
 ---
-import NcfBanner from '../../components/NcfBanner.astro';
 import Base from '../../layouts/Base.astro';
 import MapEmbed from '../../components/MapEmbed.astro';
 import archiveData from '../../../public/data/archive.json';
@@ -183,7 +182,7 @@ const eventSchema = {
 };
 ---
 
-<Base title={pageTitle} description={pageDesc} lang={lang} currentPath={currentPath} noindex={inactive}>
+<Base banner="client" title={pageTitle} description={pageDesc} lang={lang} currentPath={currentPath} noindex={inactive}>
   {!inactive && <script type="application/ld+json" set:html={JSON.stringify(eventSchema)} />}
   {!inactive && <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />}
 
@@ -267,8 +266,6 @@ const eventSchema = {
       {tr.add_other_cal}
     </button>
   </div>
-
-  <NcfBanner lang={lang} client />
 
   <div class="section-label">{tr.section_location}</div>
   <MapEmbed

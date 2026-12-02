@@ -1,5 +1,4 @@
 ---
-import NcfBanner from '../../../components/NcfBanner.astro';
 import Base from '../../../layouts/Base.astro';
 import TournamentListPage from '../../../components/TournamentListPage.astro';
 import { featuredData } from '../../../lib/featured.ts';
@@ -155,8 +154,6 @@ const breadcrumbSchema = {
   </nav>
 
   <h1 class="location-heading">{t.continent_tournaments_in} {continentName}</h1>
-
-  <NcfBanner lang={lang} />
 
   <TournamentListPage
     t={t}

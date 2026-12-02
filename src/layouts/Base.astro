@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import NcfBanner from '../components/NcfBanner.astro';
 import { SUPPORTED_LANGS, langUrl, getTranslations } from '../i18n/index.ts';
 
 export interface Props {
@@ -8,6 +9,9 @@ export interface Props {
   lang?: string;
   currentPath?: string;
   noindex?: boolean;
+  // Festival banner at the top of the page: rendered in place, filled in by a
+  // script (the ~60k tournament pages, to keep their size down), or left out.
+  banner?: 'inline' | 'client' | 'none';
 }
 const {
   title = 'Chess Tournament Calendar',
@@ -15,6 +19,7 @@ const {
   lang = 'en',
   currentPath = '',
   noindex = false,
+  banner = 'inline',
 } = Astro.props;
 const t = getTranslations(lang);
 const base = import.meta.env.BASE_URL;
@@ -159,6 +164,7 @@ const pawnIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"
     </div>
   </header>
   <main>
+    {banner !== 'none' && <NcfBanner lang={lang} client={banner === 'client'} />}
     <slot />
   </main>
   <footer>
