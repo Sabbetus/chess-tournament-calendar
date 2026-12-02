@@ -68,10 +68,11 @@ export function bannerHTML(lang: string): string {
   const faces = FACES.map(([file, name]) =>
     `<span class="ncf-face"><img src="/ncf-banner/${file}.webp" width="320" height="291" alt="${esc(name)}" loading="lazy"></span>`).join('');
   return `<div class="ncf-wrap"><a class="ncf-banner" href="${esc(c.href)}" lang="${esc(lang)}" target="_blank" rel="noopener">`
-    + `<div class="ncf-body"><div class="ncf-meta">${esc(c.meta)}</div>`
+    + `<div class="ncf-body">`
     + `<p class="ncf-title">Nordic <em>Chess</em> Festival</p>`
+    + `<div class="ncf-meta">${esc(c.meta)}</div>`
     + `<p class="ncf-tag">${esc(c.tag)} <em>${esc(c.tagEm)}</em></p>`
     + `<span class="ncf-cta">${esc(c.cta)}</span></div>`
     + `<div class="ncf-faces">${faces}</div></a>`
-    + `<button type="button" class="ncf-close" aria-label="${esc(c.close)}">&times;</button></div>`;
+    + `<button type="button" class="ncf-close" aria-label="${esc(c.close)}"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 1l8 8M9 1L1 9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg></button></div>`;
 }
