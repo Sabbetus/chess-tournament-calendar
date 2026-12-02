@@ -1149,3 +1149,25 @@ footer p a:hover { color: var(--text); }
   .similar-meta { margin-left: 2rem; min-width: 0; }
   .similar-dates { min-width: unset; }
 }
+
+/* ── Nordic Chess Festival banner (partner) ── */
+.ncf-banner{--ncf-white:#f0ede8;--ncf-ice:#7ec8e3;--ncf-ice-bright:#a8dced;--ncf-muted:#b0b0b0;--ncf-line:rgba(255,255,255,.09);
+position:relative;display:flex;align-items:stretch;justify-content:space-between;gap:24px;min-height:120px;margin:16px 0 20px;border:1px solid var(--ncf-line);border-radius:4px;overflow:hidden;
+background:radial-gradient(120% 160% at 0% 0%,#15181b 0%,#0a0a0a 60%);color:var(--ncf-white);font-family:'DM Sans',system-ui,sans-serif;text-decoration:none}
+.ncf-banner *{box-sizing:border-box}
+.ncf-body{display:flex;flex-direction:column;justify-content:center;gap:6px;padding:16px 0 16px 28px;min-width:0}
+.ncf-meta{white-space:nowrap;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--ncf-muted)}
+.ncf-title{font-family:'Gilda Display',Georgia,serif;font-weight:400;font-size:28px;line-height:1;color:var(--ncf-white);margin:0}
+.ncf-title em{font-style:normal;color:var(--ncf-ice)}
+.ncf-tag{font-size:13px;color:var(--ncf-muted);margin:0}.ncf-tag em{font-style:normal;color:var(--ncf-ice)}
+.ncf-cta{margin-top:6px;align-self:flex-start;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--ncf-ice)}
+.ncf-banner:hover .ncf-cta{color:var(--ncf-ice-bright)}
+.ncf-faces{display:flex;gap:2px;flex:none}
+.ncf-face{position:relative;width:120px;overflow:hidden;background:#111}
+.ncf-face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ncf-face::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(10,10,10,.35))}
+@media(max-width:760px){.ncf-banner{flex-direction:column-reverse;gap:0;min-height:0;margin:10px 0 12px}
+.ncf-body{padding:14px 16px 16px;gap:5px}.ncf-title{font-size:23px}
+.ncf-meta{font-size:clamp(8px,2.75vw,11px);letter-spacing:.1em}.ncf-tag{display:none}.ncf-cta{margin-top:4px}
+.ncf-faces{width:100%}.ncf-face{flex:1;width:auto;height:76px}}
+
