@@ -66,7 +66,7 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 export function bannerHTML(lang: string): string {
   const c = COPY[lang] ?? COPY.en;
   const faces = FACES.map(([file, name]) =>
-    `<span class="ncf-face"><img src="/ncf-banner/${file}.webp" width="440" height="400" alt="${esc(name)}" loading="lazy"></span>`).join('');
+    `<span class="ncf-face"><img src="/ncf-banner/${file}.webp" width="320" height="291" alt="${esc(name)}" loading="lazy"></span>`).join('');
   return `<div class="ncf-wrap"><a class="ncf-banner" href="${esc(c.href)}" lang="${esc(lang)}" target="_blank" rel="noopener">`
     + `<div class="ncf-body"><div class="ncf-meta">${esc(c.meta)}</div>`
     + `<p class="ncf-title">Nordic <em>Chess</em> Festival</p>`
