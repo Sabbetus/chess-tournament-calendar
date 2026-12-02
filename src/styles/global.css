@@ -1202,6 +1202,7 @@ footer p a:hover { color: var(--text); }
   .ncf-tag { display: none; }
   .ncf-cta { margin-top: 9px; }
   .ncf-faces { width: 100%; }
-  .ncf-face { flex: 1; width: auto; height: 76px; }
-  .ncf-slot { min-height: 190px; }
+  .ncf-face { flex: 1; width: auto; height: 150px; }
+  .ncf-face:nth-child(n+3) { display: none; } /* phones: just the first two photos, bigger */
+  .ncf-slot { min-height: 264px; }
 }

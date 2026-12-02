@@ -52,11 +52,13 @@ const COPY: Record<string, { href: string; meta: string; tag: string; tagEm: str
   }
 };
 
-const FACES: [string, string][] = [
-  ['nigel-short', 'Nigel Short'],
-  ['eric-rosen', 'Eric Rosen'],
-  ['bodhana-sivanandan', 'Bodhana Sivanandan'],
-  ['alexandra-prado', 'Alexandra Prado'],
+// [file, name, hasPhoneCrop]. On phones only the first two photos show, larger,
+// using their own phone crops (-m files, 480 px wide).
+const FACES: [string, string, boolean][] = [
+  ['nigel-short', 'Nigel Short', true],
+  ['eric-rosen', 'Eric Rosen', true],
+  ['bodhana-sivanandan', 'Bodhana Sivanandan', false],
+  ['alexandra-prado', 'Alexandra Prado', false],
 ];
 
 // Hiding the banner is remembered in this browser for a week; see HIDE_KEY in
@@ -65,8 +67,13 @@ const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 
 export function bannerHTML(lang: string): string {
   const c = COPY[lang] ?? COPY.en;
-  const faces = FACES.map(([file, name]) =>
-    `<span class="ncf-face"><img src="/ncf-banner/${file}.webp" width="320" height="291" alt="${esc(name)}" loading="lazy"></span>`).join('');
+  const faces = FACES.map(([file, name, phone]) => {
+    const img = `<img src="/ncf-banner/${file}.webp" width="320" height="291" alt="${esc(name)}" loading="lazy">`;
+    const pic = phone
+      ? `<picture><source media="(max-width: 760px)" srcset="/ncf-banner/${file}-m.webp">${img}</picture>`
+      : img;
+    return `<span class="ncf-face">${pic}</span>`;
+  }).join('');
   return `<div class="ncf-wrap"><a class="ncf-banner" href="${esc(c.href)}" lang="${esc(lang)}" target="_blank" rel="noopener">`
     + `<div class="ncf-body">`
     + `<p class="ncf-title">Nordic <em>Chess</em> Festival</p>`
