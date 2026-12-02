@@ -57,5 +57,37 @@ class Online(unittest.TestCase):
         self.assertFalse(s.is_online_event("Open (online registration)", ""))
 
 
+class LinkFeatured(unittest.TestCase):
+    FEATURED = [{"id": "nordic", "slug": "nordic", "chessResultsId": "chess-results-1"}]
+
+    def twin(self, **kw):
+        t = {"id": "chess-results-1", "slug": "nordic-1", "status": "upcoming", "consecutiveMisses": 0,
+             "playersRegistered": 13, "registrationOpen": True}
+        t.update(kw)
+        return t
+
+    def test_twin_is_merged_and_numbers_returned(self):
+        archive = [self.twin()]
+        live = s.link_featured(archive, self.FEATURED)
+        self.assertEqual(archive[0]["mergedInto"], "nordic")
+        self.assertEqual(live["nordic"]["playersRegistered"], 13)
+        self.assertTrue(live["nordic"]["registrationOpen"])
+
+    def test_vanished_twin_links_nothing(self):
+        for kw in ({"status": "concluded"}, {"consecutiveMisses": s.MAX_CONSECUTIVE_MISSES}):
+            archive = [self.twin(**kw)]
+            self.assertEqual(s.link_featured(archive, self.FEATURED), {})
+            self.assertNotIn("mergedInto", archive[0])
+
+    def test_unlinked_or_missing_is_ignored(self):
+        self.assertEqual(s.link_featured([self.twin()], [{"id": "x", "slug": "x"}]), {})
+        self.assertEqual(s.link_featured([], self.FEATURED), {})
+
+    def test_merged_twin_leaves_the_live_feed(self):
+        archive = [self.twin(country="Finland", startDate="2027-06-12", name="N", timeControl="Classical")]
+        s.link_featured(archive, self.FEATURED)
+        self.assertEqual(s.build_output(archive), [])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -33,6 +33,10 @@ const retainedSlugs = new Set(
     .filter((t) => t.slug && isRetained(t, cutoff))
     .map((t) => t.slug)
 );
+// Featured tournaments have a page too, and absorb their chess-results twin.
+for (const f of JSON.parse(readFileSync(new URL('./data/featured.json', import.meta.url)))) {
+  retainedSlugs.add(f.slug);
+}
 
 const firstSeenBySlug = new Map(
   archive

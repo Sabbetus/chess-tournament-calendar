@@ -44,6 +44,8 @@ from playwright.sync_api import sync_playwright
 OUTPUT_PATH = Path(__file__).parent.parent / "public" / "data" / "tournaments.json"
 ARCHIVE_PATH = Path(__file__).parent.parent / "public" / "data" / "archive.json"
 META_PATH = Path(__file__).parent.parent / "public" / "data" / "meta.json"
+FEATURED_PATH = Path(__file__).parent.parent / "data" / "featured.json"
+FEATURED_LIVE_PATH = Path(__file__).parent.parent / "public" / "data" / "featured_live.json"
 SEARCH_URL = "https://chess-results.com/TurnierSuche.aspx?lan=1"
 BASE_URL = "https://chess-results.com/"
 MIN_DURATION_DAYS = 1
@@ -901,6 +903,39 @@ def mark_merged_sections(archive):
     return archive
 
 
+def link_featured(archive, featured=None):
+    """Fold a chess-results entry into the hand-curated featured tournament it
+    belongs to.
+
+    A featured entry (data/featured.json) can name its chess-results twin with
+    "chessResultsId". That twin is then marked "mergedInto" the featured slug,
+    like an absorbed section: it leaves the listings and its own page redirects
+    to the featured page, so the event shows once. The twin's live numbers
+    (entrants, trend, registration state) are returned keyed by featured id for
+    the site to overlay on the featured entry, which keeps its own curated name,
+    dates, place and links. A twin that has dropped out of the feed links
+    nothing, and the featured entry falls back to its curated values.
+
+    Runs after mark_merged_sections, which clears every "mergedInto" first."""
+    if featured is None:
+        featured = json.loads(FEATURED_PATH.read_text(encoding="utf-8")) if FEATURED_PATH.exists() else []
+    by_id = {t["id"]: t for t in archive}
+    live = {}
+    for f in featured:
+        twin = by_id.get(f.get("chessResultsId") or "")
+        if (not twin or twin.get("status") != "upcoming"
+                or twin.get("consecutiveMisses", 0) >= MAX_CONSECUTIVE_MISSES
+                or twin.get("sections")):
+            continue
+        twin["mergedInto"] = f["slug"]
+        live[f["id"]] = {
+            "playersRegistered": twin.get("playersRegistered"),
+            "playersTrend": _players_trend(twin),
+            "registrationOpen": twin.get("registrationOpen"),
+        }
+    return live
+
+
 def build_output(archive):
     """The live front-end feed: every archived tournament that's still
     upcoming and hasn't been silently missing for multiple consecutive runs.
@@ -963,6 +998,7 @@ def main():
     # Recomputed every run from current status/miss state, so a section that
     # disappears (or a group that shrinks below the threshold) un-merges again.
     mark_merged_sections(merged)
+    featured_live = link_featured(merged)
     with open(ARCHIVE_PATH, "w", encoding="utf-8") as f:
         json.dump(merged, f, ensure_ascii=False, indent=2)
     print(f"[INFO] Archive updated: {len(merged)} total entries ({sum(1 for t in merged if t['status'] == 'upcoming')} upcoming, {sum(1 for t in merged if t['status'] == 'concluded')} concluded). Written to {ARCHIVE_PATH}")
@@ -974,6 +1010,9 @@ def main():
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
     print(f"[INFO] Written to {OUTPUT_PATH} ({len(output)} tournaments)")
+
+    with open(FEATURED_LIVE_PATH, "w", encoding="utf-8") as f:
+        json.dump(featured_live, f, ensure_ascii=False, indent=2)
 
     with open(META_PATH, "w", encoding="utf-8") as f:
         json.dump({"lastUpdated": datetime.utcnow().isoformat() + "Z"}, f, indent=2)

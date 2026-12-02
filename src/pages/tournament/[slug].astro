@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import MapEmbed from '../../components/MapEmbed.astro';
 import archiveData from '../../../public/data/archive.json';
 import fideArchiveData from '../../../public/data/fide_archive.json';
-import featuredData from '../../../data/featured.json';
+import { featuredData } from '../../lib/featured.ts';
 import metaData from '../../../public/data/meta.json';
 import { retentionCutoff, isRetained } from '../../lib/retention.js';
 import { getTranslations } from '../../i18n/index.ts';
