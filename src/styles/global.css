@@ -1172,15 +1172,15 @@ footer p a:hover { color: var(--text); }
 }
 .ncf-banner, .ncf-banner:hover, .ncf-banner * { text-decoration: none; box-sizing: border-box; }
 /* One left edge for every line of text. */
-.ncf-body { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 17px 0 17px 28px; min-width: 0; }
+.ncf-body { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 16px 0 17px 28px; min-width: 0; }
 .ncf-body > * { margin: 0; }
 .ncf-title { font-family: 'Gilda Display', 'Gilda Display Fallback', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 1; letter-spacing: -.01em; color: var(--ncf-white); }
 .ncf-title { margin-left: -.5px; } /* the serif's left side bearing, so its edge lines up with the lines below */
 .ncf-title em { font-style: normal; color: var(--ncf-ice); }
 .ncf-meta { margin-top: 5px; white-space: nowrap; font-size: 12px; font-weight: 500; line-height: 16px; letter-spacing: .16em; text-transform: uppercase; color: var(--ncf-muted); }
-.ncf-tag { margin-top: 6.3px; font-size: 14px; line-height: 20px; color: var(--ncf-muted); }
+.ncf-tag { margin-top: 6.8px; font-size: 15px; line-height: 21px; color: var(--ncf-muted); }
 .ncf-tag em { font-style: normal; color: var(--ncf-ice); }
-.ncf-cta { margin-top: 9.5px; font-size: 12px; font-weight: 500; line-height: 16px; letter-spacing: .12em; text-transform: uppercase; color: var(--ncf-ice); }
+.ncf-cta { margin-top: 9px; font-size: 12px; font-weight: 500; line-height: 16px; letter-spacing: .12em; text-transform: uppercase; color: var(--ncf-ice); }
 .ncf-faces { display: flex; gap: 2px; flex: none; }
 .ncf-face { position: relative; width: 120px; overflow: hidden; background: #111; }
 .ncf-face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; -webkit-user-drag: none; }
