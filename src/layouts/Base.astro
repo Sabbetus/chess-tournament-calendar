@@ -148,6 +148,9 @@ const pawnIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"
   </script>
 </head>
 <body>
+  {banner !== 'none' && (
+    <div class="ncf-top"><NcfBanner lang={lang} client={banner === 'client'} /></div>
+  )}
   <header>
     <div class="header-inner">
       <a href={lang === 'en' ? base : `${base}${lang}/`} class="logo">
@@ -171,7 +174,6 @@ const pawnIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"
     </div>
   </header>
   <main>
-    {banner !== 'none' && <NcfBanner lang={lang} client={banner === 'client'} />}
     <slot />
   </main>
   <footer>
