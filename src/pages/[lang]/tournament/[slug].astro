@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import NcfBanner from '../../../components/NcfBanner.astro';
 import MapEmbed from '../../../components/MapEmbed.astro';
 import archiveData from '../../../../public/data/archive.json';
 import fideArchiveData from '../../../../public/data/fide_archive.json';
@@ -42,6 +43,8 @@ const t = rawTournament.sections
   : rawTournament;
 const tr = getTranslations(lang);
 
+// The festival's own page has no banner for itself.
+const isFestivalPage = (featuredData as any[]).some((f: any) => f.slug === t.slug);
 const similarList = getSimilarTournaments(t, all as any[]);
 
 const days = durationDays(t.startDate, t.endDate);
@@ -174,7 +177,7 @@ const eventSchema = {
 };
 ---
 
-<Base banner="client" title={pageTitle} description={pageDesc} lang={lang} currentPath={currentPath} noindex={inactive}>
+<Base banner="none" title={pageTitle} description={pageDesc} lang={lang} currentPath={currentPath} noindex={inactive}>
   {!inactive && <script type="application/ld+json" set:html={JSON.stringify(eventSchema)} />}
   {!inactive && <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />}
 
@@ -267,6 +270,8 @@ const eventSchema = {
     noteLabel={tr.map_note}
     openLabel={tr.map_open}
   />
+
+  {!isFestivalPage && <div class="ncf-inline"><NcfBanner lang={lang} client /></div>}
 
   <div id="hover-tooltip"></div>
 

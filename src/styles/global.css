@@ -1207,3 +1207,13 @@ footer p a:hover { color: var(--text); }
   .ncf-face:nth-child(n+3) { display: none; } /* phones: just the first two photos, bigger */
   .ncf-slot { min-height: 272px; }
 }
+
+/* On tournament pages the banner sits under the map instead of above the header. */
+.ncf-inline { margin: 2rem 0; }
+.ncf-inline .ncf-wrap { margin: 0; }
+.ncf-inline .ncf-slot { min-height: 141px; }
+.ncf-hidden .ncf-inline { display: none; }
+@media (max-width: 760px) {
+  .ncf-inline { margin: 1.5rem 0; }
+  .ncf-inline .ncf-slot { min-height: 252px; }
+}
