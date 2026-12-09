@@ -1,10 +1,11 @@
 {
-  "454010": {
-    "endDate": "2026-11-26",
+  "454017": {
+    "endDate": "2026-12-17",
+    "fetchedForStart": "2026-12-17",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 20,
-    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
   },
   "457775": {
     "endDate": "2027-01-18",
@@ -13,152 +14,12 @@
     "playersRegistered": 10,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
   },
-  "458464": {
-    "endDate": "2026-08-08",
-    "organizer": "Tindall, Brett (AUS)",
-    "organizerProfileId": "3202046",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: 15 minutes for game with 5 seconds increment from move 1"
-  },
-  "458465": {
-    "endDate": "2026-09-12",
-    "organizer": "Tindall, Brett (AUS)",
-    "organizerProfileId": "3202046",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: 15 minutes for game with 5 seconds increment from move 1"
-  },
-  "458466": {
-    "endDate": "2026-10-10",
-    "organizer": "Tindall, Brett (AUS)",
-    "organizerProfileId": "3202046",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: 15 minutes for game with 5 seconds increment from move 1"
-  },
-  "458467": {
-    "endDate": "2026-11-14",
-    "organizer": "Tindall, Brett (AUS)",
-    "organizerProfileId": "3202046",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: 15 minutes for game with 5 seconds increment from move 1"
-  },
   "458468": {
     "endDate": "2026-12-12",
     "organizer": "Tindall, Brett (AUS)",
     "organizerProfileId": "3202046",
     "playersRegistered": 20,
     "timeControlRaw": "Rapid: 15 minutes for game with 5 seconds increment from move 1"
-  },
-  "458498": {
-    "endDate": "2026-08-24",
-    "organizer": "Ly, Thai (AUS)",
-    "organizerProfileId": "3204308",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "458501": {
-    "endDate": "2026-08-24",
-    "organizer": "Ly, Thai (AUS)",
-    "organizerProfileId": "3204308",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "458504": {
-    "endDate": "2026-10-26",
-    "organizer": "Ly, Thai (AUS)",
-    "organizerProfileId": "3204308",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "458507": {
-    "endDate": "2026-10-26",
-    "organizer": "Ly, Thai (AUS)",
-    "organizerProfileId": "3204308",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "458510": {
-    "endDate": "2026-10-26",
-    "organizer": "Ly, Thai (AUS)",
-    "organizerProfileId": "3204308",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "458513": {
-    "endDate": "2026-10-26",
-    "organizer": "Ly, Thai (AUS)",
-    "organizerProfileId": "3204308",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "458516": {
-    "endDate": "2026-10-26",
-    "organizer": "Ly, Thai (AUS)",
-    "organizerProfileId": "3204308",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "458519": {
-    "endDate": "2026-11-03",
-    "organizer": "Ly, Thai (AUS)",
-    "organizerProfileId": "3204308",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "458554": {
-    "endDate": "2026-08-30",
-    "organizer": "Goh, Casey (AUS)",
-    "organizerProfileId": "3251098",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "458555": {
-    "endDate": "2026-09-22",
-    "organizer": "Hogan, Steven (AUS)",
-    "organizerProfileId": "3201414",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: All Moves in 13 Min.  2 Sec. /     /"
-  },
-  "458606": {
-    "endDate": "2026-11-17",
-    "organizer": "Hogan, Steven (AUS)",
-    "organizerProfileId": "3201414",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "458607": {
-    "endDate": "2026-12-01",
-    "organizer": "Hogan, Steven (AUS)",
-    "organizerProfileId": "3201414",
-    "playersRegistered": 40,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "458609": {
-    "endDate": "2026-11-17",
-    "organizer": "Hogan, Steven (AUS)",
-    "organizerProfileId": "3201414",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "458610": {
-    "endDate": "2026-12-01",
-    "organizer": "Hogan, Steven (AUS)",
-    "organizerProfileId": "3201414",
-    "playersRegistered": 8,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "463668": {
-    "endDate": "2026-10-05",
-    "organizer": "Buckley, Sam (AUS)",
-    "organizerProfileId": "3273709",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "463669": {
-    "endDate": "2026-10-05",
-    "organizer": "Buckley, Sam (AUS)",
-    "organizerProfileId": "3273709",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
   },
   "464024": {
     "endDate": "2026-12-23",
@@ -321,13 +182,6 @@
     "playersRegistered": 40,
     "timeControlRaw": "Standard: 90 minutes for game with 30 seconds delay from move 1"
   },
-  "471177": {
-    "endDate": "2026-12-03",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 20,
-    "timeControlRaw": "Standard: 90 minutes for game with 30 seconds delay from move 1"
-  },
   "471531": {
     "endDate": "2026-12-13",
     "organizer": "Young, Gail (AUS)",
@@ -340,55 +194,6 @@
     "organizer": "Campbell, Richard (USA)",
     "organizerProfileId": "30967627",
     "playersRegistered": 150,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "475466": {
-    "endDate": "2026-09-19",
-    "organizer": "Goh, Casey (AUS)",
-    "organizerProfileId": "3251098",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "476070": {
-    "endDate": "2026-08-27",
-    "organizer": "McAteer, Ian (AUS)",
-    "organizerProfileId": "3230015",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "476071": {
-    "endDate": "2026-09-22",
-    "organizer": "McAteer, Ian (AUS)",
-    "organizerProfileId": "3230015",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "476072": {
-    "endDate": "2026-10-19",
-    "organizer": "McAteer, Ian (AUS)",
-    "organizerProfileId": "3230015",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "476073": {
-    "endDate": "2026-11-10",
-    "organizer": "McAteer, Ian (AUS)",
-    "organizerProfileId": "3230015",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "478123": {
-    "endDate": "2026-12-03",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 16,
-    "timeControlRaw": "Rapid: 10 minutes for game with 15 seconds increment from move 1"
-  },
-  "478606": {
-    "endDate": "2026-09-06",
-    "organizer": "Kalisch, Tom (AUS)",
-    "organizerProfileId": "3205762",
-    "playersRegistered": null,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
   },
   "478698": {
@@ -404,34 +209,6 @@
     "organizerProfileId": null,
     "playersRegistered": 20,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "478889": {
-    "endDate": "2026-08-08",
-    "organizer": "Press, Shaun (PNG)",
-    "organizerProfileId": "9100075",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: 15 minutes for game"
-  },
-  "478890": {
-    "endDate": "2026-09-05",
-    "organizer": "Press, Shaun (PNG)",
-    "organizerProfileId": "9100075",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: 15 minutes for game"
-  },
-  "478891": {
-    "endDate": "2026-10-03",
-    "organizer": "Press, Shaun (PNG)",
-    "organizerProfileId": "9100075",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: 15 minutes for game"
-  },
-  "478892": {
-    "endDate": "2026-11-07",
-    "organizer": "Press, Shaun (PNG)",
-    "organizerProfileId": "9100075",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: 15 minutes for game"
   },
   "480605": {
     "endDate": "2027-02-07",
@@ -461,48 +238,6 @@
     "playersRegistered": 40,
     "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
   },
-  "481224": {
-    "endDate": "2026-10-03",
-    "organizer": "Goh, Casey (AUS)",
-    "organizerProfileId": "3251098",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: All Moves in 13 Min. Incr. 2 Sec. /     /"
-  },
-  "481225": {
-    "endDate": "2026-11-08",
-    "organizer": "Goh, Casey (AUS)",
-    "organizerProfileId": "3251098",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: All Moves in 13 Min. Incr. 2 Sec. /     /"
-  },
-  "481226": {
-    "endDate": "2026-10-03",
-    "organizer": "Goh, Casey (AUS)",
-    "organizerProfileId": "3251098",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: All Moves in 13 Min. Incr. 2 Sec. /     /"
-  },
-  "481227": {
-    "endDate": "2026-10-03",
-    "organizer": "Goh, Casey (AUS)",
-    "organizerProfileId": "3251098",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: All Moves in 13 Min. Incr. 2 Sec. /     /"
-  },
-  "481228": {
-    "endDate": "2026-10-03",
-    "organizer": "Goh, Casey (AUS)",
-    "organizerProfileId": "3251098",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: All Moves in 13 Min. Incr. 2 Sec. /     /"
-  },
-  "481229": {
-    "endDate": "2026-11-02",
-    "organizer": "Goh, Casey (AUS)",
-    "organizerProfileId": "3251098",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: All Moves in 13 Min. Incr. 2 Sec. /     /"
-  },
   "481230": {
     "endDate": "2026-12-20",
     "fetchedForStart": "2026-12-12",
@@ -510,34 +245,6 @@
     "organizerProfileId": "3201805",
     "playersRegistered": 10,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "481231": {
-    "endDate": "2026-10-03",
-    "organizer": "Goh, Casey (AUS)",
-    "organizerProfileId": "3251098",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: All Moves in 13 Min. Incr. 2 Sec. /     /"
-  },
-  "481233": {
-    "endDate": "2026-10-25",
-    "organizer": "Gilpin, Matthew (AUS)",
-    "organizerProfileId": "3228479",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "481237": {
-    "endDate": "2026-11-07",
-    "organizer": "Hardegen, Andrew (AUS)",
-    "organizerProfileId": "3204081",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: 12 minutes for game with 3 seconds increment from move 1"
-  },
-  "481239": {
-    "endDate": "2026-11-28",
-    "organizer": "Kenmure, Jamie (AUS)",
-    "organizerProfileId": "3202070",
-    "playersRegistered": 10,
-    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
   },
   "482071": {
     "endDate": "2027-06-20",
@@ -552,62 +259,6 @@
     "organizerProfileId": null,
     "playersRegistered": 8,
     "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
-  "483537": {
-    "endDate": "2026-12-15",
-    "organizer": "Sztaray, Judit (USA)",
-    "organizerProfileId": "30930189",
-    "playersRegistered": 25,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "483538": {
-    "endDate": "2026-12-15",
-    "organizer": "Sztaray, Judit (USA)",
-    "organizerProfileId": "30930189",
-    "playersRegistered": 25,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "483539": {
-    "endDate": "2026-12-15",
-    "organizer": "Sztaray, Judit (USA)",
-    "organizerProfileId": "30930189",
-    "playersRegistered": 25,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "483636": {
-    "endDate": "2026-08-11",
-    "organizer": "Garner, Stephen J (AUS)",
-    "organizerProfileId": "3210995",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "483639": {
-    "endDate": "2026-08-11",
-    "organizer": "Garner, Stephen J (AUS)",
-    "organizerProfileId": "3210995",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "483642": {
-    "endDate": "2026-08-11",
-    "organizer": "Garner, Stephen J (AUS)",
-    "organizerProfileId": "3210995",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "484700": {
-    "endDate": "2026-09-08",
-    "organizer": "Hope, Simon (AUS)",
-    "organizerProfileId": "3258181",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "484701": {
-    "endDate": "2026-08-23",
-    "organizer": "Perkins, Aaron (AUS)",
-    "organizerProfileId": "3235084",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: 15 minutes for game with 10 seconds increment from move 1"
   },
   "485271": {
     "endDate": "2026-12-02",
@@ -728,34 +379,6 @@
     "playersRegistered": 50,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
   },
-  "485946": {
-    "endDate": "2026-08-26",
-    "organizer": "Maris, Robert (AUS)",
-    "organizerProfileId": "3206440",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "485948": {
-    "endDate": "2026-09-30",
-    "organizer": "Maris, Robert (AUS)",
-    "organizerProfileId": "3206440",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "485949": {
-    "endDate": "2026-08-26",
-    "organizer": "Maris, Robert (AUS)",
-    "organizerProfileId": "3206440",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "485951": {
-    "endDate": "2026-09-30",
-    "organizer": "Maris, Robert (AUS)",
-    "organizerProfileId": "3206440",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
   "486190": {
     "endDate": "2026-12-13",
     "organizer": "Jordan, Brandon Michael (USA)",
@@ -769,20 +392,6 @@
     "organizerProfileId": null,
     "playersRegistered": 20,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "486677": {
-    "endDate": "2026-09-12",
-    "organizer": "Batyrbekov, Kuanysh (AUS)",
-    "organizerProfileId": "3266150",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "486678": {
-    "endDate": "2026-10-10",
-    "organizer": "Batyrbekov, Kuanysh (AUS)",
-    "organizerProfileId": "3266150",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
   },
   "486747": {
     "endDate": "2027-05-09",
@@ -804,139 +413,6 @@
     "organizerProfileId": "3218015",
     "playersRegistered": 30,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "488478": {
-    "endDate": "2026-08-08",
-    "organizer": "Dai, Chandy (AUS)",
-    "organizerProfileId": "3264416",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: All Moves in 13 Min. Incr. 2 Sec. /     /"
-  },
-  "489367": {
-    "endDate": "2026-09-01",
-    "organizer": "McAteer, Ian (AUS)",
-    "organizerProfileId": "3230015",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "489552": {
-    "endDate": "2026-08-16",
-    "organizer": "Xing, Qiang (Peter) (AUS)",
-    "organizerProfileId": "3271250",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: 15 minutes for game with 5 seconds increment from move 1"
-  },
-  "489571": {
-    "endDate": "2026-08-02",
-    "organizer": "Press, Shaun (PNG)",
-    "organizerProfileId": "9100075",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "489572": {
-    "endDate": "2026-08-02",
-    "organizer": "Press, Shaun (PNG)",
-    "organizerProfileId": "9100075",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "489813": {
-    "endDate": "2026-12-02",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 4,
-    "timeControlRaw": "Rapid: 20 minutes for game with 10 seconds increment from move 1"
-  },
-  "489814": {
-    "endDate": "2026-12-02",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 4,
-    "timeControlRaw": "Rapid: 20 minutes for game with 10 seconds increment from move 1"
-  },
-  "489815": {
-    "endDate": "2026-12-02",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 4,
-    "timeControlRaw": "Rapid: 20 minutes for game with 10 seconds increment from move 1"
-  },
-  "489816": {
-    "endDate": "2026-12-02",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 4,
-    "timeControlRaw": "Rapid: 20 minutes for game with 10 seconds increment from move 1"
-  },
-  "489817": {
-    "endDate": "2026-12-02",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 4,
-    "timeControlRaw": "Rapid: 20 minutes for game with 10 seconds increment from move 1"
-  },
-  "489818": {
-    "endDate": "2026-12-02",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 4,
-    "timeControlRaw": "Rapid: 20 minutes for game with 10 seconds increment from move 1"
-  },
-  "489819": {
-    "endDate": "2026-12-02",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 4,
-    "timeControlRaw": "Rapid: 20 minutes for game with 10 seconds increment from move 1"
-  },
-  "489820": {
-    "endDate": "2026-12-09",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 4,
-    "timeControlRaw": "Rapid: 20 minutes for game with 10 seconds increment from move 1"
-  },
-  "489821": {
-    "endDate": "2026-12-09",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 4,
-    "timeControlRaw": "Rapid: 20 minutes for game with 10 seconds increment from move 1"
-  },
-  "489822": {
-    "endDate": "2026-12-09",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 4,
-    "timeControlRaw": "Rapid: 20 minutes for game with 10 seconds increment from move 1"
-  },
-  "489823": {
-    "endDate": "2026-12-09",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 4,
-    "timeControlRaw": "Rapid: 20 minutes for game with 10 seconds increment from move 1"
-  },
-  "489824": {
-    "endDate": "2026-12-09",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 4,
-    "timeControlRaw": "Rapid: 20 minutes for game with 10 seconds increment from move 1"
-  },
-  "489825": {
-    "endDate": "2026-12-09",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 4,
-    "timeControlRaw": "Rapid: 20 minutes for game with 10 seconds increment from move 1"
-  },
-  "489826": {
-    "endDate": "2026-12-09",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 4,
-    "timeControlRaw": "Rapid: 20 minutes for game with 10 seconds increment from move 1"
   },
   "489827": {
     "endDate": "2026-12-16",
@@ -987,62 +463,6 @@
     "playersRegistered": 4,
     "timeControlRaw": "Rapid: 20 minutes for game with 10 seconds increment from move 1"
   },
-  "489855": {
-    "endDate": "2026-12-20",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 25,
-    "timeControlRaw": "Standard: All Moves in 80 Min. Incr. 10 Sec. /     /"
-  },
-  "489856": {
-    "endDate": "2026-12-20",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 25,
-    "timeControlRaw": "Standard: All Moves in 60 Min. Incr. 10 Sec. /     /"
-  },
-  "489857": {
-    "endDate": "2026-12-20",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 25,
-    "timeControlRaw": "Rapid: 45 mininutes for the game and 10 seconds increment from move 1"
-  },
-  "489876": {
-    "endDate": "2026-12-22",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 50,
-    "timeControlRaw": "Standard: All Moves in 80 Min. Incr. 10 Sec. /     /"
-  },
-  "489877": {
-    "endDate": "2026-12-22",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 50,
-    "timeControlRaw": "Standard: All Moves in 60 Min. Incr. 10 Sec. /     /"
-  },
-  "489878": {
-    "endDate": "2026-12-22",
-    "organizer": "Giannatos, Peter (USA)",
-    "organizerProfileId": "2041650",
-    "playersRegistered": 50,
-    "timeControlRaw": "Rapid: 45 mininutes for the game and 10 seconds increment from move 1"
-  },
-  "490359": {
-    "endDate": "2026-08-22",
-    "organizer": "Ly, Thai (AUS)",
-    "organizerProfileId": "3204308",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "490362": {
-    "endDate": "2026-08-22",
-    "organizer": "Ly, Thai (AUS)",
-    "organizerProfileId": "3204308",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
   "490845": {
     "endDate": "2026-12-10",
     "organizer": null,
@@ -1050,32 +470,11 @@
     "playersRegistered": 6,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
   },
-  "491349": {
-    "endDate": "2026-08-15",
-    "organizer": "Gletsos, William (AUS)",
-    "organizerProfileId": "3220290",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
   "491418": {
     "endDate": "2026-12-23",
     "organizer": "Oen, Grant (USA)",
     "organizerProfileId": "2059487",
     "playersRegistered": 10,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "491670": {
-    "endDate": "2026-09-28",
-    "organizer": "Hardegen, Andrew (AUS)",
-    "organizerProfileId": "3204081",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "491671": {
-    "endDate": "2026-09-28",
-    "organizer": "Hardegen, Andrew (AUS)",
-    "organizerProfileId": "3204081",
-    "playersRegistered": null,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
   },
   "492058": {
@@ -1134,61 +533,12 @@
     "playersRegistered": 40,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
   },
-  "492232": {
-    "endDate": "2026-12-03",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 25,
-    "timeControlRaw": "Rapid: 15 minutes for game with 10 seconds increment from move 1"
-  },
   "492236": {
     "endDate": "2026-12-10",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 25,
     "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
-  },
-  "492240": {
-    "endDate": "2026-11-27",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 20,
-    "timeControlRaw": "Rapid: 15 minutes for game with 10 seconds increment from move 1"
-  },
-  "492241": {
-    "endDate": "2026-11-27",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 20,
-    "timeControlRaw": "Rapid: 15 minutes for game with 10 seconds increment from move 1"
-  },
-  "492242": {
-    "endDate": "2026-11-27",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 20,
-    "timeControlRaw": "Rapid: 15 minutes for game with 10 seconds increment from move 1"
-  },
-  "492243": {
-    "endDate": "2026-11-29",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 20,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "492244": {
-    "endDate": "2026-11-29",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 20,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "492245": {
-    "endDate": "2026-11-29",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 20,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
   },
   "492499": {
     "endDate": "2027-01-11",
@@ -1211,75 +561,13 @@
     "playersRegistered": 40,
     "timeControlRaw": "Rapid: 15 minutes for game with 10 seconds increment from move 1"
   },
-  "492646": {
-    "endDate": "2026-12-09",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 16,
-    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
-  },
-  "492996": {
-    "endDate": "2026-08-21",
-    "organizer": "Tsai, Peter (AUS)",
-    "organizerProfileId": "3214672",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "492999": {
-    "endDate": "2026-08-21",
-    "organizer": "Tsai, Peter (AUS)",
-    "organizerProfileId": "3214672",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "493002": {
-    "endDate": "2026-08-21",
-    "organizer": "Tsai, Peter (AUS)",
-    "organizerProfileId": "3214672",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "493229": {
-    "endDate": "2026-08-23",
-    "organizer": "Stokes, Mark C (AUS)",
-    "organizerProfileId": "3209318",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: All Moves in 60 Min. Incr. 20 Sec. /     /"
-  },
-  "493264": {
-    "endDate": "2026-11-30",
+  "493259": {
+    "endDate": "2026-12-14",
+    "fetchedForStart": "2026-12-14",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 30,
-    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
-  },
-  "493269": {
-    "endDate": "2026-12-07",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 6,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "493772": {
-    "endDate": "2026-11-29",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 50,
-    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
-  },
-  "494196": {
-    "endDate": "2026-11-24",
-    "organizer": "Garner, Stephen J (AUS)",
-    "organizerProfileId": "3210995",
-    "playersRegistered": 90,
-    "timeControlRaw": "Standard: All Moves in 75 Min. Incr. 15 Sec. /     /"
-  },
-  "494198": {
-    "endDate": "2026-10-11",
-    "organizer": "Kalisch, Tom (AUS)",
-    "organizerProfileId": "3205762",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: All Moves in 13 Min. Incr. 2 Sec. /     /"
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
   },
   "494290": {
     "endDate": "2026-12-12",
@@ -1323,48 +611,6 @@
     "playersRegistered": 40,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
   },
-  "494636": {
-    "endDate": "2026-09-15",
-    "organizer": "Garner, Stephen J (AUS)",
-    "organizerProfileId": "3210995",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "494638": {
-    "endDate": "2026-11-10",
-    "organizer": "Garner, Stephen J (AUS)",
-    "organizerProfileId": "3210995",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "494640": {
-    "endDate": "2026-09-15",
-    "organizer": "Garner, Stephen J (AUS)",
-    "organizerProfileId": "3210995",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "494642": {
-    "endDate": "2026-11-10",
-    "organizer": "Garner, Stephen J (AUS)",
-    "organizerProfileId": "3210995",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "494644": {
-    "endDate": "2026-11-22",
-    "organizer": "Dejanovic, Robert (AUS)",
-    "organizerProfileId": "3281698",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "494645": {
-    "endDate": "2026-11-01",
-    "organizer": "Dejanovic, Robert (AUS)",
-    "organizerProfileId": "3281698",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
   "495101": {
     "endDate": "2026-12-10",
     "organizer": null,
@@ -1372,61 +618,13 @@
     "playersRegistered": 24,
     "timeControlRaw": "Rapid: 10 minutes for game with 2 seconds increment from move 1"
   },
-  "495119": {
-    "endDate": "2026-11-30",
+  "495502": {
+    "endDate": "2027-03-28",
+    "fetchedForStart": "2026-12-12",
     "organizer": null,
     "organizerProfileId": null,
-    "playersRegistered": 15,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "495341": {
-    "endDate": "2026-11-30",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 22,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "495470": {
-    "endDate": "2026-11-12",
-    "organizer": "Perkins, Aaron (AUS)",
-    "organizerProfileId": "3235084",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: 15 minutes for game with 10 seconds increment from move 1"
-  },
-  "495472": {
-    "endDate": "2026-10-05",
-    "organizer": "Perkins, Aaron (AUS)",
-    "organizerProfileId": "3235084",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "495473": {
-    "endDate": "2026-10-05",
-    "organizer": "Perkins, Aaron (AUS)",
-    "organizerProfileId": "3235084",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "495475": {
-    "endDate": "2026-09-22",
-    "organizer": "Lazarou, Michael (AUS)",
-    "organizerProfileId": "3252124",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "495500": {
-    "endDate": "2026-11-29",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 40,
-    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
-  },
-  "495501": {
-    "endDate": "2026-11-29",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 40,
-    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
+    "playersRegistered": 60,
+    "timeControlRaw": "Standard: 40 Moves in 100 Min. Incr. 30 Sec. /     / 40 Min. Incr. 30 Sec."
   },
   "495503": {
     "endDate": "2027-03-28",
@@ -1456,6 +654,14 @@
     "playersRegistered": 70,
     "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
   },
+  "495521": {
+    "endDate": "2026-08-24",
+    "fetchedForStart": "2026-12-12",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 148,
+    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
+  },
   "495528": {
     "endDate": "2026-12-13",
     "organizer": null,
@@ -1469,6 +675,38 @@
     "organizerProfileId": null,
     "playersRegistered": 15,
     "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
+  },
+  "495533": {
+    "endDate": "2027-01-07",
+    "fetchedForStart": "2027-01-07",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 20,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "495534": {
+    "endDate": "2027-02-04",
+    "fetchedForStart": "2027-02-04",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 25,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "495535": {
+    "endDate": "2026-09-15",
+    "fetchedForStart": "2027-03-04",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 20,
+    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
+  },
+  "495536": {
+    "endDate": "2027-04-01",
+    "fetchedForStart": "2027-04-01",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 25,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
   },
   "495959": {
     "endDate": "2027-01-10",
@@ -1512,47 +750,21 @@
     "playersRegistered": 10,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
   },
-  "496443": {
-    "endDate": "2026-12-07",
+  "496447": {
+    "endDate": "2026-12-14",
+    "fetchedForStart": "2026-12-14",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 20,
-    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
   },
-  "496457": {
-    "endDate": "2026-12-02",
+  "496470": {
+    "endDate": "2026-09-12",
+    "fetchedForStart": "2026-12-16",
     "organizer": null,
     "organizerProfileId": null,
-    "playersRegistered": 11,
-    "timeControlRaw": "Rapid: 15 minutes for game with 5 seconds increment from move 1"
-  },
-  "496462": {
-    "endDate": "2026-11-30",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 20,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "497106": {
-    "endDate": "2026-12-06",
-    "organizer": "Sztaray, Judit (USA)",
-    "organizerProfileId": "30930189",
-    "playersRegistered": 25,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "497107": {
-    "endDate": "2026-12-06",
-    "organizer": "Sztaray, Judit (USA)",
-    "organizerProfileId": "30930189",
-    "playersRegistered": 25,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "497108": {
-    "endDate": "2026-12-06",
-    "organizer": "Sztaray, Judit (USA)",
-    "organizerProfileId": "30930189",
-    "playersRegistered": 25,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
+    "playersRegistered": 126,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
   },
   "497123": {
     "endDate": "2026-12-29",
@@ -1631,20 +843,6 @@
     "playersRegistered": 50,
     "timeControlRaw": "Standard: 40 Moves in 80 Min. Del. 30 Sec. /     / 30 Min. Del. 30 Sec."
   },
-  "497563": {
-    "endDate": "2026-09-24",
-    "organizer": "Barry, David (AUS)",
-    "organizerProfileId": "3234487",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 70 minutes for the game with 30 seconds increment from move 1"
-  },
-  "497566": {
-    "endDate": "2026-09-24",
-    "organizer": "Barry, David (AUS)",
-    "organizerProfileId": "3234487",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 70 minutes for the game with 30 seconds increment from move 1"
-  },
   "497582": {
     "endDate": "2026-12-03",
     "organizer": null,
@@ -1680,19 +878,20 @@
     "playersRegistered": 25,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
   },
-  "497988": {
-    "endDate": "2026-11-03",
-    "organizer": "Zworestine, Charles (AUS)",
-    "organizerProfileId": "3205088",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
   "498796": {
     "endDate": "2026-12-10",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 16,
     "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
+  },
+  "498797": {
+    "endDate": "2026-12-17",
+    "fetchedForStart": "2026-12-17",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 16,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
   },
   "499097": {
     "endDate": "2027-02-16",
@@ -1701,103 +900,21 @@
     "playersRegistered": 8,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
   },
-  "499710": {
-    "endDate": "2026-09-22",
-    "organizer": "Hardegen, Andrew (AUS)",
-    "organizerProfileId": "3204081",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
+  "499974": {
+    "endDate": "2027-05-01",
+    "fetchedForStart": "2027-05-01",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 120,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
   },
-  "499712": {
-    "endDate": "2026-11-03",
-    "organizer": "Hardegen, Andrew (AUS)",
-    "organizerProfileId": "3204081",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "500412": {
-    "endDate": "2026-10-14",
-    "organizer": "Maris, Robert (AUS)",
-    "organizerProfileId": "3206440",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: 15 minutes for game with 3 seconds increment from move 1"
-  },
-  "500876": {
-    "endDate": "2026-10-23",
-    "organizer": "Tsai, Peter (AUS)",
-    "organizerProfileId": "3214672",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "500878": {
-    "endDate": "2026-12-11",
-    "organizer": "Tsai, Peter (AUS)",
-    "organizerProfileId": "3214672",
-    "playersRegistered": 80,
-    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
-  },
-  "500879": {
-    "endDate": "2026-09-29",
-    "organizer": "Zhao Chen, Winston (AUS)",
-    "organizerProfileId": "3231445",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "500880": {
-    "endDate": "2026-09-29",
-    "organizer": "Zhao Chen, Winston (AUS)",
-    "organizerProfileId": "3231445",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "500881": {
-    "endDate": "2026-09-29",
-    "organizer": "Zhao Chen, Winston (AUS)",
-    "organizerProfileId": "3231445",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "500882": {
-    "endDate": "2026-09-28",
-    "organizer": "Zhao Chen, Winston (AUS)",
-    "organizerProfileId": "3231445",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "500888": {
-    "endDate": "2026-10-05",
-    "organizer": "Gletsos, William (AUS)",
-    "organizerProfileId": "3220290",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "500889": {
-    "endDate": "2026-11-22",
-    "organizer": "Gletsos, William (AUS)",
-    "organizerProfileId": "3220290",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "500960": {
-    "endDate": "2026-12-10",
-    "organizer": "Teymant, Roy (AUS)",
-    "organizerProfileId": "3215555",
+  "500413": {
+    "endDate": "2026-12-12",
+    "fetchedForStart": "2026-12-12",
+    "organizer": "Goh, Casey (AUS)",
+    "organizerProfileId": "3251098",
     "playersRegistered": 30,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "501310": {
-    "endDate": "2026-10-01",
-    "organizer": "Wolffs, Walter (AUS)",
-    "organizerProfileId": "3213994",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "501312": {
-    "endDate": "2026-09-24",
-    "organizer": "Wolffs, Walter (AUS)",
-    "organizerProfileId": "3213994",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: All Moves in 13 Min. Incr. 2 Sec. /     /"
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
   },
   "502385": {
     "endDate": "2026-12-20",
@@ -1932,40 +1049,13 @@
     "playersRegistered": 40,
     "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
   },
-  "502769": {
-    "endDate": "2026-10-25",
-    "organizer": "Rust, Edward (AUS)",
-    "organizerProfileId": "3248860",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: 15 minutes for game with 10 seconds increment from move 1"
-  },
-  "502779": {
-    "endDate": "2026-12-05",
-    "organizer": "Press, Shaun (PNG)",
-    "organizerProfileId": "9100075",
-    "playersRegistered": 30,
-    "timeControlRaw": "Rapid: 15 minutes for game"
-  },
-  "503748": {
-    "endDate": "2026-10-11",
-    "organizer": "Gorka, Carl (ENG)",
-    "organizerProfileId": "413143",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "503760": {
-    "endDate": "2026-11-29",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 64,
-    "timeControlRaw": "Rapid: 20 minutes for game with 10 seconds increment from move 1"
-  },
-  "503788": {
-    "endDate": "2026-11-26",
+  "503789": {
+    "endDate": "2026-12-17",
+    "fetchedForStart": "2026-12-17",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 10,
-    "timeControlRaw": "Rapid: 10 minutes for game with 10 seconds increment from move 1"
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
   },
   "503890": {
     "endDate": "2026-11-24",
@@ -1993,6 +1083,30 @@
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 6,
+    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
+  },
+  "504470": {
+    "endDate": "2027-01-17",
+    "fetchedForStart": "2027-01-15",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 130,
+    "timeControlRaw": "Rapid: 15 minutes for game with 10 seconds increment from move 1"
+  },
+  "504471": {
+    "endDate": "2027-01-15",
+    "fetchedForStart": "2027-01-15",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 120,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "504472": {
+    "endDate": "2027-05-09",
+    "fetchedForStart": "2027-01-15",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 250,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
   },
   "504473": {
@@ -2023,47 +1137,12 @@
     "playersRegistered": 250,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
   },
-  "504711": {
-    "endDate": "2026-10-23",
-    "organizer": "Tindall, Brett (AUS)",
-    "organizerProfileId": "3202046",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
   "505231": {
     "endDate": "2027-02-21",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 6,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "505415": {
-    "endDate": "2026-10-24",
-    "organizer": "Batyrbekov, Kuanysh (AUS)",
-    "organizerProfileId": "3266150",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "505417": {
-    "endDate": "2026-12-05",
-    "organizer": "Batyrbekov, Kuanysh (AUS)",
-    "organizerProfileId": "3266150",
-    "playersRegistered": 8,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "505418": {
-    "endDate": "2026-10-24",
-    "organizer": "Batyrbekov, Kuanysh (AUS)",
-    "organizerProfileId": "3266150",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "505420": {
-    "endDate": "2026-12-05",
-    "organizer": "Batyrbekov, Kuanysh (AUS)",
-    "organizerProfileId": "3266150",
-    "playersRegistered": 50,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
   },
   "505740": {
     "endDate": "2027-01-31",
@@ -2123,13 +1202,6 @@
   },
   "505754": {
     "endDate": "2027-01-07",
-    "organizer": "Chavez, Carlos Alberto (USA)",
-    "organizerProfileId": "30986613",
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "505764": {
-    "endDate": "2026-12-28",
     "organizer": "Chavez, Carlos Alberto (USA)",
     "organizerProfileId": "30986613",
     "playersRegistered": 30,
@@ -2197,20 +1269,6 @@
     "organizerProfileId": "30986613",
     "playersRegistered": 20,
     "timeControlRaw": "Rapid: 15 minutes for game with 10 seconds increment from move 1"
-  },
-  "505960": {
-    "endDate": "2026-12-06",
-    "organizer": "Chavez, Carlos Alberto (USA)",
-    "organizerProfileId": "30986613",
-    "playersRegistered": 100,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "506201": {
-    "endDate": "2026-11-22",
-    "organizer": "Goh, Casey (AUS)",
-    "organizerProfileId": "3251098",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: All Moves in 13 Min. Incr. 2 Sec. /     /"
   },
   "506776": {
     "endDate": "2027-03-14",
@@ -2345,26 +1403,12 @@
     "playersRegistered": 16,
     "timeControlRaw": "Standard: 90 minutes for first 40 moves and 15 min. for the rest of the game with 30 sec. increment from move 1"
   },
-  "506958": {
-    "endDate": "2026-11-21",
-    "organizer": "Poberezovsky, Daniel (AUS)",
-    "organizerProfileId": "3218015",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: All Moves in 13 Min. Incr. 2 Sec. /     /"
-  },
   "506959": {
     "endDate": "2026-12-13",
     "organizer": "Ly, Thai (AUS)",
     "organizerProfileId": "3204308",
     "playersRegistered": 50,
     "timeControlRaw": "Rapid: 25 minutes for game with 10 seconds increment from move 1"
-  },
-  "507036": {
-    "endDate": "2026-12-06",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 60,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
   },
   "507038": {
     "endDate": "2027-01-10",
@@ -2387,13 +1431,6 @@
     "playersRegistered": 60,
     "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
   },
-  "507044": {
-    "endDate": "2026-12-06",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 40,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
   "507045": {
     "endDate": "2027-01-10",
     "organizer": null,
@@ -2410,13 +1447,6 @@
   },
   "507048": {
     "endDate": "2027-03-07",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 40,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
-  "507050": {
-    "endDate": "2026-12-06",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 40,
@@ -2443,13 +1473,6 @@
     "playersRegistered": 40,
     "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
   },
-  "507055": {
-    "endDate": "2026-12-06",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
   "507056": {
     "endDate": "2027-01-10",
     "organizer": null,
@@ -2466,13 +1489,6 @@
   },
   "507058": {
     "endDate": "2027-02-07",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
-  "507060": {
-    "endDate": "2026-12-06",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 30,
@@ -2499,13 +1515,6 @@
     "playersRegistered": 30,
     "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
   },
-  "507066": {
-    "endDate": "2026-12-06",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
   "507067": {
     "endDate": "2027-01-10",
     "organizer": null,
@@ -2522,13 +1531,6 @@
   },
   "507069": {
     "endDate": "2027-03-07",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
-  "507072": {
-    "endDate": "2026-12-06",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 30,
@@ -2555,13 +1557,6 @@
     "playersRegistered": 30,
     "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
   },
-  "507077": {
-    "endDate": "2026-12-06",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
   "507078": {
     "endDate": "2027-01-10",
     "organizer": null,
@@ -2578,13 +1573,6 @@
   },
   "507080": {
     "endDate": "2027-03-07",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
-  "507082": {
-    "endDate": "2026-12-06",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 30,
@@ -2611,13 +1599,6 @@
     "playersRegistered": 30,
     "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
   },
-  "507227": {
-    "endDate": "2026-12-06",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
   "507228": {
     "endDate": "2027-01-10",
     "organizer": null,
@@ -2634,13 +1615,6 @@
   },
   "507230": {
     "endDate": "2027-03-07",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
-  "507232": {
-    "endDate": "2026-12-06",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 30,
@@ -2667,13 +1641,6 @@
     "playersRegistered": 30,
     "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
   },
-  "507238": {
-    "endDate": "2026-12-06",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
   "507239": {
     "endDate": "2027-01-10",
     "organizer": null,
@@ -2690,13 +1657,6 @@
   },
   "507241": {
     "endDate": "2027-03-07",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
-  "507243": {
-    "endDate": "2026-12-06",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 30,
@@ -2723,13 +1683,6 @@
     "playersRegistered": 30,
     "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
   },
-  "507248": {
-    "endDate": "2026-12-06",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
   "507249": {
     "endDate": "2027-01-10",
     "organizer": null,
@@ -2746,13 +1699,6 @@
   },
   "507251": {
     "endDate": "2027-03-07",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
-  "507253": {
-    "endDate": "2026-12-06",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 30,
@@ -2779,13 +1725,6 @@
     "playersRegistered": 30,
     "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
   },
-  "507258": {
-    "endDate": "2026-12-06",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
   "507259": {
     "endDate": "2027-01-10",
     "organizer": null,
@@ -2802,13 +1741,6 @@
   },
   "507261": {
     "endDate": "2027-03-07",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
-  "507263": {
-    "endDate": "2026-12-06",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 30,
@@ -2835,13 +1767,6 @@
     "playersRegistered": 30,
     "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
   },
-  "507269": {
-    "endDate": "2026-12-06",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
   "507270": {
     "endDate": "2027-01-10",
     "organizer": null,
@@ -2863,13 +1788,6 @@
     "playersRegistered": 30,
     "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
   },
-  "507275": {
-    "endDate": "2026-12-06",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
   "507276": {
     "endDate": "2027-01-10",
     "organizer": null,
@@ -2886,13 +1804,6 @@
   },
   "507278": {
     "endDate": "2027-03-07",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
-  },
-  "507280": {
-    "endDate": "2026-12-06",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 30,
@@ -2932,27 +1843,6 @@
     "organizerProfileId": "2029618",
     "playersRegistered": 10,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "507356": {
-    "endDate": "2026-11-01",
-    "organizer": "Sze-To, Jonas (AUS)",
-    "organizerProfileId": "3232093",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: 15 minutes for game"
-  },
-  "507908": {
-    "endDate": "2026-11-06",
-    "organizer": "Lim, Yi Feng Zacharias (SGP)",
-    "organizerProfileId": "5817293",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 30 minutes for game with 30 seconds increment from move 1"
-  },
-  "507909": {
-    "endDate": "2026-11-08",
-    "organizer": "Lim, Yi Feng Zacharias (SGP)",
-    "organizerProfileId": "5817293",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: 15 minutes for game with 2 seconds increment from move 1"
   },
   "508012": {
     "endDate": "2027-01-24",
@@ -3011,13 +1901,6 @@
     "playersRegistered": 50,
     "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
   },
-  "508138": {
-    "endDate": "2026-12-05",
-    "organizer": "Lin, Katherine (USA)",
-    "organizerProfileId": "30933005",
-    "playersRegistered": 20,
-    "timeControlRaw": "Standard: All Moves in 60 Min. Del. 5 Sec. /     /"
-  },
   "509082": {
     "endDate": "2026-12-13",
     "organizer": null,
@@ -3032,12 +1915,21 @@
     "playersRegistered": 30,
     "timeControlRaw": "Rapid: 15 minutes for game with 10 seconds increment from move 1"
   },
-  "509176": {
-    "endDate": "2026-12-06",
-    "organizer": "Kenmure, Jamie (AUS)",
-    "organizerProfileId": "3202070",
-    "playersRegistered": 10,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
+  "509084": {
+    "endDate": "2026-11-07",
+    "fetchedForStart": "2026-12-12",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 40,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "509085": {
+    "endDate": "2026-12-12",
+    "fetchedForStart": "2026-12-12",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 30,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
   },
   "509177": {
     "endDate": "2026-12-30",
@@ -3053,12 +1945,13 @@
     "playersRegistered": 40,
     "timeControlRaw": "Rapid: 10 minutes for game with 2 seconds increment from move 1"
   },
-  "509326": {
-    "endDate": "2026-11-29",
-    "organizer": "Simic, Filip (AUS)",
-    "organizerProfileId": "3236668",
-    "playersRegistered": 50,
-    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
+  "509327": {
+    "endDate": "2026-12-20",
+    "fetchedForStart": "2026-12-20",
+    "organizer": "Wolffs, Walter (AUS)",
+    "organizerProfileId": "3213994",
+    "playersRegistered": 120,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
   },
   "509328": {
     "endDate": "2027-04-04",
@@ -3081,6 +1974,14 @@
     "playersRegistered": 80,
     "timeControlRaw": "Rapid: All Moves in 13 Min. Incr. 2 Sec. /     /"
   },
+  "509332": {
+    "endDate": "2027-03-30",
+    "fetchedForStart": "2027-03-30",
+    "organizer": "Wolffs, Walter (AUS)",
+    "organizerProfileId": "3213994",
+    "playersRegistered": 100,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
   "509843": {
     "endDate": "2026-12-07",
     "organizer": null,
@@ -3097,6 +1998,14 @@
   },
   "510106": {
     "endDate": "2026-12-20",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 12,
+    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
+  },
+  "510107": {
+    "endDate": "2027-01-24",
+    "fetchedForStart": "2026-12-30",
     "organizer": null,
     "organizerProfileId": null,
     "playersRegistered": 12,
@@ -3123,26 +2032,37 @@
     "playersRegistered": 16,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
   },
-  "510827": {
-    "endDate": "2026-11-15",
-    "organizer": "Tsai, Peter (AUS)",
-    "organizerProfileId": "3214672",
-    "playersRegistered": null,
-    "timeControlRaw": "Rapid: All Moves in 13 Min. Incr. 2 Sec. /     /"
-  },
-  "510916": {
-    "endDate": "2026-12-06",
+  "510435": {
+    "endDate": "2027-02-24",
+    "fetchedForStart": "2027-01-27",
     "organizer": null,
     "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Rapid: 12 minutes for game with 10 seconds increment from move 1"
+    "playersRegistered": 20,
+    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
   },
-  "510919": {
-    "endDate": "2026-12-03",
+  "510436": {
+    "endDate": "2027-02-24",
+    "fetchedForStart": "2027-01-27",
     "organizer": null,
     "organizerProfileId": null,
-    "playersRegistered": 40,
-    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
+    "playersRegistered": 20,
+    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
+  },
+  "510437": {
+    "endDate": "2027-02-24",
+    "fetchedForStart": "2027-01-27",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 20,
+    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
+  },
+  "510438": {
+    "endDate": "2027-03-03",
+    "fetchedForStart": "2027-03-03",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 45,
+    "timeControlRaw": "Blitz: 5 minutes for game with 3 seconds increment from move 1"
   },
   "510989": {
     "endDate": "2027-03-21",
@@ -3179,20 +2099,6 @@
     "playersRegistered": 40,
     "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
   },
-  "511223": {
-    "endDate": "2026-12-01",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 20,
-    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
-  },
-  "511224": {
-    "endDate": "2026-12-08",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 20,
-    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
-  },
   "511225": {
     "endDate": "2026-12-15",
     "organizer": null,
@@ -3200,26 +2106,13 @@
     "playersRegistered": 20,
     "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
   },
-  "511229": {
-    "endDate": "2026-12-02",
+  "511228": {
+    "endDate": "2026-12-12",
+    "fetchedForStart": "2026-12-12",
     "organizer": null,
     "organizerProfileId": null,
-    "playersRegistered": 16,
-    "timeControlRaw": "Rapid: 15 minutes for game with 5 seconds increment from move 1"
-  },
-  "511504": {
-    "endDate": "2026-11-22",
-    "organizer": "Pearce, Tim (AUS)",
-    "organizerProfileId": "3217833",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
-  },
-  "511505": {
-    "endDate": "2026-11-22",
-    "organizer": "Pearce, Tim (AUS)",
-    "organizerProfileId": "3217833",
-    "playersRegistered": null,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
+    "playersRegistered": 10,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
   },
   "511563": {
     "endDate": "2026-12-06",
@@ -3228,14 +2121,6 @@
     "playersRegistered": 24,
     "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
   },
-  "511740": {
-    "endDate": "2026-12-05",
-    "fetchedForStart": "2026-12-05",
-    "organizer": "Vigil, Eric (USA)",
-    "organizerProfileId": "30911702",
-    "playersRegistered": 30,
-    "timeControlRaw": "Rapid: All Moves in 15 Min. Del. 2 Sec. /     /"
-  },
   "511742": {
     "endDate": "2027-01-04",
     "fetchedForStart": "2027-01-01",
@@ -3243,14 +2128,6 @@
     "organizerProfileId": "2049767",
     "playersRegistered": 400,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "511743": {
-    "endDate": "2026-12-05",
-    "fetchedForStart": "2026-12-05",
-    "organizer": "Shafer, Daniel M (USA)",
-    "organizerProfileId": "39948382",
-    "playersRegistered": 20,
-    "timeControlRaw": "Rapid: All Moves in 45 Min. Del. 5 Sec. /     /"
   },
   "511744": {
     "endDate": "2026-12-13",
@@ -3492,30 +2369,6 @@
     "playersRegistered": 20,
     "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
   },
-  "511872": {
-    "endDate": "2026-11-26",
-    "fetchedForStart": "2026-11-26",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 40,
-    "timeControlRaw": "Rapid: 10 minutes for game with 10 seconds increment from move 1"
-  },
-  "511873": {
-    "endDate": "2026-12-10",
-    "fetchedForStart": "2026-12-03",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 30,
-    "timeControlRaw": "Rapid: 25 minutes for game with 5 seconds increment from move 1"
-  },
-  "512117": {
-    "endDate": "2026-12-04",
-    "fetchedForStart": "2026-11-27",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": 20,
-    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
-  },
   "512118": {
     "endDate": "2026-12-11",
     "fetchedForStart": "2026-12-11",
@@ -3523,6 +2376,30 @@
     "organizerProfileId": null,
     "playersRegistered": 20,
     "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
+  },
+  "512119": {
+    "endDate": "2026-12-18",
+    "fetchedForStart": "2026-12-18",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 20,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "512126": {
+    "endDate": "2026-12-19",
+    "fetchedForStart": "2026-12-16",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 25,
+    "timeControlRaw": "Rapid: 10 minutes for game with 3 seconds increment from move 1"
+  },
+  "512200": {
+    "endDate": "2026-12-10",
+    "fetchedForStart": "2026-12-10",
+    "organizer": "Jones, Jonathan (AUS)",
+    "organizerProfileId": "3242650",
+    "playersRegistered": 50,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
   },
   "512236": {
     "endDate": "2027-01-25",
@@ -3547,14 +2424,6 @@
     "organizerProfileId": "2071320",
     "playersRegistered": 100,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "512719": {
-    "endDate": "2026-12-31",
-    "fetchedForStart": "2026-12-03",
-    "organizer": "Jordan, Brandon Michael (USA)",
-    "organizerProfileId": "39904822",
-    "playersRegistered": 20,
-    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
   },
   "512724": {
     "endDate": "2027-05-12",
@@ -3587,22 +2456,6 @@
     "organizerProfileId": "30953375",
     "playersRegistered": 40,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
-  },
-  "512736": {
-    "endDate": "2026-12-05",
-    "fetchedForStart": "2026-12-05",
-    "organizer": "Nemeth, Jake (USA)",
-    "organizerProfileId": "150101194",
-    "playersRegistered": 4,
-    "timeControlRaw": "Standard: 40 Moves in 60 Min. Del. 30 Sec. /     / 30 Min. Del. 30 Sec."
-  },
-  "512737": {
-    "endDate": "2026-12-06",
-    "fetchedForStart": "2026-12-06",
-    "organizer": "Nemeth, Jake (USA)",
-    "organizerProfileId": "150101194",
-    "playersRegistered": 4,
-    "timeControlRaw": "Standard: 40 Moves in 60 Min. Del. 30 Sec. /     / 30 Min. Del. 30 Sec."
   },
   "512850": {
     "endDate": "2026-12-10",
@@ -3644,13 +2497,37 @@
     "playersRegistered": 50,
     "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
   },
-  "513388": {
-    "endDate": "2026-12-23",
-    "fetchedForStart": "2026-12-02",
-    "organizer": "Chavez, Carlos Alberto (USA)",
-    "organizerProfileId": "30986613",
-    "playersRegistered": 30,
-    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
+  "512968": {
+    "endDate": "2026-12-15",
+    "fetchedForStart": "2026-12-15",
+    "organizer": "Garner, Stephen J (AUS)",
+    "organizerProfileId": "3210995",
+    "playersRegistered": 35,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "512971": {
+    "endDate": "2027-01-19",
+    "fetchedForStart": "2027-01-05",
+    "organizer": "Zworestine, Charles (AUS)",
+    "organizerProfileId": "3205088",
+    "playersRegistered": 50,
+    "timeControlRaw": "Standard: 75 minutes with 30 seconds increment from move 1"
+  },
+  "513313": {
+    "endDate": "2026-12-14",
+    "fetchedForStart": "2026-12-14",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 16,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "513314": {
+    "endDate": "2026-12-07",
+    "fetchedForStart": "2026-12-21",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 16,
+    "timeControlRaw": "Standard: 90min/40moves+30min/end+30sec increment per move starting from move 1"
   },
   "513415": {
     "endDate": null,
@@ -3716,30 +2593,6 @@
     "playersRegistered": 50,
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
   },
-  "513423": {
-    "endDate": "2026-12-08",
-    "fetchedForStart": "2026-12-08",
-    "organizer": "Akobian, Varuzhan (USA)",
-    "organizerProfileId": "13300580",
-    "playersRegistered": 6,
-    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
-  },
-  "513424": {
-    "endDate": null,
-    "fetchedForStart": "2026-12-08",
-    "organizer": null,
-    "organizerProfileId": null,
-    "playersRegistered": null,
-    "timeControlRaw": null
-  },
-  "513425": {
-    "endDate": "2026-12-09",
-    "fetchedForStart": "2026-12-09",
-    "organizer": "Akobian, Varuzhan (USA)",
-    "organizerProfileId": "13300580",
-    "playersRegistered": 6,
-    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
-  },
   "513426": {
     "endDate": "2026-12-11",
     "fetchedForStart": "2026-12-11",
@@ -3803,14 +2656,6 @@
     "organizerProfileId": null,
     "playersRegistered": null,
     "timeControlRaw": null
-  },
-  "513434": {
-    "endDate": "2026-12-09",
-    "fetchedForStart": "2026-12-09",
-    "organizer": "Akobian, Varuzhan (USA)",
-    "organizerProfileId": "13300580",
-    "playersRegistered": 6,
-    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
   },
   "513435": {
     "endDate": null,
@@ -3947,5 +2792,349 @@
     "organizerProfileId": null,
     "playersRegistered": null,
     "timeControlRaw": null
+  },
+  "513798": {
+    "endDate": "2027-07-11",
+    "fetchedForStart": "2027-07-07",
+    "organizer": "Fitzpatrick, Andrew (AUS)",
+    "organizerProfileId": "3206734",
+    "playersRegistered": 40,
+    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
+  },
+  "513799": {
+    "endDate": "2027-07-11",
+    "fetchedForStart": "2027-07-09",
+    "organizer": "Fitzpatrick, Andrew (AUS)",
+    "organizerProfileId": "3206734",
+    "playersRegistered": 60,
+    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
+  },
+  "513800": {
+    "endDate": "2027-07-11",
+    "fetchedForStart": "2027-07-09",
+    "organizer": "Fitzpatrick, Andrew (AUS)",
+    "organizerProfileId": "3206734",
+    "playersRegistered": 60,
+    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
+  },
+  "513802": {
+    "endDate": "2027-02-21",
+    "fetchedForStart": "2027-02-20",
+    "organizer": "Fitzpatrick, Andrew (AUS)",
+    "organizerProfileId": "3206734",
+    "playersRegistered": 60,
+    "timeControlRaw": "Standard: 60 minutes with 30 seconds increment from move 1"
+  },
+  "513807": {
+    "endDate": "2027-03-29",
+    "fetchedForStart": "2027-03-25",
+    "organizer": "Press, Shaun (PNG)",
+    "organizerProfileId": "9100075",
+    "playersRegistered": 70,
+    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
+  },
+  "513808": {
+    "endDate": "2027-03-29",
+    "fetchedForStart": "2027-03-26",
+    "organizer": "Press, Shaun (PNG)",
+    "organizerProfileId": "9100075",
+    "playersRegistered": 70,
+    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
+  },
+  "513809": {
+    "endDate": "2027-03-29",
+    "fetchedForStart": "2027-03-26",
+    "organizer": "Press, Shaun (PNG)",
+    "organizerProfileId": "9100075",
+    "playersRegistered": 70,
+    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
+  },
+  "513811": {
+    "endDate": "2027-03-29",
+    "fetchedForStart": "2027-03-26",
+    "organizer": "Press, Shaun (PNG)",
+    "organizerProfileId": "9100075",
+    "playersRegistered": 70,
+    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
+  },
+  "513812": {
+    "endDate": "2027-03-27",
+    "fetchedForStart": "2027-03-27",
+    "organizer": "Press, Shaun (PNG)",
+    "organizerProfileId": "9100075",
+    "playersRegistered": 80,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "513813": {
+    "endDate": "2027-03-27",
+    "fetchedForStart": "2027-03-27",
+    "organizer": "Press, Shaun (PNG)",
+    "organizerProfileId": "9100075",
+    "playersRegistered": 70,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "513815": {
+    "endDate": "2026-12-17",
+    "fetchedForStart": "2026-12-17",
+    "organizer": "Teymant, Roy (AUS)",
+    "organizerProfileId": "3215555",
+    "playersRegistered": 50,
+    "timeControlRaw": "Blitz: 5 minutes for game with 3 seconds increment from move 1"
+  },
+  "514002": {
+    "endDate": "2026-12-31",
+    "fetchedForStart": "2027-01-09",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 10,
+    "timeControlRaw": "Rapid: 10 minutes for game with 3 seconds increment from move 1"
+  },
+  "514018": {
+    "endDate": "2026-12-14",
+    "fetchedForStart": "2027-01-23",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 10,
+    "timeControlRaw": "Rapid: 10 minutes for game with 3 seconds increment from move 1"
+  },
+  "514031": {
+    "endDate": "2027-01-31",
+    "fetchedForStart": "2027-01-30",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 40,
+    "timeControlRaw": "Standard: 40 minutes for the game with 30 seconds increment from move 1"
+  },
+  "514033": {
+    "endDate": "2026-12-19",
+    "fetchedForStart": "2027-02-10",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 30,
+    "timeControlRaw": "Rapid: 15 minutes for game with 10 seconds increment from move 1"
+  },
+  "514034": {
+    "endDate": "2027-04-17",
+    "fetchedForStart": "2027-04-14",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 35,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "514035": {
+    "endDate": "2027-02-10",
+    "fetchedForStart": "2027-04-14",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 75,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "514036": {
+    "endDate": "2026-12-12",
+    "fetchedForStart": "2027-02-10",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 30,
+    "timeControlRaw": "Rapid: 15 minutes for game with 10 seconds increment from move 1"
+  },
+  "514037": {
+    "endDate": null,
+    "fetchedForStart": "2027-04-17",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": null,
+    "timeControlRaw": null
+  },
+  "514111": {
+    "endDate": "2027-05-06",
+    "fetchedForStart": "2027-05-06",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 30,
+    "timeControlRaw": "Rapid: 15 minutes for game with 5 seconds increment from move 1"
+  },
+  "514112": {
+    "endDate": "2027-06-13",
+    "fetchedForStart": "2027-05-06",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 35,
+    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
+  },
+  "514113": {
+    "endDate": "2027-05-07",
+    "fetchedForStart": "2027-05-07",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 30,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "514114": {
+    "endDate": "2027-05-07",
+    "fetchedForStart": "2027-05-07",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 30,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "514116": {
+    "endDate": "2026-12-20",
+    "fetchedForStart": "2027-05-15",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 10,
+    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
+  },
+  "514117": {
+    "endDate": "2027-06-13",
+    "fetchedForStart": "2027-06-13",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 35,
+    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
+  },
+  "514144": {
+    "endDate": "2027-01-26",
+    "fetchedForStart": "2026-12-14",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 40,
+    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
+  },
+  "514148": {
+    "endDate": "2026-12-18",
+    "fetchedForStart": "2027-01-05",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 50,
+    "timeControlRaw": "Rapid: 25 minutes for game with 10 seconds increment from move 1"
+  },
+  "514150": {
+    "endDate": "2027-02-16",
+    "fetchedForStart": "2027-02-02",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 40,
+    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
+  },
+  "514153": {
+    "endDate": "2027-03-16",
+    "fetchedForStart": "2027-03-02",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 40,
+    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
+  },
+  "514432": {
+    "endDate": "2027-01-07",
+    "fetchedForStart": "2027-01-07",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 20,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "514433": {
+    "endDate": "2027-03-11",
+    "fetchedForStart": "2027-03-11",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 20,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "514434": {
+    "endDate": "2027-10-28",
+    "fetchedForStart": "2027-05-27",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 20,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "514435": {
+    "endDate": "2027-08-19",
+    "fetchedForStart": "2027-08-19",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 20,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "514436": {
+    "endDate": "2027-12-16",
+    "fetchedForStart": "2027-10-28",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 20,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "514438": {
+    "endDate": "2027-01-03",
+    "fetchedForStart": "2027-12-16",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 40,
+    "timeControlRaw": "Standard: All Moves in 80 Min. Incr. 10 Sec. /     /"
+  },
+  "514439": {
+    "endDate": "2027-02-18",
+    "fetchedForStart": "2027-02-18",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 20,
+    "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1"
+  },
+  "514440": {
+    "endDate": "2026-12-21",
+    "fetchedForStart": "2027-04-15",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 26,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "514441": {
+    "endDate": "2026-12-09",
+    "fetchedForStart": "2027-06-17",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 40,
+    "timeControlRaw": "Standard: 30 minutes for game with 30 seconds increment from move 1"
+  },
+  "514442": {
+    "endDate": "2026-12-21",
+    "fetchedForStart": "2026-12-21",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 26,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "514869": {
+    "endDate": "2027-01-11",
+    "fetchedForStart": "2027-01-02",
+    "organizer": "Depasquale, Chris (AUS)",
+    "organizerProfileId": "3200213",
+    "playersRegistered": 120,
+    "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1"
+  },
+  "514870": {
+    "endDate": "2027-01-11",
+    "fetchedForStart": "2027-01-02",
+    "organizer": "Depasquale, Chris (AUS)",
+    "organizerProfileId": "3200213",
+    "playersRegistered": 120,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "514982": {
+    "endDate": "2026-12-11",
+    "fetchedForStart": "2026-12-11",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 40,
+    "timeControlRaw": "Blitz: 3 minutes for game with 2 seconds increment from move 1"
+  },
+  "515229": {
+    "endDate": "2026-12-18",
+    "fetchedForStart": "2026-12-14",
+    "organizer": null,
+    "organizerProfileId": null,
+    "playersRegistered": 40,
+    "timeControlRaw": "Rapid: 10 minutes for game with 3 seconds increment from move 1"
   }
 }
