@@ -38,18 +38,18 @@ ROOT = Path(__file__).parent.parent
 # terms given tournaments are listed weeks ahead.
 DEFAULT_MAX_STALE_DAYS = 2
 
-# ratings.fide.com is only intermittently reachable from GitHub-hosted runners:
-# in a sample of six scheduled runs in mid-November 2026, two fetched all four
-# countries and the other four hit a ConnectTimeout on every one. The FIDE
-# scraper runs in every scheduled scrape and a run that gets through updates the
-# archive, so the data stays fresh, but only about one run in three counts. A
-# 2-day threshold would therefore fire on an unlucky streak that still ends by
-# itself; 7 days only trips when FIDE has been unreachable for a long stretch.
+# ratings.fide.com is only intermittently reachable from GitHub-hosted runners.
+# The FIDE scraper runs in every scheduled scrape and a run that gets through
+# updates the archive, but few do: about one run in three in a mid-November 2026
+# sample, and only one in twelve between 4 and 10 December (the others hit a
+# ConnectTimeout on every country), which left a 10-day gap between updates.
+# FIDE listings are published weeks ahead and a two-week-old copy is still fine
+# for this site, so the alert only fires after 14 days without a success.
 #
-# That is also a wide blind spot: if the success rate dropped much further, a
-# week of staleness would pass unnoticed. Tighten this if FIDE becomes
-# reachable more reliably (for example from a self-hosted runner).
-FIDE_MAX_STALE_DAYS = 7
+# That is a wide blind spot: if FIDE stopped working altogether, two weeks would
+# pass before this said so. Tighten it if FIDE becomes reachable more reliably
+# (for example from a self-hosted runner or a more frequent FIDE-only job).
+FIDE_MAX_STALE_DAYS = 14
 
 SOURCES = [
     ("chess-results", ROOT / "public" / "data" / "archive.json", DEFAULT_MAX_STALE_DAYS,
