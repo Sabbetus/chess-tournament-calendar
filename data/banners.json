@@ -1,0 +1,76 @@
+{
+  "_comment": "Nordic Chess Festival banners. Each page view shows one of 'banners' at random (never the same one twice in a row), see src/lib/ncfBanner.ts. They all use the shared 'copy' unless a banner has its own 'copy'. Photos are public/ncf-banner/<name>.webp (desktop, 320x291) and <name>-m.webp (phones, 480x400); a banner lists four, and phones show the first two. 'path' is appended to the festival site's address; optional 'showFrom' / 'showUntil' (YYYY-MM-DD) limit when a banner runs; 'weight' (default 1) makes it more or less likely.",
+  "site": {
+    "en": "https://nordicchess.fi/",
+    "fi": "https://nordicchess.fi/fi/",
+    "es": "https://nordicchess.fi/",
+    "pt": "https://nordicchess.fi/",
+    "de": "https://nordicchess.fi/",
+    "cs": "https://nordicchess.fi/"
+  },
+  "close": {
+    "en": "Hide for a week",
+    "fi": "Piilota viikoksi",
+    "es": "Ocultar durante una semana",
+    "pt": "Ocultar por uma semana",
+    "de": "Eine Woche ausblenden",
+    "cs": "Skrýt na týden"
+  },
+  "copy": {
+    "en": {
+      "meta": "9-round open in Finland · June 2027",
+      "tag": "Grandmasters, content creators",
+      "tagEm": "and you, across the board",
+      "cta": "Learn more & register →"
+    },
+    "fi": {
+      "meta": "9 kierroksen avoin turnaus · kesäkuu 2027",
+      "tag": "Suurmestareita, sisällöntuottajia",
+      "tagEm": "ja sinä, laudan toisella puolella",
+      "cta": "Lue lisää ja ilmoittaudu →"
+    },
+    "es": {
+      "meta": "Open de 9 rondas en Finlandia · junio 2027",
+      "tag": "Grandes maestros, creadores de contenido",
+      "tagEm": "y tú, al otro lado del tablero",
+      "cta": "Más información e inscripción →"
+    },
+    "pt": {
+      "meta": "Open de 9 rondas na Finlândia · junho de 2027",
+      "tag": "Grandes mestres, criadores de conteúdo",
+      "tagEm": "e você, do outro lado do tabuleiro",
+      "cta": "Saiba mais e inscreva-se →"
+    },
+    "de": {
+      "meta": "9-Runden-Open in Finnland · Juni 2027",
+      "tag": "Großmeister, Content Creator",
+      "tagEm": "und du, am anderen Brett",
+      "cta": "Mehr erfahren und anmelden →"
+    },
+    "cs": {
+      "meta": "Open na 9 kol ve Finsku · červen 2027",
+      "tag": "Velmistři, tvůrci obsahu",
+      "tagEm": "a vy, naproti u šachovnice",
+      "cta": "Více informací a registrace →"
+    }
+  },
+  "photos": {
+    "nigel-short": "Nigel Short",
+    "eric-rosen": "Eric Rosen",
+    "bodhana-sivanandan": "Bodhana Sivanandan",
+    "alexandra-prado": "Alexandra Prado"
+  },
+  "banners": [
+    {
+      "id": "guests",
+      "weight": 1,
+      "path": "",
+      "photos": [
+        "nigel-short",
+        "eric-rosen",
+        "bodhana-sivanandan",
+        "alexandra-prado"
+      ]
+    }
+  ]
+}

@@ -1,85 +1,69 @@
-// Nordic Chess Festival partner banner: copy per language (from the banner
-// package) and the one markup template, used both when a page is rendered at
-// build time and by the script that fills the banner slot on tournament pages.
-const COPY: Record<string, { href: string; meta: string; tag: string; tagEm: string; cta: string; close: string }> = {
-  "en": {
-    "close": "Hide for a week",
-    "href": "https://nordicchess.fi/?utm_source=chesstournamentcalendar.com&utm_medium=banner&utm_campaign=festival-2027",
-    "meta": "9-round open in Finland · June 2027",
-    "tag": "Grandmasters, content creators",
-    "tagEm": "and you, across the board",
-    "cta": "Learn more & register →"
-  },
-  "fi": {
-    "close": "Piilota viikoksi",
-    "href": "https://nordicchess.fi/fi/?utm_source=chesstournamentcalendar.com&utm_medium=banner&utm_campaign=festival-2027",
-    "meta": "9 kierroksen avoin turnaus · kesäkuu 2027",
-    "tag": "Suurmestareita, sisällöntuottajia",
-    "tagEm": "ja sinä, laudan toisella puolella",
-    "cta": "Lue lisää ja ilmoittaudu →"
-  },
-  "es": {
-    "close": "Ocultar durante una semana",
-    "href": "https://nordicchess.fi/?utm_source=chesstournamentcalendar.com&utm_medium=banner&utm_campaign=festival-2027",
-    "meta": "Open de 9 rondas en Finlandia · junio 2027",
-    "tag": "Grandes maestros, creadores de contenido",
-    "tagEm": "y tú, al otro lado del tablero",
-    "cta": "Más información e inscripción →"
-  },
-  "pt": {
-    "close": "Ocultar por uma semana",
-    "href": "https://nordicchess.fi/?utm_source=chesstournamentcalendar.com&utm_medium=banner&utm_campaign=festival-2027",
-    "meta": "Open de 9 rondas na Finlândia · junho de 2027",
-    "tag": "Grandes mestres, criadores de conteúdo",
-    "tagEm": "e você, do outro lado do tabuleiro",
-    "cta": "Saiba mais e inscreva-se →"
-  },
-  "de": {
-    "close": "Eine Woche ausblenden",
-    "href": "https://nordicchess.fi/?utm_source=chesstournamentcalendar.com&utm_medium=banner&utm_campaign=festival-2027",
-    "meta": "9-Runden-Open in Finnland · Juni 2027",
-    "tag": "Großmeister, Content Creator",
-    "tagEm": "und du, am anderen Brett",
-    "cta": "Mehr erfahren und anmelden →"
-  },
-  "cs": {
-    "close": "Skrýt na týden",
-    "href": "https://nordicchess.fi/?utm_source=chesstournamentcalendar.com&utm_medium=banner&utm_campaign=festival-2027",
-    "meta": "Open na 9 kol ve Finsku · červen 2027",
-    "tag": "Velmistři, tvůrci obsahu",
-    "tagEm": "a vy, naproti u šachovnice",
-    "cta": "Více informací a registrace →"
-  }
-};
+// Nordic Chess Festival partner banners. The content lives in data/banners.json
+// (loaded by ncfBannerData.ts); this file turns one entry into markup and
+// chooses which entry a page shows.
+// Used by the script in components/NcfBanner.astro, which fills every page's
+// banner slot in the browser (the pages themselves are static, so the choice
+// has to be made there for each page view).
+export interface BannerCopy { meta: string; tag: string; tagEm: string; cta: string }
+export interface Banner {
+  id: string;
+  weight?: number;
+  path?: string;
+  photos: string[];
+  showFrom?: string;
+  showUntil?: string;
+  copy?: Record<string, BannerCopy>; // only if it differs from the shared copy
+}
 
-// [file, name, hasPhoneCrop]. On phones only the first two photos show, larger,
-// using their own phone crops (-m files, 480 px wide).
-const FACES: [string, string, boolean][] = [
-  ['nigel-short', 'Nigel Short', true],
-  ['eric-rosen', 'Eric Rosen', true],
-  ['bodhana-sivanandan', 'Bodhana Sivanandan', false],
-  ['alexandra-prado', 'Alexandra Prado', false],
-];
+// The shared parts of data/banners.json.
+export interface BannerConfig {
+  site: Record<string, string>;   // festival site address per language
+  close: Record<string, string>;  // "hide" button label per language
+  copy: Record<string, BannerCopy>; // the text every banner uses unless it has its own
+  photos: Record<string, string>; // photo file -> alt text
+}
 
-// Hiding the banner is remembered in this browser for a week; see HIDE_KEY in
-// NcfBanner.astro and the early check in layouts/Base.astro.
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
 
-export function bannerHTML(lang: string): string {
-  const c = COPY[lang] ?? COPY.en;
-  const faces = FACES.map(([file, name, phone]) => {
-    const img = `<img src="/ncf-banner/${file}.webp" width="320" height="291" alt="${esc(name)}" loading="lazy">`;
-    const pic = phone
+// Which banner to show: one that is running today, not the one shown last (so
+// the banner changes from page to page), at random by weight.
+export function pickBanner(
+  banners: Banner[],
+  { lastId = '', today = new Date().toISOString().slice(0, 10), rand = Math.random }: { lastId?: string; today?: string; rand?: () => number } = {},
+): Banner | null {
+  const running = banners.filter((b) => (!b.showFrom || b.showFrom <= today) && (!b.showUntil || today <= b.showUntil));
+  const pool = running.length > 1 ? running.filter((b) => b.id !== lastId) : running;
+  if (!pool.length) return null;
+  const total = pool.reduce((n, b) => n + (b.weight ?? 1), 0);
+  let r = rand() * total;
+  for (const b of pool) {
+    r -= b.weight ?? 1;
+    if (r < 0) return b;
+  }
+  return pool[pool.length - 1];
+}
+
+export function bannerHref(banner: Banner, lang: string, config: BannerConfig): string {
+  const base = config.site[lang] ?? config.site.en;
+  return `${base}${banner.path ?? ''}?utm_source=chesstournamentcalendar.com&utm_medium=banner&utm_campaign=festival-2027&utm_content=${banner.id}`;
+}
+
+export function bannerHTML(banner: Banner, lang: string, config: BannerConfig): string {
+  const c = banner.copy?.[lang] ?? config.copy[lang] ?? config.copy.en;
+  const faces = banner.photos.map((file, i) => {
+    const img = `<img src="/ncf-banner/${file}.webp" width="320" height="291" alt="${esc(config.photos[file] ?? '')}" loading="lazy">`;
+    // Phones show the first two photos, larger, from their own crops.
+    const pic = i < 2
       ? `<picture><source media="(max-width: 760px)" srcset="/ncf-banner/${file}-m.webp">${img}</picture>`
       : img;
     return `<span class="ncf-face">${pic}</span>`;
   }).join('');
-  return `<div class="ncf-wrap"><a class="ncf-banner" href="${esc(c.href)}" lang="${esc(lang)}" target="_blank" rel="noopener">`
+  return `<div class="ncf-wrap"><a class="ncf-banner" href="${esc(bannerHref(banner, lang, config))}" lang="${esc(lang)}" target="_blank" rel="noopener">`
     + `<div class="ncf-body">`
     + `<p class="ncf-title">Nordic <em>Chess</em> Festival</p>`
     + `<div class="ncf-meta">${esc(c.meta)}</div>`
     + `<p class="ncf-tag">${esc(c.tag)} <em>${esc(c.tagEm)}</em></p>`
     + `<span class="ncf-cta">${esc(c.cta)}</span></div>`
     + `<div class="ncf-faces">${faces}</div></a>`
-    + `<button type="button" class="ncf-close" aria-label="${esc(c.close)}"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 1l8 8M9 1L1 9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg></button></div>`;
+    + `<button type="button" class="ncf-close" aria-label="${esc(config.close[lang] ?? config.close.en)}"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 1l8 8M9 1L1 9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg></button></div>`;
 }

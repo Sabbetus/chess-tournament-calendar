@@ -9,9 +9,9 @@ export interface Props {
   lang?: string;
   currentPath?: string;
   noindex?: boolean;
-  // Festival banner at the top of the page: rendered in place, filled in by a
-  // script (the ~60k tournament pages, to keep their size down), or left out.
-  banner?: 'inline' | 'client' | 'none';
+  // Festival banner above the header ('inline'), or left out ('none': the
+  // tournament pages place it under the map themselves).
+  banner?: 'inline' | 'none';
 }
 const {
   title = 'Chess Tournament Calendar',
@@ -149,7 +149,7 @@ const pawnIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"
 </head>
 <body>
   {banner !== 'none' && (
-    <div class="ncf-top"><NcfBanner lang={lang} client={banner === 'client'} /></div>
+    <div class="ncf-top"><NcfBanner lang={lang} /></div>
   )}
   <header>
     <div class="header-inner">

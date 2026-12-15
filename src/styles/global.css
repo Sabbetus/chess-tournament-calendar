@@ -1193,6 +1193,11 @@ footer p a:hover { color: var(--text); }
 .ncf-hidden .ncf-wrap, .ncf-hidden .ncf-slot { display: none; }
 /* Reserves the banner's height while the script fills the slot, so nothing jumps. */
 .ncf-slot { display: flow-root; min-height: 165px; }
+/* Until the script fills the slot, a quiet placeholder of the same size, then the banner fades in. */
+.ncf-slot:not(.ncf-filled)::before { content: ""; display: block; height: 141px; margin: 12px 0; border: 1px solid rgba(255,255,255,.09); border-radius: 4px; background: #0a0a0a; }
+.ncf-filled .ncf-wrap { animation: ncf-in .25s ease-out; }
+@keyframes ncf-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .ncf-filled .ncf-wrap { animation: none; } }
 
 @media (max-width: 760px) {
   .ncf-wrap { margin: 10px 0; }
@@ -1206,14 +1211,17 @@ footer p a:hover { color: var(--text); }
   .ncf-face { flex: 1; width: auto; height: 150px; }
   .ncf-face:nth-child(n+3) { display: none; } /* phones: just the first two photos, bigger */
   .ncf-slot { min-height: 272px; }
+  .ncf-slot:not(.ncf-filled)::before { height: 252px; margin: 10px 0; }
 }
 
 /* On tournament pages the banner sits under the map instead of above the header. */
 .ncf-inline { margin: 2rem 0; }
 .ncf-inline .ncf-wrap { margin: 0; }
 .ncf-inline .ncf-slot { min-height: 141px; }
+.ncf-inline .ncf-slot:not(.ncf-filled)::before { margin: 0; }
 .ncf-hidden .ncf-inline { display: none; }
 @media (max-width: 760px) {
   .ncf-inline { margin: 1.5rem 0; }
   .ncf-inline .ncf-slot { min-height: 252px; }
+  .ncf-inline .ncf-slot:not(.ncf-filled)::before { height: 252px; }
 }

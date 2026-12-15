@@ -1,28 +1,36 @@
 ---
-// Partner banner for the Nordic Chess Festival (copy and markup in
-// src/lib/ncfBanner.ts, styles scoped to .ncf-banner in global.css, photos in
-// public/ncf-banner/).
-//
-// Rendered into the page by default (the "x" hides it sitewide for a week). With `client`, the page only carries an
-// empty slot that a small shared script fills in: used on the ~60k tournament
-// pages, where repeating the markup would add around 90 MB to the site.
-import { bannerHTML } from '../lib/ncfBanner.ts';
+// Partner banner for the Nordic Chess Festival: an empty slot that a small
+// shared script fills in the browser, so every page view can show a different
+// banner (the pages are static HTML). Content in data/banners.json, markup and
+// choice in src/lib/ncfBanner.ts, styles scoped to .ncf-* in global.css, photos
+// in public/ncf-banner/. The "x" hides the banner sitewide for a week.
 export interface Props {
   lang?: string;
-  client?: boolean;
 }
-const { lang = 'en', client = false } = Astro.props;
+const { lang = 'en' } = Astro.props;
 ---
-{client
-  ? <div class="ncf-slot" data-lang={lang}></div>
-  : <Fragment set:html={bannerHTML(lang)} />}
+<div class="ncf-slot" data-lang={lang}></div>
 <script>
-  import { bannerHTML } from '../lib/ncfBanner.ts';
-  // Tournament pages: fill the slot (unless the banner is hidden).
-  document.querySelectorAll<HTMLElement>('.ncf-slot').forEach((el) => {
-    el.innerHTML = bannerHTML(el.dataset.lang || 'en');
-  });
-  // The close button hides the banner on every page for a week. Layouts/Base.astro
+  import { bannerHTML, pickBanner } from '../lib/ncfBanner.ts';
+  import { BANNERS, CONFIG } from '../lib/ncfBannerData.ts';
+
+  // Don't show the same banner twice in a row: the last one is remembered in the browser.
+  const LAST_KEY = 'ctc-ncf-last';
+  const slots = document.querySelectorAll<HTMLElement>('.ncf-slot');
+  if (slots.length && !document.documentElement.classList.contains('ncf-hidden')) {
+    let lastId = '';
+    try { lastId = localStorage.getItem(LAST_KEY) || ''; } catch (err) {}
+    const banner = pickBanner(BANNERS, { lastId });
+    if (banner) {
+      slots.forEach((el) => {
+        el.innerHTML = bannerHTML(banner, el.dataset.lang || 'en', CONFIG);
+        el.classList.add('ncf-filled');
+      });
+      try { localStorage.setItem(LAST_KEY, banner.id); } catch (err) {}
+    }
+  }
+
+  // The close button hides the banner on every page for a week. layouts/Base.astro
   // checks the same key before the page paints, so it doesn't flash back in.
   document.addEventListener('click', (e) => {
     if (!(e.target as Element).closest('.ncf-close')) return;

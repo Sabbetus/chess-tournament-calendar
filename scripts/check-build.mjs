@@ -71,7 +71,7 @@ check(/id="tournament-list"/.test(read('index.html')), 'homepage has the tournam
 // The Nordic Chess Festival banner is on every page type: rendered into the
 // page, or (tournament pages) as the slot a shared script fills.
 for (const p of ['index.html', 'fi/index.html', 'country/finland/index.html', 'continent/europe/index.html', 'about/index.html', 'privacy/index.html', 'contact/index.html']) {
-  check(/class="ncf-banner"/.test(read(p)), `${p}: has the festival banner`);
+  check(/class="ncf-slot"/.test(read(p)), `${p}: has the festival banner slot`);
 }
 const slotSlug = sample[0].slug;
 check(/class="ncf-slot"/.test(read(`tournament/${slotSlug}/index.html`)), 'tournament page has the banner slot');
