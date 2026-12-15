@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { pickBanner, bannerHTML, bannerHref } from '../src/lib/ncfBanner.ts';
+import { pickBanner, bannerHTML, bannerHref, bannerVariants } from '../src/lib/ncfBanner.ts';
 
 const data = JSON.parse(fs.readFileSync('data/banners.json', 'utf8'));
 const BANNERS = data.banners;
@@ -53,7 +53,19 @@ test('every real banner has copy in all languages and photos that exist', () => 
     assert.equal(b.photos.length, 4, `${b.id} has four photos`);
     for (const p of b.photos) {
       assert.ok(fs.existsSync(`public/ncf-banner/${p}.webp`), `${p}.webp`);
-      assert.ok(fs.existsSync(`public/ncf-banner/${p}-m.webp`) || b.photos.indexOf(p) > 1, `${p}-m.webp`);
+      assert.ok(fs.existsSync(`public/ncf-banner/${p}-m.webp`), `${p}-m.webp`);
     }
   }
+});
+
+test('on phones each banner becomes two pairs of photos', () => {
+  const v = bannerVariants([mk('x', { photos: ['1', '2', '3', '4'] })], true);
+  assert.deepEqual(v.map((b) => [b.id, b.photos]), [['x-1', ['1', '2']], ['x-2', ['3', '4']]]);
+  const custom = bannerVariants([mk('y', { photos: ['1', '2', '3', '4'], phone: [['4', '1']] })], true);
+  assert.deepEqual(custom.map((b) => [b.id, b.photos]), [['y-1', ['4', '1']]]);
+  assert.deepEqual(bannerVariants([A, B], false), [A, B]);
+});
+
+test('every photo in the data file is named', () => {
+  for (const b of BANNERS) for (const p of b.photos) assert.ok(data.photos[p], `alt text for ${p}`);
 });

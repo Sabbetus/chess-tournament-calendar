@@ -11,7 +11,7 @@ const { lang = 'en' } = Astro.props;
 ---
 <div class="ncf-slot" data-lang={lang}></div>
 <script>
-  import { bannerHTML, pickBanner } from '../lib/ncfBanner.ts';
+  import { bannerHTML, bannerVariants, pickBanner } from '../lib/ncfBanner.ts';
   import { BANNERS, CONFIG } from '../lib/ncfBannerData.ts';
 
   // Don't show the same banner twice in a row: the last one is remembered in the browser.
@@ -20,7 +20,8 @@ const { lang = 'en' } = Astro.props;
   if (slots.length && !document.documentElement.classList.contains('ncf-hidden')) {
     let lastId = '';
     try { lastId = localStorage.getItem(LAST_KEY) || ''; } catch (err) {}
-    const banner = pickBanner(BANNERS, { lastId });
+    const phone = window.matchMedia('(max-width: 760px)').matches;
+    const banner = pickBanner(bannerVariants(BANNERS, phone), { lastId });
     if (banner) {
       slots.forEach((el) => {
         el.innerHTML = bannerHTML(banner, el.dataset.lang || 'en', CONFIG);

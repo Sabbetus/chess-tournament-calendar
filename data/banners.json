@@ -1,5 +1,5 @@
 {
-  "_comment": "Nordic Chess Festival banners. Each page view shows one of 'banners' at random (never the same one twice in a row), see src/lib/ncfBanner.ts. They all use the shared 'copy' unless a banner has its own 'copy'. Photos are public/ncf-banner/<name>.webp (desktop, 320x291) and <name>-m.webp (phones, 480x400); a banner lists four, and phones show the first two. 'path' is appended to the festival site's address; optional 'showFrom' / 'showUntil' (YYYY-MM-DD) limit when a banner runs; 'weight' (default 1) makes it more or less likely.",
+  "_comment": "Nordic Chess Festival banners. Each page view shows one of 'banners' at random (never the same one twice in a row), see src/lib/ncfBanner.ts. They all use the shared 'copy' unless a banner has its own 'copy'. Every photo in 'photos' needs public/ncf-banner/<name>.webp (desktop, 320x291) and <name>-m.webp (phones, 480x400). A banner lists four photos. Phones show two at a time, so on a phone each banner becomes two: photos 1-2 and photos 3-4 (or the pairs listed in 'phone'). 'path' is appended to the festival site's address; optional 'showFrom' / 'showUntil' (YYYY-MM-DD) limit when a banner runs; 'weight' (default 1) makes it more or less likely.",
   "site": {
     "en": "https://nordicchess.fi/",
     "fi": "https://nordicchess.fi/fi/",
@@ -58,7 +58,13 @@
     "nigel-short": "Nigel Short",
     "eric-rosen": "Eric Rosen",
     "bodhana-sivanandan": "Bodhana Sivanandan",
-    "alexandra-prado": "Alexandra Prado"
+    "alexandra-prado": "Alexandra Prado",
+    "tomi-nyback": "Tomi Nybäck",
+    "sarunas-sulskis": "Šarūnas Šulskis",
+    "boris-chatalbashev": "Boris Chatalbashev",
+    "allan-stig-rasmussen": "Allan Stig Rasmussen",
+    "alba-de-lomas-busquets": "Alba de Lomas Busquets",
+    "mika-karttunen": "Mika Karttunen"
   },
   "banners": [
     {
@@ -70,6 +76,28 @@
         "eric-rosen",
         "bodhana-sivanandan",
         "alexandra-prado"
+      ]
+    },
+    {
+      "id": "grandmasters",
+      "weight": 1,
+      "path": "",
+      "photos": [
+        "tomi-nyback",
+        "sarunas-sulskis",
+        "boris-chatalbashev",
+        "allan-stig-rasmussen"
+      ]
+    },
+    {
+      "id": "creators",
+      "weight": 1,
+      "path": "",
+      "photos": [
+        "eric-rosen",
+        "alba-de-lomas-busquets",
+        "alexandra-prado",
+        "mika-karttunen"
       ]
     }
   ]

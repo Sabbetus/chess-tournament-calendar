@@ -10,6 +10,7 @@ export interface Banner {
   weight?: number;
   path?: string;
   photos: string[];
+  phone?: string[][]; // photo pairs for phones; default: photos 1-2 and photos 3-4
   showFrom?: string;
   showUntil?: string;
   copy?: Record<string, BannerCopy>; // only if it differs from the shared copy
@@ -24,6 +25,17 @@ export interface BannerConfig {
 }
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+
+// Phones show two photos at a time, so there each banner is offered as two
+// banners (photos 1-2 and 3-4, or the pairs it lists), which gives phones more
+// variety. Desktop shows the banners as they are.
+export function bannerVariants(banners: Banner[], phone: boolean): Banner[] {
+  if (!phone) return banners;
+  return banners.flatMap((b) => {
+    const pairs = b.phone ?? [b.photos.slice(0, 2), b.photos.slice(2, 4)].filter((p) => p.length);
+    return pairs.map((photos, i) => ({ ...b, id: `${b.id}-${i + 1}`, photos }));
+  });
+}
 
 // Which banner to show: one that is running today, not the one shown last (so
 // the banner changes from page to page), at random by weight.
