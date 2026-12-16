@@ -1116,8 +1116,6 @@ footer p a:hover { color: var(--text); }
   .filters-actions {
     display: flex;
     gap: 0.6rem;
-    position: sticky;
-    bottom: 0.6rem;
     margin-top: 0.4rem;
   }
   .filters-actions .filter-reset { flex: 0 0 auto; align-self: stretch; padding: 0 1rem; }

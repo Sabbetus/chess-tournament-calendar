@@ -292,6 +292,14 @@ export function initTournamentList(cfg: ListConfig) {
   function setFiltersOpen(open: boolean) {
     filtersEl.classList.toggle('open', open);
     filtersToggle.setAttribute('aria-expanded', String(open));
+    // If the panel's last row (Reset / Show results) ends up below the bottom of the screen, scroll just far
+    // enough to bring it into view, once. After that nothing moves on its own.
+    if (open) {
+      requestAnimationFrame(() => {
+        const overflow = filtersApply.getBoundingClientRect().bottom - (window.innerHeight - 12);
+        if (overflow > 0) window.scrollBy({ top: overflow, behavior: 'smooth' });
+      });
+    }
   }
   filtersToggle.addEventListener('click', () => setFiltersOpen(!filtersEl.classList.contains('open')));
   filtersApply.addEventListener('click', () => {
