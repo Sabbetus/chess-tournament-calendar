@@ -137,7 +137,7 @@ const breadcrumbSchema = {
 };
 ---
 
-<Base title={pageTitle} description={pageDesc} lang={lang} currentPath={currentPath}>
+<Base banner="none" title={pageTitle} description={pageDesc} lang={lang} currentPath={currentPath}>
   <script type="application/ld+json" set:html={JSON.stringify(eventSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
 
@@ -148,6 +148,8 @@ const breadcrumbSchema = {
   <h1 class="location-heading">{t.continent_tournaments_in} {continentName}</h1>
 
   <TournamentListPage
+
+    listBanner
     t={t}
     lang={lang}
     basePath=""

@@ -1,5 +1,6 @@
 ---
 import TournamentCard from './TournamentCard.astro';
+import NcfBanner from './NcfBanner.astro';
 import { CONTINENT_SLUGS } from '../lib/locationSlug.ts';
 
 export interface Props {
@@ -30,6 +31,9 @@ export interface Props {
   lockedLabel?: string;
   activeContinentCode?: string;
   selectedCountryValue?: string;
+  // Show the festival banner inside the list (country and continent pages): after the 20th row of a long
+  // list, at the end of a short one. See placeBanner in src/scripts/tournamentList.ts.
+  listBanner?: boolean;
 }
 
 const {
@@ -38,7 +42,7 @@ const {
   continentsSorted, allCount, monthCounts, monthNames, lastUpdated,
   dataUrl, renderOnLoad,
   lockedCountry, lockedContinent, lockedLabel,
-  activeContinentCode = '', selectedCountryValue = '',
+  activeContinentCode = '', selectedCountryValue = '', listBanner = false,
 } = Astro.props;
 
 const listConfig = {
@@ -178,6 +182,7 @@ const listConfig = {
       </li>
     )
   }
+  {listBanner && <li class="ncf-list-break" id="ncf-list-break"><NcfBanner lang={lang} /></li>}
 </ul>
 
 <button class="load-more" id="load-more" style={totalCount <= pageSize ? 'display:none' : ''}>

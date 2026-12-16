@@ -225,6 +225,23 @@ export function initTournamentList(cfg: ListConfig) {
     return `<li class="month-separator"><span class="month-separator-label">${label}</span></li>`;
   }
 
+  // ── Festival banner inside the list (country and continent pages) ──
+  // A long list gets the banner as a break after its 20th row; a short one gets it at the end. The count is
+  // of the rows currently matching the filters, so the banner moves as the filters change. The pinned featured
+  // row is not counted, and a month heading that follows row 20 stays below the banner.
+  const bannerLi = document.getElementById('ncf-list-break');
+  const BANNER_AFTER_ROW = 20;
+  function placeBanner(matching: number) {
+    if (!bannerLi) return;
+    const rows = list.querySelectorAll('.trow:not(.trow-featured)');
+    if (matching > BANNER_AFTER_ROW && rows.length >= BANNER_AFTER_ROW) {
+      rows[BANNER_AFTER_ROW - 1].after(bannerLi);
+    } else if (list.lastElementChild !== bannerLi) {
+      list.appendChild(bannerLi);
+    }
+  }
+  placeBanner(Number(document.getElementById('total-count')?.textContent) || 0);
+
   function renderFromScratch() {
     list.querySelectorAll('.trow:not(.trow-featured), .month-separator').forEach((el) => el.remove());
     renderedCount = 0;
@@ -261,6 +278,7 @@ export function initTournamentList(cfg: ListConfig) {
     totalEl.textContent = String(filtered.length);
     loadMoreBtn.style.display = renderedCount < filtered.length ? '' : 'none';
     updateMobileFilterUi(filtered.length);
+    placeBanner(filtered.length);
     noResults.style.display = filtered.length === 0 ? 'block' : 'none';
     if (filtered.length === 0 && noResultsSummary) {
       const summary = activeFiltersSummary();

@@ -1238,3 +1238,16 @@ footer p a:hover { color: var(--text); }
 @media (max-width: 360px) {
   .ncf-cta { font-size: 11px; letter-spacing: .06em; }
 }
+
+/* The festival banner inside the tournament list (country and continent pages): a band that breaks the list. */
+.ncf-list-break { list-style: none; padding: 1rem; background: var(--bg); border-bottom: 1px solid var(--border); }
+.ncf-list-break:last-child { border-bottom: none; }
+.ncf-list-break .ncf-wrap { margin: 0; }
+.ncf-list-break .ncf-slot { min-height: 141px; }
+.ncf-list-break .ncf-slot:not(.ncf-filled)::before { margin: 0; }
+.ncf-hidden .ncf-list-break { display: none; }
+@media (max-width: 760px) {
+  .ncf-list-break { padding: 0.75rem; }
+  .ncf-list-break .ncf-slot { min-height: 252px; }
+  .ncf-list-break .ncf-slot:not(.ncf-filled)::before { height: 252px; margin: 0; }
+}
