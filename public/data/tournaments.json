@@ -132,7 +132,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": -1
   },
   {
     "id": "chess-results-1519071",
@@ -226,8 +226,8 @@
     "countryCode": "IN",
     "rounds": null,
     "timeControl": "Rapid",
-    "timeControlRaw": "10 minutes for game with 5 seconds increment from move 1",
-    "playersRegistered": 849,
+    "timeControlRaw": "10 minutes for game with 5 seconds increment from move 1 (Delay mode)",
+    "playersRegistered": 867,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -240,7 +240,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 79
+    "playersTrend": 97
   },
   {
     "id": "chess-results-1547837",
@@ -267,7 +267,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": -3
+    "playersTrend": -2
   },
   {
     "id": "chess-results-1548786",
@@ -281,7 +281,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "7 minutes plus 3 second per move",
-    "playersRegistered": 8,
+    "playersRegistered": 10,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -294,7 +294,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1550829",
@@ -348,7 +348,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 8
+    "playersTrend": 7
   },
   {
     "id": "chess-results-1556149",
@@ -416,7 +416,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "7 min/partiu + 3 s/ťah",
-    "playersRegistered": 28,
+    "playersRegistered": 40,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -429,7 +429,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 5
+    "playersTrend": 17
   },
   {
     "id": "chess-results-1561015",
@@ -443,7 +443,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "7 min/partiu + 3 s/ťah",
-    "playersRegistered": 2,
+    "playersRegistered": 5,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -456,7 +456,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1563589",
@@ -497,7 +497,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "8 min + 4 sec per move",
-    "playersRegistered": 27,
+    "playersRegistered": 28,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -510,7 +510,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 3
+    "playersTrend": 5
   },
   {
     "id": "chess-results-1566282",
@@ -551,7 +551,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "15 MENIT + 5 DETIK",
-    "playersRegistered": 43,
+    "playersRegistered": 46,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -564,7 +564,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 14
+    "playersTrend": 17
   },
   {
     "id": "chess-results-1566567",
@@ -578,7 +578,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "15 MENIT + 5 DETIK",
-    "playersRegistered": 39,
+    "playersRegistered": 41,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -591,7 +591,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 11
+    "playersTrend": 13
   },
   {
     "id": "chess-results-1566244",
@@ -767,7 +767,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "15 mins + 5 secs added from move 1",
-    "playersRegistered": 33,
+    "playersRegistered": 39,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -780,7 +780,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 7
+    "playersTrend": 13
   },
   {
     "id": "chess-results-1568525",
@@ -794,7 +794,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "15 mins + 5 secs added from move 1",
-    "playersRegistered": 32,
+    "playersRegistered": 38,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -807,7 +807,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 6
+    "playersTrend": 12
   },
   {
     "id": "chess-results-1568486",
@@ -821,7 +821,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": null,
-    "playersRegistered": 144,
+    "playersRegistered": 159,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -834,7 +834,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 15
   },
   {
     "id": "chess-results-1568992",
@@ -848,7 +848,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "60 min + 30 sec",
-    "playersRegistered": 29,
+    "playersRegistered": 30,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -902,7 +902,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": null,
-    "playersRegistered": 55,
+    "playersRegistered": 67,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -1000,7 +1000,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 21
+    "playersTrend": 18
   },
   {
     "id": "chess-results-1470443",
@@ -1108,7 +1108,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 2
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1548785",
@@ -1122,7 +1122,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "7 minutes plus 3 second per move",
-    "playersRegistered": 13,
+    "playersRegistered": 14,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -1135,7 +1135,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1557354",
@@ -1149,7 +1149,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "7 MIN + 3 SEG",
-    "playersRegistered": 48,
+    "playersRegistered": 56,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -1162,7 +1162,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 14
+    "playersTrend": 22
   },
   {
     "id": "chess-results-1562382",
@@ -1176,7 +1176,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "90 dəqiqə+30 saniyə/hər gedişə",
-    "playersRegistered": 115,
+    "playersRegistered": 116,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -1189,7 +1189,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 9
+    "playersTrend": 10
   },
   {
     "id": "chess-results-1565418",
@@ -1216,7 +1216,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 105
+    "playersTrend": 63
   },
   {
     "id": "chess-results-1566937",
@@ -1448,7 +1448,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "90min for game with 30 sec increment from move no 1",
-    "playersRegistered": 321,
+    "playersRegistered": 340,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -1461,7 +1461,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 75
+    "playersTrend": 69
   },
   {
     "id": "chess-results-1518330",
@@ -1475,7 +1475,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "90 min + 30 sec/move",
-    "playersRegistered": 49,
+    "playersRegistered": 50,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -1488,7 +1488,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 2
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1529959",
@@ -1529,7 +1529,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10 min/partiu + 2 s/ťah",
-    "playersRegistered": 66,
+    "playersRegistered": 69,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -1542,7 +1542,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 5
+    "playersTrend": 8
   },
   {
     "id": "chess-results-1540544",
@@ -1556,7 +1556,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10 min/partiu + 2 s/ťah",
-    "playersRegistered": 42,
+    "playersRegistered": 46,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -1569,7 +1569,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 8
+    "playersTrend": 12
   },
   {
     "id": "chess-results-1545851",
@@ -1988,7 +1988,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10+2",
-    "playersRegistered": 7,
+    "playersRegistered": 8,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -2001,7 +2001,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1567416",
@@ -2042,7 +2042,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": null,
-    "playersRegistered": 14,
+    "playersRegistered": 15,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -2055,7 +2055,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1567988",
@@ -2231,7 +2231,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "Rapid: All Moves in 10 Min. Incr. 5 Sec.",
-    "playersRegistered": 15,
+    "playersRegistered": 16,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -2258,7 +2258,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "Rapid: All Moves in 10 Min. Incr. 5 Sec.",
-    "playersRegistered": 18,
+    "playersRegistered": 23,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -2376,6 +2376,60 @@
     "websiteUrl": "https://chess-results.com/tnr1570755.aspx?lan=1",
     "description": null,
     "organizer": "SMP Al Azhar Masjid Baitul Khoir",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571237",
+    "slug": "kejurkab-seri-2-kabupaten-tegal-2026kategori-smas-1571237",
+    "name": "Kejurkab Seri 2 Kabupaten Tegal 2026Kategori SMA/S",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-23",
+    "city": "RM. Selera Sambal Slawi",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": null,
+    "playersRegistered": 9,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571237.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571237.aspx?lan=1",
+    "description": null,
+    "organizer": "Percasi Kab Tegal",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571214",
+    "slug": "mattolna-sakk-karácsony-freestlye-chess-decs-1571214",
+    "name": "#mattolna Sakk-Karácsony - FreeStlye Chess - Decs,",
+    "startDate": "2026-12-23",
+    "endDate": "2026-12-23",
+    "city": "Fekete Ló Sakk Klub - 7144 Decs, Béke u. 5.",
+    "country": "Hungary",
+    "countryCode": "HU",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": "10+3",
+    "playersRegistered": 16,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571214.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571214.aspx?lan=1",
+    "description": null,
+    "organizer": "Mattolna Tehetségkutató Alapítvány",
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
@@ -2580,13 +2634,13 @@
     "name": "♟♟DCCC Winter Break Tournament 2026 - Group A ♙♙",
     "startDate": "2026-12-24",
     "endDate": "2026-12-27",
-    "city": "Dubai",
+    "city": "Dubai Chess & Culture Club",
     "country": "United Arab Emirates",
     "countryCode": "AE",
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "45 MINUTES + 30 SECONDS INCREMENT PER MOVE",
-    "playersRegistered": 36,
+    "playersRegistered": 46,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -2599,7 +2653,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 10
   },
   {
     "id": "chess-results-1567597",
@@ -2640,7 +2694,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "15+5",
-    "playersRegistered": 80,
+    "playersRegistered": 85,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -2653,7 +2707,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 40
+    "playersTrend": 24
   },
   {
     "id": "chess-results-1569072",
@@ -2737,27 +2791,27 @@
     "playersTrend": null
   },
   {
-    "id": "chess-results-1549196",
-    "slug": "prvenstvo-sahovske-sekcije-petar-kocic-nova-to-1549196",
-    "name": "⭐♚♕♖PRVENSTVO SK POTKOZARJE GORNJI PODGRADCI 2026⭐",
+    "id": "chess-results-1550725",
+    "slug": "gd-chess-academy-1st-tamilnadu-state-level-childre-1550725",
+    "name": "GD CHESS ACADEMY 1ST TAMILNADU STATE LEVEL CHILDRE",
     "startDate": "2026-12-25",
-    "endDate": "2026-12-28",
-    "city": "",
-    "country": "Bosnia & Herzegovina",
-    "countryCode": "BA",
+    "endDate": "2026-12-25",
+    "city": "B. S. Abdur Rahman Crescent Institute Of Science And Technology",
+    "country": "India",
+    "countryCode": "IN",
     "rounds": null,
     "timeControl": "Rapid",
-    "timeControlRaw": "10+5 S",
-    "playersRegistered": 0,
+    "timeControlRaw": "Each 30 minutes",
+    "playersRegistered": 300,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
     "open": true,
     "registrationOpen": true,
-    "registrationUrl": "https://chess-results.com/tnr1549196.aspx?lan=1",
-    "websiteUrl": "https://chess-results.com/tnr1549196.aspx?lan=1",
+    "registrationUrl": "https://chess-results.com/tnr1550725.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1550725.aspx?lan=1",
     "description": null,
-    "organizer": "SK POTKOZARJE GORNJI PODGRADCI",
+    "organizer": "Gobi Krishnan L",
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
@@ -2842,7 +2896,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 9
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1430644",
@@ -2977,7 +3031,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 12
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1544732",
@@ -3180,7 +3234,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "Rapid: 10 minutes for game with 5 seconds increment from move 1",
-    "playersRegistered": 45,
+    "playersRegistered": 56,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -3193,7 +3247,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 7
+    "playersTrend": 18
   },
   {
     "id": "chess-results-1558608",
@@ -3207,7 +3261,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "15 minutes plus 3 seconds increment from move #1",
-    "playersRegistered": 92,
+    "playersRegistered": 106,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -3220,7 +3274,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 24
+    "playersTrend": 25
   },
   {
     "id": "chess-results-1560557",
@@ -3234,7 +3288,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "90 Minutes +30 Sec Increment from 1st Move",
-    "playersRegistered": 123,
+    "playersRegistered": 127,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -3247,7 +3301,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 31
+    "playersTrend": 32
   },
   {
     "id": "chess-results-1561722",
@@ -3274,7 +3328,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1561725",
@@ -3288,7 +3342,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "45",
-    "playersRegistered": 11,
+    "playersRegistered": 12,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -3301,7 +3355,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1561920",
@@ -3477,7 +3531,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "30 Minutes + 30 Sec inc Each",
-    "playersRegistered": 54,
+    "playersRegistered": 58,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -3490,7 +3544,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 20
+    "playersTrend": 21
   },
   {
     "id": "chess-results-1564984",
@@ -3498,13 +3552,13 @@
     "name": "SAMSKRUTHI VIDYALAYA OPEN CHESS CHAMPIONSHIP - 202",
     "startDate": "2026-12-25",
     "endDate": "2026-12-25",
-    "city": "",
+    "city": "https://maps.app.goo.gl/dXzP3W9HqbUKN9MH9",
     "country": "India",
     "countryCode": "IN",
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10+5",
-    "playersRegistered": 8,
+    "playersRegistered": 11,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -3517,7 +3571,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1566693",
@@ -3544,7 +3598,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 3
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1566674",
@@ -3558,7 +3612,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": null,
-    "playersRegistered": 55,
+    "playersRegistered": 61,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -3571,7 +3625,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 10
+    "playersTrend": 14
   },
   {
     "id": "chess-results-1566191",
@@ -3585,7 +3639,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "Rapid : 10 minutes with 5 seconds increment from move 1",
-    "playersRegistered": 19,
+    "playersRegistered": 36,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -3598,7 +3652,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 5
+    "playersTrend": 22
   },
   {
     "id": "chess-results-1566318",
@@ -3710,7 +3764,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 7
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1568022",
@@ -3808,7 +3862,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10 minutes for game with 5 seconds delay from move 1",
-    "playersRegistered": 150,
+    "playersRegistered": 193,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -3821,7 +3875,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 118
+    "playersTrend": 144
   },
   {
     "id": "chess-results-1568197",
@@ -3848,7 +3902,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 22
+    "playersTrend": 12
   },
   {
     "id": "chess-results-1568713",
@@ -3875,7 +3929,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1568716",
@@ -3902,7 +3956,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1569340",
@@ -3916,7 +3970,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "60 minutes with 30 second increment from move no.1 (60' + 30\")",
-    "playersRegistered": 16,
+    "playersRegistered": 18,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -3943,7 +3997,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "60 minutes with 30 second increment from move no.1 (60' + 30\")",
-    "playersRegistered": 5,
+    "playersRegistered": 6,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -3997,7 +4051,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "Rapid: 15 minutes for game with 5 seconds increment from move 1",
-    "playersRegistered": 7,
+    "playersRegistered": 15,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -4115,6 +4169,60 @@
     "websiteUrl": "https://chess-results.com/tnr1570923.aspx?lan=1",
     "description": null,
     "organizer": "GD Chess Academy",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571363",
+    "slug": "sca-practice-chess-tournament-2026-u30-1571363",
+    "name": "SCA Practice Chess Tournament 2026 - U30",
+    "startDate": "2026-12-25",
+    "endDate": "2026-12-25",
+    "city": "Shibpur, Howrah",
+    "country": "India",
+    "countryCode": "IN",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": "15'+5\"",
+    "playersRegistered": 46,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571363.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571363.aspx?lan=1",
+    "description": null,
+    "organizer": "Shibpur Chess Academy",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571324",
+    "slug": "sca-practice-chess-tournament-2026-u10-1571324",
+    "name": "SCA Practice Chess Tournament 2026 - U10",
+    "startDate": "2026-12-25",
+    "endDate": "2026-12-25",
+    "city": "Shibpur, Howrah",
+    "country": "India",
+    "countryCode": "IN",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": "15'+5\"",
+    "playersRegistered": 32,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571324.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571324.aspx?lan=1",
+    "description": null,
+    "organizer": "Shibpur Chess Academy",
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
@@ -4287,7 +4395,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1483880",
@@ -4395,7 +4503,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 3
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1329759",
@@ -4422,7 +4530,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 14
+    "playersTrend": 9
   },
   {
     "id": "chess-results-1393361",
@@ -4449,7 +4557,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 8
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1458045",
@@ -4530,7 +4638,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": -1
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1470491",
@@ -4723,7 +4831,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 7
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1519178",
@@ -4737,7 +4845,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "90 minutes with 30 second increment from move 1",
-    "playersRegistered": 104,
+    "playersRegistered": 106,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -4750,12 +4858,12 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1523685",
     "slug": "xv-festival-internacional-ciudad-de-lorca-torneo-1523685",
-    "name": "XV Festival Internacional Ciudad de Lorca - B - Su",
+    "name": "XV Festival Internacional Ciudad de Lorca - Torneo",
     "startDate": "2026-12-26",
     "endDate": "2026-12-27",
     "city": "Palacio de Ferias y Congresos Alcalde Francisco Jódar Alonso. Lorca, Murcia",
@@ -4764,7 +4872,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "50 minutos + 10 segundos/jugada desde la jugada 1.",
-    "playersRegistered": 41,
+    "playersRegistered": 44,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -4777,7 +4885,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 5
   },
   {
     "id": "chess-results-1523684",
@@ -4791,7 +4899,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "80 minutos + 10 segundos/jugada desde la jugada 1.",
-    "playersRegistered": 28,
+    "playersRegistered": 30,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -4804,7 +4912,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1527859",
@@ -4899,7 +5007,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "15+5",
-    "playersRegistered": 25,
+    "playersRegistered": 27,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -4912,7 +5020,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 7
+    "playersTrend": 6
   },
   {
     "id": "chess-results-1537034",
@@ -4926,7 +5034,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "15+5",
-    "playersRegistered": 28,
+    "playersRegistered": 33,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -4939,7 +5047,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 11
+    "playersTrend": 8
   },
   {
     "id": "chess-results-1537027",
@@ -4953,7 +5061,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "15+5",
-    "playersRegistered": 31,
+    "playersRegistered": 34,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -4966,7 +5074,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 6
+    "playersTrend": 8
   },
   {
     "id": "chess-results-1537668",
@@ -5047,7 +5155,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 13
+    "playersTrend": 10
   },
   {
     "id": "chess-results-1547209",
@@ -5074,7 +5182,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 8
+    "playersTrend": 5
   },
   {
     "id": "chess-results-1547078",
@@ -5169,7 +5277,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10+2",
-    "playersRegistered": 18,
+    "playersRegistered": 20,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -5182,34 +5290,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": -1
-  },
-  {
-    "id": "chess-results-1547813",
-    "slug": "novogodisnji-turnir-vidikovac-26122026grupa-do-1547813",
-    "name": "♚♕ Vidikovac - Novogodisnji turnir 26.12.2026.Grup",
-    "startDate": "2026-12-26",
-    "endDate": "2026-12-26",
-    "city": "Vidikovacki venac 79 (sprat prodavnice Orasac)",
-    "country": "Serbia",
-    "countryCode": "RS",
-    "rounds": null,
-    "timeControl": "Rapid",
-    "timeControlRaw": "10+2",
-    "playersRegistered": 24,
-    "prizePool": null,
-    "currency": null,
-    "ratingRequirement": null,
-    "open": true,
-    "registrationOpen": true,
-    "registrationUrl": "https://chess-results.com/tnr1547813.aspx?lan=1",
-    "websiteUrl": "https://chess-results.com/tnr1547813.aspx?lan=1",
-    "description": null,
-    "organizer": "Sahovski klub Vidikovac",
-    "source": "chess-results",
-    "sections": null,
-    "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1550171",
@@ -5250,7 +5331,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "30 min + 30 sec / move",
-    "playersRegistered": 37,
+    "playersRegistered": 39,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -5263,7 +5344,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 7
+    "playersTrend": 8
   },
   {
     "id": "chess-results-1550692",
@@ -5277,7 +5358,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "20 Minutes with 10 Sec Increment from move No.1",
-    "playersRegistered": 243,
+    "playersRegistered": 261,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -5290,7 +5371,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 3
+    "playersTrend": 21
   },
   {
     "id": "chess-results-1551025",
@@ -5304,7 +5385,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "45 + 15 Sec",
-    "playersRegistered": 19,
+    "playersRegistered": 20,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -5385,7 +5466,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10+5",
-    "playersRegistered": 13,
+    "playersRegistered": 14,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -5398,7 +5479,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 7
+    "playersTrend": 8
   },
   {
     "id": "chess-results-1554869",
@@ -5439,7 +5520,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "45 + 15 Sec",
-    "playersRegistered": 66,
+    "playersRegistered": 74,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -5455,7 +5536,7 @@
       "U11",
       "U14"
     ],
-    "playersTrend": 20
+    "playersTrend": 23
   },
   {
     "id": "chess-results-1555369",
@@ -5577,7 +5658,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10+5 sekundi",
-    "playersRegistered": 34,
+    "playersRegistered": 35,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -5590,7 +5671,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 7
+    "playersTrend": 8
   },
   {
     "id": "chess-results-1555983",
@@ -5631,7 +5712,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10+2",
-    "playersRegistered": 17,
+    "playersRegistered": 18,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -5644,7 +5725,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1557824",
@@ -5739,7 +5820,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "60 min + 30 seg add",
-    "playersRegistered": 153,
+    "playersRegistered": 154,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -5752,7 +5833,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 11
+    "playersTrend": 12
   },
   {
     "id": "chess-results-1559854",
@@ -5860,7 +5941,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 5
+    "playersTrend": 4
   },
   {
     "id": "chess-results-1560867",
@@ -5901,7 +5982,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10+5",
-    "playersRegistered": 17,
+    "playersRegistered": 20,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -5914,7 +5995,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1560748",
@@ -6049,7 +6130,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 3
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1562120",
@@ -6057,7 +6138,7 @@
     "name": "35. Aschacher Donau Open Gruppe A",
     "startDate": "2026-12-26",
     "endDate": "2026-12-31",
-    "city": "",
+    "city": "Aschach/Donau",
     "country": "Austria",
     "countryCode": "AT",
     "rounds": null,
@@ -6103,7 +6184,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 3
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1562022",
@@ -6165,7 +6246,7 @@
     "name": "34. Aschacher Donau Open Gruppe C",
     "startDate": "2026-12-26",
     "endDate": "2026-12-31",
-    "city": "",
+    "city": "Aschach/Donau",
     "country": "Austria",
     "countryCode": "AT",
     "rounds": null,
@@ -6192,7 +6273,7 @@
     "name": "34. Aschacher Donau Open Gruppe B",
     "startDate": "2026-12-26",
     "endDate": "2026-12-31",
-    "city": "",
+    "city": "Aschach/Donau",
     "country": "Austria",
     "countryCode": "AT",
     "rounds": null,
@@ -6238,7 +6319,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 23
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1562363",
@@ -6279,7 +6360,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10min +5sec",
-    "playersRegistered": 13,
+    "playersRegistered": 38,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -6292,7 +6373,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 25
   },
   {
     "id": "chess-results-1563861",
@@ -6360,7 +6441,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "15 minute + 5 second",
-    "playersRegistered": 48,
+    "playersRegistered": 55,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -6373,7 +6454,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 8
+    "playersTrend": 15
   },
   {
     "id": "chess-results-1561619",
@@ -6535,7 +6616,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1566233",
@@ -6630,7 +6711,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10+3",
-    "playersRegistered": 9,
+    "playersRegistered": 11,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -6643,7 +6724,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 8
+    "playersTrend": 10
   },
   {
     "id": "chess-results-1567037",
@@ -6657,7 +6738,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": null,
-    "playersRegistered": 15,
+    "playersRegistered": 18,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -6670,7 +6751,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 7
   },
   {
     "id": "chess-results-1566931",
@@ -6697,7 +6778,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 2
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1567849",
@@ -6859,7 +6940,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 2
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1568945",
@@ -6886,7 +6967,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1568943",
@@ -6913,7 +6994,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1568942",
@@ -6940,7 +7021,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1568940",
@@ -6967,34 +7048,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
-  },
-  {
-    "id": "chess-results-1568891",
-    "slug": "vüqar-həşimov-statistika-filialı-reytinqli-rapid-1568891",
-    "name": "Vüqar Həşimov Statistika filialı - Reytinqli Rapid",
-    "startDate": "2026-12-26",
-    "endDate": "2026-12-26",
-    "city": "Bəsti Bağırova 2",
-    "country": "Azerbaijan",
-    "countryCode": "AZ",
-    "rounds": null,
-    "timeControl": "Rapid",
-    "timeControlRaw": "10+3",
-    "playersRegistered": 0,
-    "prizePool": null,
-    "currency": null,
-    "ratingRequirement": null,
-    "open": true,
-    "registrationOpen": true,
-    "registrationUrl": "https://chess-results.com/tnr1568891.aspx?lan=1",
-    "websiteUrl": "https://chess-results.com/tnr1568891.aspx?lan=1",
-    "description": null,
-    "organizer": "Anar Allahverdiyev",
-    "source": "chess-results",
-    "sections": null,
-    "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1568846",
@@ -7021,7 +7075,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 21
   },
   {
     "id": "chess-results-1569525",
@@ -7207,6 +7261,33 @@
     "websiteUrl": "https://chess-results.com/tnr1571025.aspx?lan=1",
     "description": null,
     "organizer": "Griunvaldo šachmatų klubas",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571358",
+    "slug": "shahdol-all-india-open-chess-tournament-2026-rapid-1571358",
+    "name": "Shahdol All India Open Chess Tournament 2026 Rapid",
+    "startDate": "2026-12-26",
+    "endDate": "2026-12-27",
+    "city": "Daawat Marriage Garden, Shahdol",
+    "country": "India",
+    "countryCode": "IN",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": "15 Minutes Plus 05 Seconds Increment From Move 1",
+    "playersRegistered": 0,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571358.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571358.aspx?lan=1",
+    "description": null,
+    "organizer": "District Chess Association Shahdol",
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
@@ -7635,7 +7716,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1475610",
@@ -7662,7 +7743,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1502537",
@@ -7689,7 +7770,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1507328",
@@ -7703,7 +7784,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1",
-    "playersRegistered": 39,
+    "playersRegistered": 38,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -7716,7 +7797,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 3
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1507327",
@@ -7730,7 +7811,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1",
-    "playersRegistered": 36,
+    "playersRegistered": 37,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -7743,7 +7824,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 5
   },
   {
     "id": "chess-results-1516616",
@@ -7919,7 +8000,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "90 Min./40 Zuege +30 Min. +30Sek. ab dem 1. Zug",
-    "playersRegistered": 117,
+    "playersRegistered": 119,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -7932,7 +8013,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 6
   },
   {
     "id": "chess-results-1529885",
@@ -8054,7 +8135,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "90 min for first 40 moves and 15 min. for the rest of the game with 30 sec. increment from move 1",
-    "playersRegistered": 133,
+    "playersRegistered": 136,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -8067,7 +8148,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 16
+    "playersTrend": 19
   },
   {
     "id": "chess-results-1534772",
@@ -8207,7 +8288,7 @@
       "U12",
       "U16"
     ],
-    "playersTrend": 1
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1548849",
@@ -8288,7 +8369,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 2
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1549576",
@@ -8602,7 +8683,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "2x10 min. +3s/ťah",
-    "playersRegistered": 21,
+    "playersRegistered": 26,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -8615,7 +8696,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 6
+    "playersTrend": 11
   },
   {
     "id": "chess-results-1555569",
@@ -8669,7 +8750,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 10
+    "playersTrend": 7
   },
   {
     "id": "chess-results-1556493",
@@ -8861,7 +8942,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 9
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1556850",
@@ -8902,7 +8983,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "2x15min + 3 sec incr.",
-    "playersRegistered": 15,
+    "playersRegistered": 17,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -8915,7 +8996,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 2
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1557720",
@@ -8929,7 +9010,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "2x15min + 3 sec incr.",
-    "playersRegistered": 10,
+    "playersRegistered": 12,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -8942,7 +9023,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 2
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1557684",
@@ -8956,7 +9037,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "2x15min + 3 sec incr.",
-    "playersRegistered": 52,
+    "playersRegistered": 59,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -8969,7 +9050,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 19
+    "playersTrend": 23
   },
   {
     "id": "chess-results-1558435",
@@ -9253,7 +9334,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10min + 5sec",
-    "playersRegistered": 10,
+    "playersRegistered": 11,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -9266,7 +9347,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1561973",
@@ -9320,7 +9401,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 5
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1561912",
@@ -9334,7 +9415,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "each 15min SD",
-    "playersRegistered": 20,
+    "playersRegistered": 21,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -9448,7 +9529,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "20 MINUTES",
-    "playersRegistered": 14,
+    "playersRegistered": 31,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -9461,7 +9542,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 17
   },
   {
     "id": "chess-results-1562726",
@@ -9475,7 +9556,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10min +5sec",
-    "playersRegistered": 11,
+    "playersRegistered": 31,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -9488,7 +9569,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 20
   },
   {
     "id": "chess-results-1562619",
@@ -9637,7 +9718,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "each 15min SD",
-    "playersRegistered": 9,
+    "playersRegistered": 11,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -9653,7 +9734,7 @@
       "U6",
       "U8"
     ],
-    "playersTrend": -1
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1566638",
@@ -9667,7 +9748,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "20 Minutes each",
-    "playersRegistered": 27,
+    "playersRegistered": 28,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -9680,7 +9761,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 14
+    "playersTrend": 13
   },
   {
     "id": "chess-results-1566272",
@@ -9799,7 +9880,7 @@
       "U12",
       "U16"
     ],
-    "playersTrend": 41
+    "playersTrend": 32
   },
   {
     "id": "chess-results-1567260",
@@ -10198,7 +10279,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "60 min + 30 sec",
-    "playersRegistered": 21,
+    "playersRegistered": 22,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -10211,7 +10292,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1567950",
@@ -10462,7 +10543,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1561971",
@@ -10489,7 +10570,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1568908",
@@ -10516,12 +10597,12 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1568812",
     "slug": "giải-cờ-vua-luyện-tập-nội-bộ-27122026bảng-junior-1568812",
-    "name": "GIẢI CỜ VUA LUYỆN TẬP NỘI BỘ 27/12/2026Bảng Junior",
+    "name": "GIẢI CỜ VUA LUYỆN TẬP NỘI BỘ 27/12/2026Bảng Senior",
     "startDate": "2026-12-27",
     "endDate": "2026-12-27",
     "city": "Viva To Go X12E Hương Giang, cư xá Bắc Hải, Phường Hoà Hưng, Tp.HCM",
@@ -10530,7 +10611,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10' + 2''",
-    "playersRegistered": 11,
+    "playersRegistered": 10,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -10543,7 +10624,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": -2
   },
   {
     "id": "chess-results-1568813",
@@ -10570,7 +10651,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1568719",
@@ -10597,7 +10678,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1568667",
@@ -10624,7 +10705,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 20
   },
   {
     "id": "chess-results-1569122",
@@ -10665,7 +10746,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "15 minutes + 5 seconds incr. from move 1",
-    "playersRegistered": 15,
+    "playersRegistered": 16,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -10870,6 +10951,178 @@
     "playersTrend": null
   },
   {
+    "id": "chess-results-1571329",
+    "slug": "giải-cờ-vua-thủ-đức-mở-rộng-lần-xibảng-u7-nam-1571329",
+    "name": "GIẢI CỜ VUA THỦ ĐỨC MỞ RỘNG LẦN XIBảng Nam (U7, U9)",
+    "startDate": "2026-12-27",
+    "endDate": "2026-12-27",
+    "city": "Tiểu học Linh Chiểu, 48/45 đường Chương Dương, phường Linh Chiểu, TP. Thủ Đức",
+    "country": "Vietnam",
+    "countryCode": "VN",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": null,
+    "playersRegistered": 48,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571329.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571329.aspx?lan=1",
+    "description": null,
+    "organizer": null,
+    "source": "chess-results",
+    "sections": 2,
+    "ageGroups": [
+      "U7",
+      "U9"
+    ],
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571340",
+    "slug": "giải-cờ-vua-thủ-đức-mở-rộng-lần-xibảng-trẻ-1571340",
+    "name": "GIẢI CỜ VUA THỦ ĐỨC MỞ RỘNG LẦN XIBảng Trẻ",
+    "startDate": "2026-12-27",
+    "endDate": "2026-12-27",
+    "city": "Tiểu học Linh Chiểu, 48/45 đường Chương Dương, phường Linh Chiểu, TP. Thủ Đức",
+    "country": "Vietnam",
+    "countryCode": "VN",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": null,
+    "playersRegistered": 20,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571340.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571340.aspx?lan=1",
+    "description": null,
+    "organizer": null,
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571325",
+    "slug": "giải-cờ-vua-thủ-đức-mở-rộng-lần-xibảng-u6-1571325",
+    "name": "GIẢI CỜ VUA THỦ ĐỨC MỞ RỘNG LẦN XIBảng (U6, U8, U11)",
+    "startDate": "2026-12-27",
+    "endDate": "2026-12-27",
+    "city": "Tiểu học Linh Chiểu, 48/45 đường Chương Dương, phường Linh Chiểu, TP. Thủ Đức",
+    "country": "Vietnam",
+    "countryCode": "VN",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": null,
+    "playersRegistered": 74,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571325.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571325.aspx?lan=1",
+    "description": null,
+    "organizer": null,
+    "source": "chess-results",
+    "sections": 3,
+    "ageGroups": [
+      "U6",
+      "U8",
+      "U11"
+    ],
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571330",
+    "slug": "giải-cờ-vua-thủ-đức-mở-rộng-lần-xibảng-u7-nữ-1571330",
+    "name": "GIẢI CỜ VUA THỦ ĐỨC MỞ RỘNG LẦN XIBảng Nữ (U7, U9)",
+    "startDate": "2026-12-27",
+    "endDate": "2026-12-27",
+    "city": "Tiểu học Linh Chiểu, 48/45 đường Chương Dương, phường Linh Chiểu, TP. Thủ Đức",
+    "country": "Vietnam",
+    "countryCode": "VN",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": null,
+    "playersRegistered": 24,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571330.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571330.aspx?lan=1",
+    "description": null,
+    "organizer": null,
+    "source": "chess-results",
+    "sections": 2,
+    "ageGroups": [
+      "U7",
+      "U9"
+    ],
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571273",
+    "slug": "giải-cờ-vua-luyện-tập-nội-bộ-27122026bảng-junior-1571273",
+    "name": "GIẢI CỜ VUA LUYỆN TẬP NỘI BỘ 27/12/2026Bảng Junior",
+    "startDate": "2026-12-27",
+    "endDate": "2026-12-27",
+    "city": "Viva To Go X12E Hương Giang, cư xá Bắc Hải, Phường Hoà Hưng, Tp.HCM",
+    "country": "Vietnam",
+    "countryCode": "VN",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": "10' + 2''",
+    "playersRegistered": 10,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571273.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571273.aspx?lan=1",
+    "description": null,
+    "organizer": null,
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571224",
+    "slug": "the-21st-gmg-chess-club-1950-below-tournament-1571224",
+    "name": "The 21st GMG Chess Club (1950 & Below) Tournament",
+    "startDate": "2026-12-27",
+    "endDate": "2026-12-27",
+    "city": "Sun Star Mall, Sta Cruz, Laguna",
+    "country": "Philippines",
+    "countryCode": "PH",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": "15 mins + 3 sec delay",
+    "playersRegistered": 2,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571224.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571224.aspx?lan=1",
+    "description": null,
+    "organizer": "GMG Chess",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
     "id": "fide-505897",
     "slug": "obro-cxu-nytaar-2026-fide-505897",
     "name": "OBRO & CXU Nytaar 2026",
@@ -10979,7 +11232,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1487662",
@@ -10993,7 +11246,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "30 min for game with 30 sec increment from move no 1",
-    "playersRegistered": 329,
+    "playersRegistered": 361,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -11006,7 +11259,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 36
+    "playersTrend": 46
   },
   {
     "id": "chess-results-1521209",
@@ -11155,7 +11408,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "60 + 30 seg from move 1",
-    "playersRegistered": 22,
+    "playersRegistered": 23,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -11168,7 +11421,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 6
+    "playersTrend": 7
   },
   {
     "id": "chess-results-1550858",
@@ -11182,7 +11435,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "60 + 30 seg from move 1",
-    "playersRegistered": 14,
+    "playersRegistered": 15,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -11195,7 +11448,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 2
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1553546",
@@ -11371,7 +11624,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "100 minutes + 10 seconds/move from move 1",
-    "playersRegistered": 42,
+    "playersRegistered": 43,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -11384,7 +11637,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 2
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1556225",
@@ -11600,7 +11853,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 3
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1561415",
@@ -11681,7 +11934,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 36
+    "playersTrend": 4
   },
   {
     "id": "chess-results-1562837",
@@ -11708,7 +11961,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 6
+    "playersTrend": 4
   },
   {
     "id": "chess-results-1569365",
@@ -12615,7 +12868,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10+5",
-    "playersRegistered": 9,
+    "playersRegistered": 13,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -12628,7 +12881,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 4
   },
   {
     "id": "chess-results-1567265",
@@ -12936,7 +13189,7 @@
   {
     "id": "chess-results-1538096",
     "slug": "1st-all-india-open-under-08-rapid-chess-festival-1538096",
-    "name": "1st All India Under-08 Rapid Chess Festival (Below",
+    "name": "1st All India Under-08 Chess Festival (Born on or",
     "startDate": "2027-01-01",
     "endDate": "2027-01-01",
     "city": "Sengunthar Kalyana Mandapam, Periya Pavadi Street, Tiruchengode, Namakkal Dt",
@@ -12945,7 +13198,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "15 Minutes + 5 Seconds increment per move",
-    "playersRegistered": 99,
+    "playersRegistered": 100,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -12958,7 +13211,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 10
+    "playersTrend": 8
   },
   {
     "id": "chess-results-1545026",
@@ -12972,7 +13225,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "90m+30s",
-    "playersRegistered": 88,
+    "playersRegistered": 89,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -12985,7 +13238,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 5
+    "playersTrend": 6
   },
   {
     "id": "chess-results-1549192",
@@ -13188,7 +13441,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "15 minutes for game with 5 seconds increment from move 1",
-    "playersRegistered": 80,
+    "playersRegistered": 83,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -13201,7 +13454,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 10
+    "playersTrend": 13
   },
   {
     "id": "chess-results-1563715",
@@ -13639,7 +13892,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1476883",
@@ -13801,7 +14054,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 7
+    "playersTrend": 4
   },
   {
     "id": "chess-results-1513968",
@@ -13828,7 +14081,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 2
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1520154",
@@ -13990,7 +14243,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1543490",
@@ -14044,7 +14297,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 6
+    "playersTrend": 7
   },
   {
     "id": "chess-results-1545910",
@@ -14058,7 +14311,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "Standard: 90 minutes with 30 second increment from move 1",
-    "playersRegistered": 61,
+    "playersRegistered": 66,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -14071,7 +14324,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 2
+    "playersTrend": 7
   },
   {
     "id": "chess-results-1556550",
@@ -14152,7 +14405,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1557326",
@@ -14179,7 +14432,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1557642",
@@ -14307,7 +14560,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "30m +30s",
-    "playersRegistered": 102,
+    "playersRegistered": 104,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -14320,7 +14573,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 7
+    "playersTrend": 9
   },
   {
     "id": "chess-results-1560826",
@@ -14401,7 +14654,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 7
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1562071",
@@ -14482,7 +14735,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1563743",
@@ -14604,7 +14857,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "60 minutes + 15 second increment per move",
-    "playersRegistered": 27,
+    "playersRegistered": 28,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -14617,7 +14870,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1565876",
@@ -14769,7 +15022,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10'+5\" FIDE RAPID",
-    "playersRegistered": 8,
+    "playersRegistered": 9,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -14782,7 +15035,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1567588",
@@ -14850,7 +15103,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": null,
-    "playersRegistered": 11,
+    "playersRegistered": 13,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -14863,7 +15116,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1531584",
@@ -14904,7 +15157,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "30 MINUTES + 30 SECONDS INCREMENT FROM MOVE NUMBER 1.",
-    "playersRegistered": 53,
+    "playersRegistered": 79,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -14931,7 +15184,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "45 dəgigə",
-    "playersRegistered": 10,
+    "playersRegistered": 7,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -14958,7 +15211,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "45 dəgigə",
-    "playersRegistered": 2,
+    "playersRegistered": 12,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -14985,7 +15238,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "45 dəgigə",
-    "playersRegistered": 1,
+    "playersRegistered": 3,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -14995,6 +15248,60 @@
     "websiteUrl": "https://chess-results.com/tnr1570698.aspx?lan=1",
     "description": null,
     "organizer": "Bahruz Chess Club",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571362",
+    "slug": "tirupur-district-open-selection-chess-cha-1571362",
+    "name": "👑TIRUPUR DISTRICT OPEN SELECTION CHESS CHA",
+    "startDate": "2027-01-02",
+    "endDate": "2027-01-03",
+    "city": "Frontline Newgen International School, Sheriff Colony, Tirupur",
+    "country": "India",
+    "countryCode": "IN",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": "30 Minutes + 10 Seconds increment from Move no. 1",
+    "playersRegistered": 1,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571362.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571362.aspx?lan=1",
+    "description": null,
+    "organizer": "TIRUPUR DISTRICT CHESS ASSOCIATION",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571304",
+    "slug": "piramida-2027-1571304",
+    "name": "PIRAMIDA 2027",
+    "startDate": "2027-01-02",
+    "endDate": "2027-01-03",
+    "city": "Rakitje, Školska 4, dvorana OŠ Vladimira Deščaka",
+    "country": "Croatia",
+    "countryCode": "HR",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": "15 min + 10 sec/pot počevši od prvog poteza",
+    "playersRegistered": 9,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571304.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571304.aspx?lan=1",
+    "description": null,
+    "organizer": "ŠK Sveta Nedelja",
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
@@ -15446,7 +15753,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "8´+ 3´´",
-    "playersRegistered": 26,
+    "playersRegistered": 30,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -15459,7 +15766,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 4
   },
   {
     "id": "chess-results-1543571",
@@ -15567,7 +15874,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1557344",
@@ -15689,7 +15996,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "30 min/partiu+30 s/ťah",
-    "playersRegistered": 9,
+    "playersRegistered": 11,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -15702,7 +16009,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 3
+    "playersTrend": 5
   },
   {
     "id": "chess-results-1558607",
@@ -15716,7 +16023,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "15 minutes plus 3 seconds increment from move #1",
-    "playersRegistered": 23,
+    "playersRegistered": 25,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -15770,7 +16077,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "Standard: 45 minutes with 30 seconds increment from move 1",
-    "playersRegistered": 7,
+    "playersRegistered": 8,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -15783,7 +16090,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1560800",
@@ -15905,7 +16212,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "2x10 min.+3s/ťah",
-    "playersRegistered": 8,
+    "playersRegistered": 12,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -15918,7 +16225,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 4
   },
   {
     "id": "chess-results-1561282",
@@ -15932,7 +16239,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "2x10 min.+3s/ťah",
-    "playersRegistered": 10,
+    "playersRegistered": 13,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -15945,7 +16252,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1561591",
@@ -16067,7 +16374,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "15 min+ 5 sec increment from Move 1",
-    "playersRegistered": 16,
+    "playersRegistered": 17,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -16080,7 +16387,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 6
+    "playersTrend": 7
   },
   {
     "id": "chess-results-1565877",
@@ -16310,7 +16617,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "15 min + 10 sec from 1st move",
-    "playersRegistered": 3,
+    "playersRegistered": 4,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -16323,7 +16630,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 3
+    "playersTrend": 4
   },
   {
     "id": "chess-results-1568076",
@@ -16445,7 +16752,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "20m+10s",
-    "playersRegistered": 140,
+    "playersRegistered": 155,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -16458,7 +16765,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 70
+    "playersTrend": 61
   },
   {
     "id": "chess-results-1568451",
@@ -16499,7 +16806,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "Each 15 minutes",
-    "playersRegistered": 620,
+    "playersRegistered": 622,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -16558,7 +16865,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "Each 15 minutes",
-    "playersRegistered": 50,
+    "playersRegistered": 51,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -16666,7 +16973,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "15 min + 10sec. from 1st move",
-    "playersRegistered": 3,
+    "playersRegistered": 4,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -16868,7 +17175,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 10
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1566331",
@@ -17341,7 +17648,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1488657",
@@ -17517,7 +17824,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10 minutes with 5 second increment from move no 1",
-    "playersRegistered": 0,
+    "playersRegistered": 1,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -17644,7 +17951,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 7
+    "playersTrend": 6
   },
   {
     "id": "chess-results-1550191",
@@ -17725,7 +18032,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 3
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1566057",
@@ -17752,7 +18059,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 11
+    "playersTrend": 4
   },
   {
     "id": "chess-results-1566054",
@@ -17779,7 +18086,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 3
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1569278",
@@ -18177,7 +18484,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "90´+ 30´´",
-    "playersRegistered": 180,
+    "playersRegistered": 185,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -18190,7 +18497,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 7
+    "playersTrend": 5
   },
   {
     "id": "chess-results-1487544",
@@ -18420,7 +18727,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "90 Min plus 30 Sek pro Zug",
-    "playersRegistered": 9,
+    "playersRegistered": 10,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -18433,7 +18740,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1565091",
@@ -18595,7 +18902,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1570150",
@@ -18619,6 +18926,33 @@
     "websiteUrl": "https://chess-results.com/tnr1570150.aspx?lan=1",
     "description": null,
     "organizer": "Club Dragón Alexander Aliojin",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1570460",
+    "slug": "first-plateau-state-classical-open-tournament-202-1570460",
+    "name": "First Plateau State Classical Open Tournament. 202",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-10",
+    "city": "White Diamond Academy, Zarmaganda. Jos, Plateau State",
+    "country": "Nigeria",
+    "countryCode": "NG",
+    "rounds": null,
+    "timeControl": "Classical",
+    "timeControlRaw": "60Min + 30Sec",
+    "playersRegistered": 20,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1570460.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1570460.aspx?lan=1",
+    "description": null,
+    "organizer": "DR INVESTMENTS, KEYI Lucky Musa, Plateau State Chess Association",
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
@@ -19163,7 +19497,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "60 + 30",
-    "playersRegistered": 54,
+    "playersRegistered": 56,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -19176,7 +19510,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1481763",
@@ -19541,7 +19875,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "20+10",
-    "playersRegistered": 7,
+    "playersRegistered": 9,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -19554,7 +19888,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 5
+    "playersTrend": 7
   },
   {
     "id": "chess-results-1537690",
@@ -19622,7 +19956,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "20+10",
-    "playersRegistered": 5,
+    "playersRegistered": 6,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -19635,7 +19969,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1538824",
@@ -19811,7 +20145,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "15 minutes + 10 sec/move increment from move 1",
-    "playersRegistered": 7,
+    "playersRegistered": 9,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -19824,7 +20158,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1550005",
@@ -19865,7 +20199,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "3 Runden 60+30 bzw. 2 Runden 60+30 plus 15min nach Zug 40 in Gruppe A und B",
-    "playersRegistered": 14,
+    "playersRegistered": 15,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -19878,7 +20212,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1556657",
@@ -20148,7 +20482,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 9
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1561563",
@@ -20526,7 +20860,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1567528",
@@ -20631,7 +20965,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "45 minutos mas 30 segundos de incremento por jugada",
-    "playersRegistered": 10,
+    "playersRegistered": 11,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -20722,6 +21056,114 @@
     "websiteUrl": "https://chess-results.com/tnr1571052.aspx?lan=1",
     "description": null,
     "organizer": "AFM1st Peel Region - Chess Tournaments",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571255",
+    "slug": "bs-chess-academy-15th-pro-64-classical-chess-tourn-1571255",
+    "name": "BS Chess Academy 15th Pro-64 Classical Chess Tourn",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-10",
+    "city": "BS Chess Academy , Hanamkonda",
+    "country": "India",
+    "countryCode": "IN",
+    "rounds": null,
+    "timeControl": "Classical",
+    "timeControlRaw": "45+30",
+    "playersRegistered": 4,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571255.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571255.aspx?lan=1",
+    "description": null,
+    "organizer": "Bollam Sampath",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571323",
+    "slug": "2027-afm1st-peel-region-boris-spassky-memorial-1571323",
+    "name": "2027 AFM1st Peel Region - Boris Spassky Memorial -",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-09",
+    "city": "Mississauga, Ontario",
+    "country": "Canada",
+    "countryCode": "CA",
+    "rounds": null,
+    "timeControl": "Classical",
+    "timeControlRaw": "60 minutes plus 30 seconds delay",
+    "playersRegistered": 0,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571323.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571323.aspx?lan=1",
+    "description": null,
+    "organizer": "AFM1st Peel Region - Chess Tournaments",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571302",
+    "slug": "зимний-кубок-love-chess-academy-турнир-open-1571302",
+    "name": "Зимний кубок «Love Chess Academy». Турнир «Open»",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-09",
+    "city": "г. Новосибирск, ул. Мичурина, 12, «Гастрокорт»",
+    "country": "Russia",
+    "countryCode": "RU",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": "7'+5\"",
+    "playersRegistered": 0,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571302.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571302.aspx?lan=1",
+    "description": null,
+    "organizer": "Шахматный клуб «Love Chess», «Love Chess Academy», «Гастрокорт»",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571297",
+    "slug": "зимний-кубок-love-chess-academy-турнир-a-1571297",
+    "name": "Зимний кубок «Love Chess Academy». Турнир «A»",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-09",
+    "city": "г. Новосибирск, ул. Мичурина, 12, «Гастрокорт»",
+    "country": "Russia",
+    "countryCode": "RU",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": "7'+5\"",
+    "playersRegistered": 0,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571297.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571297.aspx?lan=1",
+    "description": null,
+    "organizer": "Шахматный клуб «Love Chess», «Love Chess Academy», «Гастрокорт»",
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
@@ -21111,7 +21553,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 18
+    "playersTrend": 17
   },
   {
     "id": "chess-results-1555638",
@@ -21138,7 +21580,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1556391",
@@ -21729,6 +22171,33 @@
     "websiteUrl": "https://chess-results.com/tnr1570512.aspx?lan=1",
     "description": null,
     "organizer": "Vishal Chess Academy",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571205",
+    "slug": "kadetski-šahovski-turnir-alpha-square-leskovac-1571205",
+    "name": "Kadetski šahovski turnir \"ALPHA SQUARE\" - Leskovac",
+    "startDate": "2027-01-10",
+    "endDate": "2027-01-10",
+    "city": "Centar za stručno usavršavanje u Leskovcu (CSU), Leskovačkog odreda 6",
+    "country": "Serbia",
+    "countryCode": "RS",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": "10 minutes for game with 5 seconds increment from move 1",
+    "playersRegistered": 12,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571205.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571205.aspx?lan=1",
+    "description": null,
+    "organizer": "Škola šaha \"Alpha Square\", Leskovac",
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
@@ -23007,7 +23476,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1556325",
@@ -23034,7 +23503,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1565972",
@@ -23886,7 +24355,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10' + 5''",
-    "playersRegistered": 6,
+    "playersRegistered": 7,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -23899,7 +24368,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1566338",
@@ -24007,7 +24476,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1568804",
@@ -24040,7 +24509,7 @@
       "U16",
       "U18"
     ],
-    "playersTrend": null
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1570991",
@@ -24329,6 +24798,33 @@
     "playersTrend": null
   },
   {
+    "id": "chess-results-1561347",
+    "slug": "i-copa-escolar-de-xadrez-2026-1561347",
+    "name": "I COPA ESCOLAR DE XADREZ 2026",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-16",
+    "city": "Imperial Chess Clube - Travessa Aracajuzinho, 99 - Bairro Industrial",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": "15' KO (quinze minutos nocaute)",
+    "playersRegistered": 7,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1561347.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1561347.aspx?lan=1",
+    "description": null,
+    "organizer": "Imperial Chess Clube",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": 0
+  },
+  {
     "id": "chess-results-1513704",
     "slug": "goderich-winter-rapid-1513704",
     "name": "Goderich Winter Rapid",
@@ -24475,7 +24971,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "90+30",
-    "playersRegistered": 42,
+    "playersRegistered": 44,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -24488,7 +24984,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1516311",
@@ -24596,7 +25092,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1547866",
@@ -24664,7 +25160,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "30-30 perc + lépésenként 30 mp",
-    "playersRegistered": 40,
+    "playersRegistered": 41,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -24677,7 +25173,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1556634",
@@ -24853,7 +25349,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "60+30",
-    "playersRegistered": 3,
+    "playersRegistered": 5,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -24866,7 +25362,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1565924",
@@ -25096,7 +25592,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10+5",
-    "playersRegistered": 29,
+    "playersRegistered": 42,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -25109,7 +25605,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 13
   },
   {
     "id": "chess-results-1568712",
@@ -25136,7 +25632,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1569553",
@@ -25684,7 +26180,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "15 Minutes plus 5 Seconds Increment from Move no 1",
-    "playersRegistered": 3,
+    "playersRegistered": 11,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -25697,7 +26193,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 8
   },
   {
     "id": "chess-results-1562356",
@@ -26273,6 +26769,60 @@
     "playersTrend": 0
   },
   {
+    "id": "chess-results-1571287",
+    "slug": "43rd-israeli-chess-championship-2026-1571287",
+    "name": "43rd Israeli Chess Championship 2026",
+    "startDate": "2027-01-18",
+    "endDate": "2027-01-26",
+    "city": "Eilat",
+    "country": "Israel",
+    "countryCode": "IL",
+    "rounds": null,
+    "timeControl": "Classical",
+    "timeControlRaw": "90min/40moves+30min/end+30sec increment per move starting from move 1",
+    "playersRegistered": 0,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571287.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571287.aspx?lan=1",
+    "description": null,
+    "organizer": "Israel Chess Federation",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
+    "id": "chess-results-1571328",
+    "slug": "ntr-memorial-all-india-open-fide-rapid-rating-ches-1571328",
+    "name": "NTR Memorial All India Open Fide Rapid Rating Ches",
+    "startDate": "2027-01-18",
+    "endDate": "2027-01-18",
+    "city": "Vijayawada, Andhra Pradesh",
+    "country": "India",
+    "countryCode": "IN",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": "15 Mins + 05 Sec increment from move no 1",
+    "playersRegistered": 16,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571328.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571328.aspx?lan=1",
+    "description": null,
+    "organizer": "Danne's Chess Academy",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
     "id": "fide-506884",
     "slug": "syddjurs-foraar-2027-1-round-1-2-fide-506884",
     "name": "Syddjurs Foraar 2027 - 1 Round 1-2",
@@ -26496,7 +27046,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 2
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1518900",
@@ -26523,7 +27073,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 5
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1534133",
@@ -26537,7 +27087,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "90 MINUTES EACH + 30 SECONDS INCREMENT FROM MOVE 1",
-    "playersRegistered": 14,
+    "playersRegistered": 15,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -26550,7 +27100,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1570431",
@@ -26809,7 +27359,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "30 mins + 30 sec increment from move one",
-    "playersRegistered": 35,
+    "playersRegistered": 36,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -26822,7 +27372,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1551465",
@@ -26836,7 +27386,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "60' + 30''",
-    "playersRegistered": 20,
+    "playersRegistered": 22,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -26849,7 +27399,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1554796",
@@ -27370,7 +27920,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 3
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1535148",
@@ -27424,7 +27974,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1541990",
@@ -27492,7 +28042,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "15 minutes + 10 sec/move increment from move 1",
-    "playersRegistered": 3,
+    "playersRegistered": 5,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -27505,7 +28055,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1546693",
@@ -27898,7 +28448,7 @@
     "name": "Aslam chess academy & Kamala Niketan Group of Scho",
     "startDate": "2027-01-23",
     "endDate": "2027-01-24",
-    "city": "Kamala Niketan Montessori School, Collector's office, 6, Maris Ave 3rd St, Road",
+    "city": "Kamala Niketan School Kulumai Amman Temple Road,Kallangadu,Trichirappalli",
     "country": "India",
     "countryCode": "IN",
     "rounds": null,
@@ -28053,6 +28603,33 @@
     "sections": null,
     "ageGroups": null,
     "playersTrend": 0
+  },
+  {
+    "id": "chess-results-1571277",
+    "slug": "újezdský-pololetní-rapid-2027-1571277",
+    "name": "ÚJEZDSKÝ POLOLETNÍ RAPID 2027",
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-23",
+    "city": "DDM Praha 10 - Dům UM, Staroújezdská 2300, Újezd nad Lesy, 190 16 Praha 9",
+    "country": "Czech Republic",
+    "countryCode": "CZ",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": "2 x 10 min + 5 s/tah",
+    "playersRegistered": 17,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571277.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571277.aspx?lan=1",
+    "description": null,
+    "organizer": "Šachový spolek Újezd nad Lesy ve spolupráci s Domem Dětí a Mládeže",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
   },
   {
     "id": "fide-508012",
@@ -28303,7 +28880,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 3
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1565967",
@@ -28468,6 +29045,33 @@
     "playersTrend": null
   },
   {
+    "id": "chess-results-1571336",
+    "slug": "2o-torneo-di-qualificazione-al-cig18-2027-u18-1571336",
+    "name": "2o Torneo di Qualificazione al CIG18 2027 - U18",
+    "startDate": "2027-01-24",
+    "endDate": "2027-01-24",
+    "city": "Salsomaggiore Terme (PR)",
+    "country": "Italy",
+    "countryCode": "IT",
+    "rounds": null,
+    "timeControl": "Rapid",
+    "timeControlRaw": "30'",
+    "playersRegistered": 1,
+    "prizePool": null,
+    "currency": null,
+    "ratingRequirement": null,
+    "open": true,
+    "registrationOpen": true,
+    "registrationUrl": "https://chess-results.com/tnr1571336.aspx?lan=1",
+    "websiteUrl": "https://chess-results.com/tnr1571336.aspx?lan=1",
+    "description": null,
+    "organizer": "Circolo Scacchistico Paolo Bertellini",
+    "source": "chess-results",
+    "sections": null,
+    "ageGroups": null,
+    "playersTrend": null
+  },
+  {
     "id": "chess-results-1511227",
     "slug": "sixdays-budapest-january-2027-open-norm-edition-1511227",
     "name": "SixDays Budapest January 2027 Open norm Edition",
@@ -28519,7 +29123,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 5
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1561527",
@@ -29536,7 +30140,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "12 Minuten + 5s/Zug",
-    "playersRegistered": 13,
+    "playersRegistered": 15,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -29657,7 +30261,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1556179",
@@ -29848,7 +30452,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1556484",
@@ -29862,7 +30466,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "10 min + 3 sec/move",
-    "playersRegistered": 8,
+    "playersRegistered": 11,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -29875,7 +30479,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 3
   },
   {
     "id": "chess-results-1544421",
@@ -30858,7 +31462,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "60 minutes plus 30 seconds delay",
-    "playersRegistered": 5,
+    "playersRegistered": 6,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -30871,7 +31475,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1560153",
@@ -31168,7 +31772,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 5
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1567598",
@@ -31238,7 +31842,7 @@
     "rounds": null,
     "timeControl": "Rapid",
     "timeControlRaw": "15+0 Primary, 15+5 Secondary and FIDE",
-    "playersRegistered": 119,
+    "playersRegistered": 123,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -31251,7 +31855,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 9
+    "playersTrend": 8
   },
   {
     "id": "chess-results-1557224",
@@ -32647,7 +33251,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1496763",
@@ -33079,7 +33683,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 2
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1482884",
@@ -33160,7 +33764,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1482881",
@@ -33187,7 +33791,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 13
+    "playersTrend": 9
   },
   {
     "id": "chess-results-1543938",
@@ -34422,7 +35026,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 4
+    "playersTrend": 2
   },
   {
     "id": "fide-492212",
@@ -36691,7 +37295,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "75 min+30s +15 min",
-    "playersRegistered": 52,
+    "playersRegistered": 56,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -36704,7 +37308,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 6
+    "playersTrend": 10
   },
   {
     "id": "fide-509845",
@@ -36996,7 +37600,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 5
+    "playersTrend": 3
   },
   {
     "id": "fide-515818",
@@ -37267,7 +37871,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "60 minutes plus 30 seconds delay",
-    "playersRegistered": 4,
+    "playersRegistered": 5,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -37280,7 +37884,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1560687",
@@ -39722,7 +40326,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "60 minutes plus 30 seconds delay",
-    "playersRegistered": 4,
+    "playersRegistered": 5,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -39735,7 +40339,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1566274",
@@ -40451,7 +41055,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 0
   },
   {
     "id": "chess-results-1535150",
@@ -41119,7 +41723,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "90' + 30''",
-    "playersRegistered": 12,
+    "playersRegistered": 13,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -41132,7 +41736,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 1
+    "playersTrend": 2
   },
   {
     "id": "chess-results-1491905",
@@ -41775,7 +42379,7 @@
     "rounds": null,
     "timeControl": "Classical",
     "timeControlRaw": "60 minutes plus 30 seconds delay",
-    "playersRegistered": 4,
+    "playersRegistered": 5,
     "prizePool": null,
     "currency": null,
     "ratingRequirement": null,
@@ -41788,7 +42392,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": 0
+    "playersTrend": 1
   },
   {
     "id": "chess-results-1566612",
@@ -41842,7 +42446,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 0
   },
   {
     "id": "fide-510990",
@@ -41927,7 +42531,7 @@
     "source": "chess-results",
     "sections": null,
     "ageGroups": null,
-    "playersTrend": null
+    "playersTrend": 0
   },
   {
     "id": "fide-511789",
