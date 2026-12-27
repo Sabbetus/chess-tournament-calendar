@@ -223,7 +223,7 @@ const eventSchema = {
     <div class="concluded-notice">{tr.concluded_notice}</div>
   )}
 
-  <h1 class="page-title tournament-title">{t.name} <span class={`tc-badge ${tcClass}`}>{tcLabel}</span></h1>
+  <h1 class="page-title tournament-title">{t.name}<span class="badge-gap"> </span><span class={`tc-badge ${tcClass}`}>{tcLabel}</span></h1>
   <div class="tournament-location">
     {t.city && <span>{t.city}, </span>}
     {t.countryCode ? (

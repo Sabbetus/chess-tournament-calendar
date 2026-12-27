@@ -804,8 +804,11 @@ main {
   font-size: 0.85rem;
   padding: 0.25rem 0.7rem;
   vertical-align: middle;
-  margin-left: 0.6rem;
+  margin-left: 0;
 }
+/* The space before the badge, widened. Unlike a margin it vanishes at a line
+   break, so a badge that wraps starts at the left edge like everything else. */
+.badge-gap { word-spacing: 0.6rem; }
 
 /* Running text, not columns: the flag and country follow the last word of a
    long address instead of sitting apart at the right edge. */
