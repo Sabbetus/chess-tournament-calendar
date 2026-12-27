@@ -87,7 +87,12 @@ const pawnIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"
        URL to a Finnish-browser visitor for a query neither chose the
        language for. A saved preference (set here, or by clicking the
        language switcher) always wins over the page they happened to land
-       on; only first-ever visits fall back to browser-language detection. -->
+       on; only first-ever visits fall back to browser-language detection.
+       Detection never sends anyone to English: English is also the answer
+       when the browser says nothing useful, and search engine crawlers look
+       like English browsers, so it used to hide every translated page from
+       them. Nothing is saved in that case either, or the guess would become
+       a preference and redirect the next visit. -->
   <script define:vars={{ currentPath, lang }}>
     (function() {
       function pathFor(target) {
@@ -110,6 +115,7 @@ const pawnIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"
         if (code === 'en') break;
         if (map[code]) { detected = map[code]; break; }
       }
+      if (detected === 'en') return;
       localStorage.setItem('ctc-lang', detected);
       if (detected !== lang) window.location.replace(pathFor(detected) + location.search + location.hash);
     })();
