@@ -1,9 +1,12 @@
-// Tournaments that started more than this many days before the data's last
-// refresh no longer get a page. They've been noindex since the day they
-// started, so by now they are out of search results; keeping all of them made
-// the built site grow by ~350 MB a month. The archive still holds every
-// tournament, so raising this brings the pages back on the next deploy.
-export const PAGE_RETENTION_DAYS = 60;
+import { lastDay } from './tournamentStatus.js';
+
+// Tournaments that ended more than this many days before the data's last
+// refresh no longer get a page. They've been noindex since a few days after
+// they ended, so by now they are out of search results; keeping them for longer
+// pushes the built site past the 1 GB that GitHub Pages allows. The archive
+// still holds every tournament, so raising this brings the pages back on the
+// next deploy.
+export const PAGE_RETENTION_DAYS = 30;
 
 // Anchored to the data's own refresh time (meta.json) rather than the wall
 // clock, so every module in one build agrees on the cutoff.
@@ -14,5 +17,5 @@ export function retentionCutoff(lastUpdatedIso) {
 }
 
 export function isRetained(tournament, cutoff) {
-  return tournament.startDate >= cutoff;
+  return lastDay(tournament) >= cutoff;
 }

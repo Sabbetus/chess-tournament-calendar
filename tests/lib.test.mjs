@@ -25,10 +25,15 @@ test('formatDuration pluralises', () => {
 });
 
 test('retention cutoff is PAGE_RETENTION_DAYS before the data refresh', () => {
-  assert.equal(PAGE_RETENTION_DAYS, 60);
-  assert.equal(retentionCutoff('2026-11-16T10:00:00Z'), '2026-09-17');
-  assert.equal(isRetained({ startDate: '2026-09-17' }, '2026-09-17'), true);
-  assert.equal(isRetained({ startDate: '2026-09-16' }, '2026-09-17'), false);
+  assert.equal(PAGE_RETENTION_DAYS, 30);
+  assert.equal(retentionCutoff('2026-11-16T10:00:00Z'), '2026-10-17');
+  assert.equal(isRetained({ startDate: '2026-10-17' }, '2026-10-17'), true);
+  assert.equal(isRetained({ startDate: '2026-10-16' }, '2026-10-17'), false);
+  // Counted from the last day, so a long event keeps its page after a long run.
+  assert.equal(isRetained({ startDate: '2026-09-01', endDate: '2026-10-17' }, '2026-10-17'), true);
+  assert.equal(isRetained({ startDate: '2026-09-01', endDate: '2026-10-16' }, '2026-10-17'), false);
+  // An end date before the start is a source error: go by the start.
+  assert.equal(isRetained({ startDate: '2026-10-20', endDate: '2026-10-01' }, '2026-10-17'), true);
 });
 
 test('isDelisted needs an upcoming tournament that missed enough scrapes', () => {

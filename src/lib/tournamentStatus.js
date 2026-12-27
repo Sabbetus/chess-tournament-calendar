@@ -17,7 +17,8 @@ export function isDelisted(tournament) {
 // stays in search results until this many days after the last day.
 export const INDEX_GRACE_DAYS = 3;
 
-const lastDay = (t) => (t.endDate && t.endDate > t.startDate ? t.endDate : t.startDate);
+// The end date, or the start date when the source lists an impossible end.
+export const lastDay = (t) => (t.endDate && t.endDate > t.startDate ? t.endDate : t.startDate);
 
 // Being played on `today` (YYYY-MM-DD, the data's own refresh date). Misses stop
 // counting on the start date, so a high count means it was cancelled before it.
