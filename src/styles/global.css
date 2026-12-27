@@ -807,17 +807,20 @@ main {
   margin-left: 0.6rem;
 }
 
+/* Running text, not columns: the flag and country follow the last word of a
+   long address instead of sitting apart at the right edge. */
 .tournament-location {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
   color: var(--text-muted);
   font-size: 0.9rem;
   margin-bottom: 1.5rem;
 }
+.tournament-location > span:first-child { margin-right: 0.25rem; }
+.tournament-location > img { margin-right: 0.5rem; }
 
 .location-country-link {
   display: inline-flex;
+  vertical-align: bottom;
+  white-space: nowrap;
   align-items: center;
   gap: 0.5rem;
   color: inherit;
