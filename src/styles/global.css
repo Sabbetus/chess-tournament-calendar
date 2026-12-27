@@ -817,19 +817,21 @@ main {
 .tournament-location > span:first-child { margin-right: 0.25rem; }
 .tournament-location > img { margin-right: 0.5rem; }
 
+/* A small button like .country-chip, so it is clearly a link to the country page. */
 .location-country-link {
   display: inline-flex;
-  vertical-align: bottom;
-  white-space: nowrap;
   align-items: center;
-  gap: 0.5rem;
-  color: inherit;
+  gap: 0.35rem;
+  vertical-align: middle;
+  white-space: nowrap;
+  padding: 0.1rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem;
+  color: var(--text);
   text-decoration: none;
 }
-
-.location-country-link:hover span {
-  text-decoration: underline;
-}
+.location-country-link:hover { border-color: var(--accent); text-decoration: none; }
 
 /* Flexbox rather than CSS Grid's auto-fit: a grid's auto-fit column *count*
    is fixed by the container's total width, shared across every row, and a
