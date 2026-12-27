@@ -775,6 +775,11 @@ main {
 .month-links .section-label { margin-top: 0; }
 .month-links .country-chip-list { margin-bottom: 0; }
 .month-links .country-chip { white-space: nowrap; }
+/* Tight enough for a full year of months on one desktop row. */
+@media (min-width: 641px) {
+  .month-links .country-chip-list { gap: 0.35rem; }
+  .month-links .country-chip { gap: 0.2rem; padding: 0.3rem 0.45rem; }
+}
 .month-links .country-chip[aria-current] { border-color: var(--accent); color: var(--accent); }
 @media (max-width: 640px) {
   .month-links .country-chip-list { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }

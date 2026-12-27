@@ -9,14 +9,19 @@ export interface Props {
   current?: string;
 }
 const { t, base, months, current } = Astro.props;
+// "Dec 26, Jan 27, Feb 27". The full name stays as the link's accessible name.
+const short = (month: string) => {
+  const name = new Date(`${month}-15T00:00:00Z`).toLocaleDateString(t.date_locale, { month: 'short', timeZone: 'UTC' }).replace(/\.$/, '');
+  return `${name.charAt(0).toUpperCase()}${name.slice(1)} ${month.slice(2, 4)}`;
+};
 ---
 {months.length > 1 && (
   <nav class="month-links" aria-label={t.by_month}>
     <h2 class="section-label">{t.by_month}</h2>
     <div class="country-chip-list">
       {months.map((m) => (
-        <a href={`${base}${m.slug}/`} class="country-chip" aria-current={m.month === current ? 'page' : undefined}>
-          {monthLabel(m.month, t.months)} <span class="count">({m.count})</span>
+        <a href={`${base}${m.slug}/`} class="country-chip" aria-label={`${monthLabel(m.month, t.months)} (${m.count})`} aria-current={m.month === current ? 'page' : undefined}>
+          {short(m.month)} <span class="count">({m.count})</span>
         </a>
       ))}
     </div>
