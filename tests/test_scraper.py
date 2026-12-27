@@ -110,5 +110,15 @@ class TrimFinished(unittest.TestCase):
         self.assertEqual(upcoming["playerHistory"], h)
 
 
+class LinkedTournaments(unittest.TestCase):
+    def test_finds_known_slugs_in_article_links(self):
+        import update_linked as u
+        text = ("[A](https://chesstournamentcalendar.com/tournament/a-1/) and "
+                "[B](https://chesstournamentcalendar.com/tournament/41%C2%BA-open-2/), "
+                "https://chesstournamentcalendar.com/tournament/unknown-3/ "
+                "https://chesstournamentcalendar.com/continent/europe/")
+        self.assertEqual(u.linked_slugs([text], {"a-1", "41º-open-2", "c-4"}), {"a-1", "41º-open-2"})
+
+
 if __name__ == "__main__":
     unittest.main()

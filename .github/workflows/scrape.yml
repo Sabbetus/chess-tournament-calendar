@@ -64,11 +64,16 @@ jobs:
           CHESS_RESULTS_OUTCOME: ${{ steps.chess_results.outcome }}
         run: python scraper/scrape_fide_ratings.py
 
+      - name: Update the list of tournaments our articles link to
+        # Keeps the previous list if The Chess Herald's repo can't be read.
+        continue-on-error: true
+        run: python scraper/update_linked.py
+
       - name: Commit updated data
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add public/data/tournaments.json public/data/archive.json public/data/fide_archive.json public/data/fide_details.json public/data/featured_live.json public/data/meta.json
+          git add public/data/tournaments.json public/data/archive.json public/data/fide_archive.json public/data/fide_details.json public/data/featured_live.json public/data/meta.json data/linked_tournaments.json
           if git diff --cached --quiet; then
             echo "No changes to tournament data."
           else

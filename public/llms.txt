@@ -10,7 +10,7 @@ This site lists upcoming, open-entry chess tournaments (both classical and rapid
 - [Continent pages](https://chesstournamentcalendar.com/continent/europe/): Tournaments filtered to one continent (e.g. Europe, Asia), each linking to its top countries. Available for every continent with active tournaments.
 - [Country pages](https://chesstournamentcalendar.com/country/finland/): Tournaments filtered to one country. Available for every country with active tournaments.
 - Month pages (`/country/<country>/<month>-<year>/`, for example `/country/germany/march-2027/`): All of a country's tournaments starting in one month. Available for every month with upcoming tournaments, with the month name in English in every language.
-- Tournament pages (`/tournament/<slug>/`): One page per tournament with dates, location, time control, registered players, a map, and calendar export. Pages for finished tournaments stay available for 30 days but are not indexed.
+- Tournament pages (`/tournament/<slug>/`): One page per tournament with dates, location, time control, registered players, a map, and calendar export. Pages for finished tournaments stay available for at least 30 days but are not indexed.
 - [About](https://chesstournamentcalendar.com/about/): Where the data comes from and who runs the site. Also in the other languages.
 - [Contact & Feedback](https://chesstournamentcalendar.com/contact/): Send feedback, report issues, or enquire about tournament partnerships.
 - [Privacy Policy](https://chesstournamentcalendar.com/privacy/): What the site collects and how to opt out (English only).

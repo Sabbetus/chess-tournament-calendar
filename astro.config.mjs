@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { readFileSync } from 'node:fs';
-import { retentionCutoff, isRetained } from './src/lib/retention.js';
+import { retentionCutoff, isRetained, englishRetention } from './src/lib/retention.js';
 import { monthPages, goneMonths } from './src/lib/countryMonths.js';
 import { isDelisted, isExpired } from './src/lib/tournamentStatus.js';
 
@@ -28,16 +28,24 @@ const expiredSlugs = new Set(
 // Slugs that still get a tournament page (see src/lib/retention.js). Redirects
 // are only kept when both ends exist, otherwise they would send visitors to a
 // page that is no longer built.
+const slugRedirects = JSON.parse(
+  readFileSync(new URL('./public/data/slug_redirects.json', import.meta.url))
+);
+const linked = JSON.parse(readFileSync(new URL('./data/linked_tournaments.json', import.meta.url)));
+const hasEnglishPage = englishRetention(meta.lastUpdated, linked, [...archive, ...fideArchive], slugRedirects);
 const cutoff = retentionCutoff(meta.lastUpdated);
 const retainedSlugs = new Set(
   [...archive, ...fideArchive]
     .filter((t) => t.slug && isRetained(t, cutoff))
     .map((t) => t.slug)
 );
+// English pages are kept longer than the rest, so their redirects are too.
+const englishSlugs = new Set([...archive, ...fideArchive].filter((t) => t.slug && hasEnglishPage(t)).map((t) => t.slug));
 // Featured tournaments have a page too, and absorb their chess-results twin.
 const featured = JSON.parse(readFileSync(new URL('./data/featured.json', import.meta.url)));
 for (const f of featured) {
   retainedSlugs.add(f.slug);
+  englishSlugs.add(f.slug);
 }
 
 const firstSeenBySlug = new Map(
@@ -58,10 +66,10 @@ const mergedSlugs = new Set(
 );
 const mergeRedirects = Object.fromEntries(
   archive
-    .filter((t) => t.mergedInto && t.slug && retainedSlugs.has(t.slug) && retainedSlugs.has(t.mergedInto))
+    .filter((t) => t.mergedInto && t.slug && englishSlugs.has(t.slug) && englishSlugs.has(t.mergedInto))
     .flatMap((t) => [
       [`/tournament/${t.slug}`, `/tournament/${t.mergedInto}/`],
-      ...LANGS.map((lang) => [
+      ...LANGS.filter(() => retainedSlugs.has(t.slug) && retainedSlugs.has(t.mergedInto)).map((lang) => [
         `/${lang}/tournament/${t.slug}`,
         `/${lang}/tournament/${t.mergedInto}/`,
       ]),
@@ -74,15 +82,12 @@ const mergeRedirects = Object.fromEntries(
 // discussion — mapping each slug a tournament used to have to the slug it has
 // now. This map only grows if slugs are un-frozen again, so it's a fixed
 // snapshot rather than something the scraper maintains.
-const slugRedirects = JSON.parse(
-  readFileSync(new URL('./public/data/slug_redirects.json', import.meta.url))
-);
 const historicalRedirects = Object.fromEntries(
   Object.entries(slugRedirects)
-    .filter(([, newSlug]) => retainedSlugs.has(newSlug))
+    .filter(([, newSlug]) => englishSlugs.has(newSlug))
     .flatMap(([oldSlug, newSlug]) => [
     [`/tournament/${oldSlug}`, `/tournament/${newSlug}/`],
-    ...LANGS.map((lang) => [
+    ...LANGS.filter(() => retainedSlugs.has(newSlug)).map((lang) => [
       `/${lang}/tournament/${oldSlug}`,
       `/${lang}/tournament/${newSlug}/`,
     ]),

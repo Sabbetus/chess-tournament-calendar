@@ -9,6 +9,9 @@ export interface Props {
   lang?: string;
   currentPath?: string;
   noindex?: boolean;
+  // This page has no translations (an older finished tournament): no redirect
+  // to one, no hreflang, and the language links lead to the front pages.
+  englishOnly?: boolean;
   // Festival banner above the header ('inline'), or left out ('none': the
   // tournament pages place it under the map themselves).
   banner?: 'inline' | 'none';
@@ -19,6 +22,7 @@ const {
   lang = 'en',
   currentPath = '',
   noindex = false,
+  englishOnly = false,
   banner = 'inline',
 } = Astro.props;
 const t = getTranslations(lang);
@@ -47,10 +51,10 @@ const pawnIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"
   <link rel="icon" type="image/png" sizes="96x96" href={`${base}favicon-96x96.png`} />
 
   <!-- hreflang alternates -->
-  {SUPPORTED_LANGS.map(l => (
+  {!englishOnly && SUPPORTED_LANGS.map(l => (
     <link rel="alternate" hreflang={l} href={`https://chesstournamentcalendar.com${langUrl(l, currentPath)}`} />
   ))}
-  <link rel="alternate" hreflang="x-default" href={`https://chesstournamentcalendar.com${currentPath ? `/${currentPath}/` : '/'}`} />
+  {!englishOnly && <link rel="alternate" hreflang="x-default" href={`https://chesstournamentcalendar.com${currentPath ? `/${currentPath}/` : '/'}`} />}
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -93,8 +97,9 @@ const pawnIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"
        like English browsers, so it used to hide every translated page from
        them. Nothing is saved in that case either, or the guess would become
        a preference and redirect the next visit. -->
-  <script define:vars={{ currentPath, lang }}>
+  <script define:vars={{ currentPath, lang, englishOnly }}>
     (function() {
+      if (englishOnly) return;
       function pathFor(target) {
         return target === 'en'
           ? (currentPath ? '/' + currentPath + '/' : '/')
@@ -170,7 +175,7 @@ const pawnIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"
       <nav class="lang-switcher" aria-label="Language">
         {SUPPORTED_LANGS.map(l => (
           <a
-            href={langUrl(l, currentPath)}
+            href={langUrl(l, englishOnly && l !== 'en' ? '' : currentPath)}
             class={`lang-link${l === lang ? ' lang-active' : ''}`}
             onclick={`localStorage.setItem('ctc-lang','${l}')`}
             aria-current={l === lang ? 'true' : undefined}

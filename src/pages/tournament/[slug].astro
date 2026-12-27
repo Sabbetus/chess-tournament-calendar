@@ -8,7 +8,9 @@ import { featuredData } from '../../lib/featured.ts';
 import metaData from '../../../public/data/meta.json';
 import { liveMonthPages } from '../../lib/liveMonths.ts';
 import { monthSlug, monthLabel } from '../../lib/countryMonths.js';
-import { retentionCutoff, isRetained } from '../../lib/retention.js';
+import slugRedirects from '../../../public/data/slug_redirects.json';
+import linkedTournaments from '../../../data/linked_tournaments.json';
+import { retentionCutoff, isRetained, englishRetention } from '../../lib/retention.js';
 import { getTranslations } from '../../i18n/index.ts';
 import { isDelisted, isExpired, isRunning } from '../../lib/tournamentStatus.js';
 import { tournamentTitle } from '../../lib/tournamentTitle.ts';
@@ -23,19 +25,21 @@ export async function getStaticPaths() {
   // Tournaments past the retention window aren't built at all (see
   // src/lib/retention.js); the same cutoff prunes their redirects in
   // astro.config.mjs.
+  // English pages outlive the other languages'; `englishOnly` marks those.
   const cutoff = retentionCutoff(metaData.lastUpdated);
-  const archive = [...(archiveData as any[]), ...(fideArchiveData as any[])]
-    .filter((t: any) => !t.mergedInto && isRetained(t, cutoff));
+  const everything = [...(archiveData as any[]), ...(fideArchiveData as any[])];
+  const hasEnglishPage = englishRetention(metaData.lastUpdated, linkedTournaments, everything, slugRedirects as Record<string, string>);
+  const archive = everything.filter((t: any) => !t.mergedInto && hasEnglishPage(t));
   const featured = (featuredData as any[]).map((t: any) => ({ ...t, status: 'upcoming' }));
   const archiveIds = new Set(archive.map((t: any) => t.id));
   const all = [...archive, ...featured.filter((t: any) => !archiveIds.has(t.id))];
   return all.map((t: any) => ({
     params: { slug: t.slug },
-    props: { tournament: t, all },
+    props: { tournament: t, all, englishOnly: t.source !== 'manual' && !isRetained(t, cutoff) },
   }));
 }
 
-const { tournament: rawTournament, all } = Astro.props;
+const { tournament: rawTournament, all, englishOnly } = Astro.props;
 // A merged entry represents several age brackets, so it is displayed under the
 // shared name plus the brackets it covers ("… 2026 (U10, U12, U15)") rather
 // than the single section's own name. Substituted once here so the title,
@@ -197,7 +201,7 @@ const eventSchema = {
 };
 ---
 
-<Base banner="none" title={pageTitle} description={pageDesc} lang={lang} currentPath={currentPath} noindex={inactive}>
+<Base banner="none" title={pageTitle} description={pageDesc} lang={lang} currentPath={currentPath} noindex={inactive} englishOnly={englishOnly}>
   {!inactive && <script type="application/ld+json" set:html={JSON.stringify(eventSchema)} />}
   {!inactive && <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />}
 

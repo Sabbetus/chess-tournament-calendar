@@ -49,6 +49,20 @@ for (const t of concludedSample) {
   if (inSitemap(sitemap, t.slug)) check(false, `concluded ${t.slug} is in the sitemap`);
 }
 
+// Tournaments that articles link to keep an English page (or a redirect to one)
+// for good, and a page without translations doesn't point at any.
+const linked = json('data/linked_tournaments.json');
+const page = (slug, l = '') => join(l, 'tournament', slug, 'index.html');
+const deadLinks = linked.filter((s) => {
+  if (!existsSync(join(dist, page(s)))) return true;
+  const to = read(page(s)).match(/http-equiv="refresh" content="[^"]*url=\/tournament\/([^"/]+)\//);
+  return to && !existsSync(join(dist, page(decodeURIComponent(to[1]))));
+});
+check(linked.length > 0 && deadLinks.length === 0, `${linked.length} tournaments linked from articles have a page${deadLinks.length ? `: ${deadLinks.length} missing, e.g. ${deadLinks[0]}` : ''}`);
+const badEnglishOnly = linked.filter((s) => existsSync(join(dist, page(s))) && !existsSync(join(dist, page(s, 'fi'))))
+  .filter((s) => /hreflang="|href="\/fi\/tournament\//.test(read(page(s))));
+check(badEnglishOnly.length === 0, `English-only pages link to no translations${badEnglishOnly.length ? ': ' + badEnglishOnly[0] : ''}`);
+
 // Tournaments being played right now stay indexable and in the sitemap.
 const running = archive.filter((t) => isRunning(t, dataDate) && !t.mergedInto);
 for (const t of running.filter((_, i) => i % Math.max(1, Math.floor(running.length / 10)) === 0)) {

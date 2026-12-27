@@ -3,7 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { durationDays, formatDateRange, formatDuration } from '../src/lib/dates.ts';
-import { retentionCutoff, isRetained, PAGE_RETENTION_DAYS } from '../src/lib/retention.js';
+import { retentionCutoff, isRetained, englishRetention, PAGE_RETENTION_DAYS } from '../src/lib/retention.js';
 import { isDelisted, MAX_CONSECUTIVE_MISSES } from '../src/lib/tournamentStatus.js';
 
 test('durationDays is inclusive and never below 1', () => {
@@ -107,4 +107,13 @@ test('month pages: one per country and month, indexable only when useful', () =>
   // November 2026 is from before month pages existed.
   assert.deepEqual(goneMonths(archive, pages, '2027-01-02'), [['norway/december-2026', 'norway']]);
   assert.deepEqual(goneMonths(archive, pages, '2028-06-02'), []);
+});
+
+test('English pages last 45 days, linked ones and their redirect targets for good', () => {
+  const old = (slug, extra = {}) => ({ slug, startDate: '2026-01-01', endDate: '2026-01-02', ...extra });
+  const archive = [old('linked'), old('section', { mergedInto: 'whole' }), old('whole'), old('renamed'), old('other')];
+  const keep = englishRetention('2026-12-27T10:00:00Z', ['linked', 'section', 'before-rename'], archive, { 'before-rename': 'renamed' });
+  assert.deepEqual(archive.filter(keep).map((t) => t.slug), ['linked', 'section', 'whole', 'renamed']);
+  assert.equal(keep({ slug: 'x', startDate: '2026-11-10', endDate: '2026-11-12' }), true);
+  assert.equal(keep({ slug: 'x', startDate: '2026-11-10', endDate: '2026-11-11' }), false);
 });

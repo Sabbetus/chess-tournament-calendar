@@ -75,7 +75,10 @@ past ones redirect to) are in `src/lib/countryMonths.js`; both routes render
 indexable rule.
 
 **Site size**: GitHub Pages allows 1 GB. Finished tournaments keep a page for 30
-days after they end (`src/lib/retention.js`), which holds the build near 800 MB.
+days after they end (`src/lib/retention.js`), which holds the build near 850 MB.
+English pages stay 45 days, and those linked from The Chess Herald's articles
+(`data/linked_tournaments.json`, refreshed by `scraper/update_linked.py` on each
+scrape) stay for good. Those older pages have no translations (`englishOnly`).
 
 **Tooltips**: use the custom `data-tooltip` attribute, which the shared
 `#hover-tooltip` element + JS handler picks up. Do not use the native `title`
