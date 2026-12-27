@@ -806,7 +806,7 @@ main {
   vertical-align: middle;
   margin-left: 0;
 }
-/* The space before the badge, widened. Unlike a margin it vanishes at a line
+/* The space before the badge (written {' '}, or the build strips it), widened. Unlike a margin it vanishes at a line
    break, so a badge that wraps starts at the left edge like everything else. */
 .badge-gap { word-spacing: 0.6rem; }
 

@@ -119,6 +119,8 @@ for (const p of ['index.html', 'fi/index.html', 'country/finland/index.html', 'c
 const slotSlug = sample[0].slug;
 check(/class="ncf-slot"/.test(read(`tournament/${slotSlug}/index.html`)), 'tournament page has the banner slot');
 
+for (const l of LANGS) check(read(`${l}tournament/${slotSlug}/index.html`).includes('<span class="badge-gap"> </span>'), `/${l}tournament page keeps the space before the badge`);
+
 // Data feeds are valid and non-trivial.
 check(json(join(dist, 'data/tournaments.json')).length >= live.length * 0.9, 'tournaments.json shipped');
 check(existsSync(join(dist, 'llms.txt')) && existsSync(join(dist, 'robots.txt')), 'llms.txt and robots.txt shipped');
