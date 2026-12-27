@@ -121,6 +121,20 @@ check(/class="ncf-slot"/.test(read(`tournament/${slotSlug}/index.html`)), 'tourn
 
 for (const l of LANGS) check(read(`${l}tournament/${slotSlug}/index.html`).includes('<span class="badge-gap"> </span>'), `/${l}tournament page keeps the space before the badge`);
 
+// Structured data parses, points at our own page, and never puts a street
+// address in the town field. Translated front pages have a translated heading.
+const jsonLd = (html) => [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map((m) => JSON.parse(m[1]));
+for (const l of LANGS) {
+  const bad = sample.filter((t) => {
+    const e = jsonLd(read(`${l}tournament/${t.slug}/index.html`)).find((x) => x['@type'] === 'Event');
+    return !e || !e.url.endsWith(`.com/${l}tournament/${encodeURIComponent(t.slug)}/`) || /\d/.test(e.location.address.addressLocality ?? '');
+  });
+  check(bad.length === 0, `/${l}tournament pages: event data is right${bad.length ? ': ' + bad[0].slug : ''}`);
+  const h1 = read(`${l}index.html`).match(/<h1[^>]*>(.*?)<\/h1>/)[1];
+  check((h1 === 'Chess Tournament Calendar') === (l === ''), `/${l} heading is "${h1}"`);
+}
+check(!/undefined/.test([...LANGS].map((l) => read(`${l}country/finland/index.html`).match(/name="description" content="[^"]*"/)[0]).join()), 'country descriptions are complete');
+
 // Data feeds are valid and non-trivial.
 check(json(join(dist, 'data/tournaments.json')).length >= live.length * 0.9, 'tournaments.json shipped');
 check(existsSync(join(dist, 'llms.txt')) && existsSync(join(dist, 'robots.txt')), 'llms.txt and robots.txt shipped');

@@ -197,7 +197,7 @@ const listConfig = {
 </button>
 
 <div class="count-bar">
-  {t.showing} <span id="visible-count">{Math.min(pageSize, totalCount)}</span> {t.of} <span id="total-count">{totalCount}</span> {t.tournaments_unit}
+  {t.showing} <span id="visible-count">{Math.min(pageSize, totalCount)}</span> {t.of} <span id="total-count">{totalCount}</span> <span id="count-unit" data-one={t.tournaments_unit_bar_one} data-other={t.tournaments_unit}>{totalCount === 1 ? t.tournaments_unit_bar_one : t.tournaments_unit}</span>
   &nbsp;·&nbsp; {t.last_updated}: {lastUpdated}
 </div>
 

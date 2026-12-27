@@ -281,6 +281,8 @@ export function initTournamentList(cfg: ListConfig) {
 
     countEl.textContent = String(Math.min(renderedCount, filtered.length));
     totalEl.textContent = String(filtered.length);
+    const unitEl = document.getElementById('count-unit');
+    if (unitEl) unitEl.textContent = (filtered.length === 1 ? unitEl.dataset.one : unitEl.dataset.other) || '';
     loadMoreBtn.style.display = renderedCount < filtered.length ? '' : 'none';
     updateMobileFilterUi(filtered.length);
     placeBanner(filtered.length);

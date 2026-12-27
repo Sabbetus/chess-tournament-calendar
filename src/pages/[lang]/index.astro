@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { eventSchema as tournamentEvent } from '../../lib/eventSchema.ts';
 import TournamentListPage from '../../components/TournamentListPage.astro';
 import { featuredData } from '../../lib/featured.ts';
 import tournamentsData from '../../../public/data/tournaments.json';
@@ -67,40 +68,9 @@ const lastUpdated = new Date(metaData.lastUpdated).toLocaleString(t.date_locale,
   hour: '2-digit', minute: '2-digit', timeZone: 'UTC', timeZoneName: 'short'
 });
 
-const ogImage = new URL('og-image.png', Astro.site).href;
-
-function toEventSchema(item: any) {
-  const tcLabel = item.timeControl === 'Rapid' ? t.filter_rapid : t.filter_classical;
-  const localizedCountry = countryName(item.country, item.countryCode, lang);
-  return {
-    "@type": "Event",
-    "name": item.name,
-    "startDate": item.startDate,
-    "endDate": item.endDate,
-    "description": item.description
-      || `${item.name}: ${tcLabel} ${t.meta_chess_tournament}${item.city ? ', ' + item.city : ''}${localizedCountry ? ', ' + localizedCountry : ''}.`,
-    "image": ogImage,
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "location": {
-      "@type": "Place",
-      "name": item.city || item.country,
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": item.city || undefined,
-        "addressCountry": item.countryCode || undefined,
-      },
-    },
-    "url": item.websiteUrl || item.registrationUrl || undefined,
-    "organizer": item.organizer
-      ? { "@type": "Organization", "name": item.organizer }
-      : undefined,
-  };
-}
-
 const eventSchema = {
   "@context": "https://schema.org",
-  "@graph": [...featured, ...tournaments.slice(0, JSONLD_CAP)].map(toEventSchema),
+  "@graph": [...featured, ...tournaments.slice(0, JSONLD_CAP)].map((item: any) => tournamentEvent(item, lang)),
 };
 
 const initialTournaments = tournaments.slice(0, PAGE_SIZE);

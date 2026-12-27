@@ -1,5 +1,6 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import { eventSchema as tournamentEvent, eventKind } from '../../../lib/eventSchema.ts';
 import NcfBanner from '../../../components/NcfBanner.astro';
 import MapEmbed from '../../../components/MapEmbed.astro';
 import archiveData from '../../../../public/data/archive.json';
@@ -108,7 +109,7 @@ const tcLabel = t.timeControl === 'Rapid' ? tr.filter_rapid : tr.filter_classica
 const tcClass = t.timeControl === 'Rapid' ? 'badge-rapid' : 'badge-classical';
 const localizedCountry = countryName(t.country, t.countryCode, lang);
 const pageTitle = tournamentTitle(t, localizedCountry, tr.date_locale);
-const pageDesc = `${t.name}: ${dateRange}, ${t.city ? t.city + ', ' : ''}${localizedCountry}. ${tcLabel} ${tr.meta_chess_tournament} ${tr.meta_tail}.`;
+const pageDesc = `${t.name}: ${dateRange}, ${t.city ? t.city + ', ' : ''}${localizedCountry}. ${eventKind(t, lang)}. ${tr.meta_tail}.`;
 const currentPath = `tournament/${t.slug}`;
 const regUrl = t.registrationUrl || t.websiteUrl || undefined;
 // A known organizer site is more useful to a player than FIDE's bare
@@ -163,30 +164,7 @@ const breadcrumbSchema = {
   "itemListElement": breadcrumbItems,
 };
 
-const eventSchema = {
-  "@context": "https://schema.org",
-  "@type": "Event",
-  "name": t.name,
-  "startDate": t.startDate,
-  "endDate": t.endDate,
-  "description": t.description || pageDesc,
-  "image": new URL('og-image.png', Astro.site).href,
-  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-  "eventStatus": "https://schema.org/EventScheduled",
-  "location": {
-    "@type": "Place",
-    "name": t.city || t.country,
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": t.city || undefined,
-      "addressCountry": t.countryCode || undefined,
-    },
-  },
-  "url": regUrl,
-  "organizer": t.organizer
-    ? { "@type": "Organization", "name": t.organizer }
-    : undefined,
-};
+const eventSchema = { "@context": "https://schema.org", ...tournamentEvent(t, lang, pageDesc) };
 ---
 
 <Base banner="none" title={pageTitle} description={pageDesc} lang={lang} currentPath={currentPath} noindex={inactive}>

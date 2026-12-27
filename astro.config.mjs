@@ -49,7 +49,7 @@ for (const f of featured) {
 }
 
 const firstSeenBySlug = new Map(
-  archive
+  [...archive, ...fideArchive]
     .filter((t) => t.slug && t.firstSeen)
     .map((t) => [t.slug, new Date(t.firstSeen + 'T00:00:00Z').toISOString()])
 );

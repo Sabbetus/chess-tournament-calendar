@@ -167,7 +167,7 @@ const pawnIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"
       <a href={lang === 'en' ? base : `${base}${lang}/`} class="logo">
         <div class="logo-icon-box" set:html={pawnIconSvg} />
         {currentPath === ''
-          ? <h1 class="logo-title">Chess Tournament Calendar</h1>
+          ? <h1 class="logo-title">{t.site_title}</h1>
           : <span class="logo-title">Chess Tournament Calendar</span>}
         <span class="logo-sep">·</span>
         <span class="logo-sub">{t.site_tagline}</span>

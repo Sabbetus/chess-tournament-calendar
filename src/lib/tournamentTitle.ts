@@ -1,16 +1,9 @@
+import { townName } from './townName.ts';
+
 // The <title> of a tournament page: name, place and dates, which is what people
 // search for and what tells two similarly named events apart. The name is never
 // cut. The site's name is left out: Google shows it above the result anyway.
 const TARGET_LENGTH = 70;
-
-// "City" is a free-text venue field at the source: often a full street address,
-// a building or "Various". Only something that reads as a town is used.
-function townName(city: string | null | undefined): string {
-  const c = (city || '').trim();
-  if (!c || c.length > 24 || /^(various|online|unknown|tba|tbd)$/i.test(c)) return '';
-  if (/^[^,\d]+, [A-Z]{2}$/.test(c)) return c; // "Charlotte, NC"
-  return /^\p{Lu}[\p{L}\p{M}.' -]*\p{Ll}[\p{L}\p{M}.' -]*$/u.test(c) ? c : '';
-}
 
 export function shortDates(start: string, end: string, locale: string): string {
   const f = new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });

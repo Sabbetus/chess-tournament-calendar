@@ -117,3 +117,13 @@ test('English pages last 45 days, linked ones and their redirect targets for goo
   assert.equal(keep({ slug: 'x', startDate: '2026-11-10', endDate: '2026-11-12' }), true);
   assert.equal(keep({ slug: 'x', startDate: '2026-11-10', endDate: '2026-11-11' }), false);
 });
+
+import { townName } from '../src/lib/townName.ts';
+
+test('only a town is used as a town', () => {
+  assert.equal(townName('Bratislava'), 'Bratislava');
+  assert.equal(townName('Charlotte, NC'), 'Charlotte, NC');
+  assert.equal(townName('Pekná cesta 4/A, Bratislava'), '');
+  assert.equal(townName('Various'), '');
+  assert.equal(townName(null), '');
+});
