@@ -8,6 +8,8 @@ import fideArchiveData from '../../../../public/data/fide_archive.json';
 import metaData from '../../../../public/data/meta.json';
 import { SUPPORTED_LANGS, getTranslations, countryName } from '../../../i18n/index.ts';
 import { countrySummary } from '../../../lib/countrySummary.ts';
+import { monthsOf } from '../../../lib/countryMonths.js';
+import MonthChips from '../../../components/MonthChips.astro';
 import { getContinent } from '../../../lib/continents.ts';
 import { getCountryGroups } from '../../../lib/locationGroups.ts';
 import { slugifyLocation, CONTINENT_SLUGS } from '../../../lib/locationSlug.ts';
@@ -161,6 +163,8 @@ const rapidCount = pageItems.filter((i: any) => i.timeControl === 'Rapid').lengt
 const summary = countrySummary(lang, group.displayName, classicalCount, rapidCount);
 const currentPath = `country/${group.slug}`;
 
+const countryBase = `/${lang}/country/${group.slug}/`;
+
 const breadcrumbItems = [
   { "@type": "ListItem", "position": 1, "name": t.site_title, "item": "https://chesstournamentcalendar.com/" },
 ];
@@ -242,5 +246,8 @@ const breadcrumbSchema = {
     lockedLabel={group.displayName}
     activeContinentCode={group.continentCode}
     selectedCountryValue={group.englishName}
-  />
+    monthLinkBase={countryBase}
+  >
+    <MonthChips slot="after-tabs" t={t} base={countryBase} months={monthsOf(group.items)} />
+  </TournamentListPage>
 </Base>

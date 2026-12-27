@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { readFileSync } from 'node:fs';
 import { retentionCutoff, isRetained } from './src/lib/retention.js';
+import { monthPages, goneMonths } from './src/lib/countryMonths.js';
 import { isDelisted, isExpired } from './src/lib/tournamentStatus.js';
 
 // Finished tournaments (see isExpired) are noindex'd and excluded from the sitemap — they are
@@ -34,7 +35,8 @@ const retainedSlugs = new Set(
     .map((t) => t.slug)
 );
 // Featured tournaments have a page too, and absorb their chess-results twin.
-for (const f of JSON.parse(readFileSync(new URL('./data/featured.json', import.meta.url)))) {
+const featured = JSON.parse(readFileSync(new URL('./data/featured.json', import.meta.url)));
+for (const f of featured) {
   retainedSlugs.add(f.slug);
 }
 
@@ -92,6 +94,16 @@ const historicalRedirects = Object.fromEntries(
 // survivor, not at whatever the archive shows for its own id.
 const tournamentRedirects = { ...historicalRedirects, ...mergeRedirects };
 
+// Month pages (/country/norway/january-2027/) exist while the month has upcoming
+// tournaments. Afterwards the address leads to the country page.
+const live = JSON.parse(readFileSync(new URL('./public/data/tournaments.json', import.meta.url)));
+const liveMonths = monthPages([...live, ...featured]);
+const monthRedirects = Object.fromEntries(
+  goneMonths([...archive, ...fideArchive], liveMonths, meta.lastUpdated.slice(0, 10))
+    .flatMap(([key, country]) => ['', ...LANGS.map((lang) => `/${lang}`)]
+      .map((prefix) => [`${prefix}/country/${key}`, `${prefix}/country/${country}/`]))
+);
+
 export default defineConfig({
   site: 'https://chesstournamentcalendar.com',
   base: '/',
@@ -102,10 +114,12 @@ export default defineConfig({
   // Astro 5+ inlines small scripts into every page; with 60k tournament pages that
   // adds ~100 MB to the published site, so keep them as shared cacheable files.
   vite: { build: { assetsInlineLimit: 0 } },
-  redirects: tournamentRedirects,
+  redirects: { ...tournamentRedirects, ...monthRedirects },
   integrations: [
     sitemap({
       filter: (page) => {
+        const month = page.match(/\/country\/([^/]+\/[^/]+)\/?$/);
+        if (month) return liveMonths.get(month[1]) === true;
         const m = page.match(/\/tournament\/([^/]+)\/?$/);
         if (!m) return true;
         const slug = decodeURIComponent(m[1]);

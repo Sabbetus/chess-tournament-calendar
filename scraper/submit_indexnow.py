@@ -19,6 +19,8 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 LANGS = ["es", "pt", "de", "cs", "fi"]
+MONTHS = ["january", "february", "march", "april", "may", "june", "july",
+          "august", "september", "october", "november", "december"]
 
 
 def slugify_location(name):
@@ -50,7 +52,7 @@ def load_items():
 
 
 def location_urls(all_items=None):
-    """Country + continent page URLs (all languages). Content on these pages
+    """Country, country month and continent page URLs (all languages). Content on these pages
     changes on every scrape (tournaments come and go), not just when a brand
     new tournament first appears, so -- unlike tournament pages -- they're
     resubmitted unconditionally on every deploy (see deploy.yml)."""
@@ -69,6 +71,22 @@ def location_urls(all_items=None):
         urls.append(f"https://{HOST}/country/{slug}/")
         for lang in LANGS:
             urls.append(f"https://{HOST}/{lang}/country/{slug}/")
+
+    # Month pages a search engine may index: mirrors isIndexableMonth() in
+    # src/lib/countryMonths.js (two or more tournaments, and not the country's
+    # only month).
+    months = {}
+    for t in all_items:
+        if t.get("country") and t.get("countryCode"):
+            counts = months.setdefault(slugify_location(t["country"]), {})
+            counts[t["startDate"][:7]] = counts.get(t["startDate"][:7], 0) + 1
+    for slug, counts in months.items():
+        for month, n in counts.items():
+            if n < 2 or len(counts) < 2:
+                continue
+            path = f"country/{slug}/{MONTHS[int(month[5:7]) - 1]}-{month[:4]}/"
+            urls.append(f"https://{HOST}/{path}")
+            urls += [f"https://{HOST}/{lang}/{path}" for lang in LANGS]
 
     # Continent pages -- one per continent with at least one live tournament.
     continent_map = load_continent_map()

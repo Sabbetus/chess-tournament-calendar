@@ -6,6 +6,8 @@ import archiveData from '../../../public/data/archive.json';
 import fideArchiveData from '../../../public/data/fide_archive.json';
 import { featuredData } from '../../lib/featured.ts';
 import metaData from '../../../public/data/meta.json';
+import { liveMonthPages } from '../../lib/liveMonths.ts';
+import { monthSlug, monthLabel } from '../../lib/countryMonths.js';
 import { retentionCutoff, isRetained } from '../../lib/retention.js';
 import { getTranslations } from '../../i18n/index.ts';
 import { isDelisted, isExpired, isRunning } from '../../lib/tournamentStatus.js';
@@ -151,6 +153,16 @@ if (t.countryCode) {
     "item": `https://chesstournamentcalendar.com/country/${slugifyLocation(t.country)}/`,
   });
 }
+// Its country's page for the month it starts in, when there is one (upcoming months only).
+const monthKey = `${slugifyLocation(t.country || '')}/${monthSlug(t.startDate)}`;
+const monthLink = t.countryCode && liveMonthPages.has(monthKey) ? `/country/${monthKey}/` : null;
+const monthName = monthLabel(t.startDate.slice(0, 7), tr.months);
+if (monthLink) {
+  breadcrumbItems.push({
+    "@type": "ListItem", "position": breadcrumbItems.length + 1, "name": monthName,
+    "item": `https://chesstournamentcalendar.com${monthLink}`,
+  });
+}
 breadcrumbItems.push({ "@type": "ListItem", "position": breadcrumbItems.length + 1, "name": t.name });
 
 const breadcrumbSchema = {
@@ -192,6 +204,7 @@ const eventSchema = {
   <nav class="breadcrumb">
     <a href={base}>{tr.back_to_calendar}</a>
     {t.countryCode && <>{' · '}<a href={`${base}country/${slugifyLocation(t.country)}/`}>{t.country}</a></>}
+    {monthLink && <>{' · '}<a href={monthLink}>{monthName}</a></>}
   </nav>
 
   {delisted && (

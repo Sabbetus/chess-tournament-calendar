@@ -44,7 +44,7 @@ test('isDelisted needs an upcoming tournament that missed enough scrapes', () =>
   assert.equal(isDelisted({ status: 'concluded', consecutiveMisses: 99 }), false);
 });
 
-import { countrySummary } from '../src/lib/countrySummary.ts';
+import { countrySummary, monthSummary } from '../src/lib/countrySummary.ts';
 
 test('country summary reads as a sentence in every language', () => {
   assert.equal(countrySummary('en', 'Finland', 4, 2), 'Finland has 6 upcoming chess tournaments: 4 classical and 2 rapid.');
@@ -85,4 +85,26 @@ test('tournament titles carry place and dates, and never cut the name', () => {
   assert.equal(tournamentTitle(t('SSS - Laax 2027', 'Hotel Laaxerhof, Via Murschetg 35, 7032 Laax', '2027-06-14', '2027-06-20'), 'Switzerland', 'en-GB'), 'SSS - Laax 2027 – Switzerland, 14–20 Jun 2027');
   const long = 'x'.repeat(50);
   assert.ok(tournamentTitle(t(long, 'Oslo', '2027-01-01', '2027-01-01'), 'Norway', 'en-GB').startsWith(long + ' – '));
+});
+
+import { monthPages, goneMonths, monthsOf } from '../src/lib/countryMonths.js';
+
+test('month summary reads as a sentence', () => {
+  assert.equal(monthSummary('en', 'Norway', 'January', '2027', 4, 2), '6 chess tournaments start in Norway in January 2027: 4 classical and 2 rapid.');
+  assert.equal(monthSummary('en', 'Norway', 'January', '2027', 0, 1), '1 rapid chess tournament starts in Norway in January 2027.');
+  assert.equal(monthSummary('fi', 'Norja', 'Tammikuu', '2027', 4, 1), 'Tammikuussa 2027 maassa Norja alkaa 5 shakkiturnausta: 4 klassista ja 1 nopea.');
+  assert.equal(monthSummary('es', 'Noruega', 'Enero', '2027', 1, 0), 'En enero de 2027 empieza en Noruega 1 torneo de ajedrez clásico.');
+  for (const l of ['en', 'es', 'pt', 'de', 'cs', 'fi']) assert.equal(monthSummary(l, 'X', 'M', '2027', 0, 0), '');
+});
+
+test('month pages: one per country and month, indexable only when useful', () => {
+  const t = (country, startDate, countryCode = 'NO') => ({ country, countryCode, startDate });
+  const items = [t('Norway', '2027-02-01'), t('Norway', '2027-01-05'), t('Norway', '2027-01-09'), t('Peru', '2027-01-09', 'PE'), t('Peru', '2027-01-10', 'PE'), t('ASEAN', '2027-01-10', null)];
+  assert.deepEqual(monthsOf(items.slice(0, 3)).map((m) => [m.slug, m.count]), [['january-2027', 2], ['february-2027', 1]]);
+  const pages = monthPages(items);
+  assert.deepEqual([...pages], [['norway/january-2027', true], ['norway/february-2027', false], ['peru/january-2027', false]]);
+  const archive = [...items, t('Norway', '2026-12-30'), t('Norway', '2026-11-30')];
+  // November 2026 is from before month pages existed.
+  assert.deepEqual(goneMonths(archive, pages, '2027-01-02'), [['norway/december-2026', 'norway']]);
+  assert.deepEqual(goneMonths(archive, pages, '2028-06-02'), []);
 });

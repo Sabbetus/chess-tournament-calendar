@@ -57,3 +57,52 @@ export function countrySummary(lang: string, country: string, classical: number,
   if (classical + rapid === 0) return '';
   return (WRITERS[lang] ?? WRITERS.en)(country, classical, rapid);
 }
+
+// The same for one month of a country ("January", "2027"): how many tournaments
+// start then. Month names come capitalized from the locale files.
+type MonthWriter = (country: string, month: string, year: string, c: number, r: number) => string;
+
+const MONTH_WRITERS: Record<string, MonthWriter> = {
+  en: (X, m, y, c, r) => {
+    const n = c + r;
+    const start = `${n} ${c && r ? '' : c ? 'classical ' : 'rapid '}chess ${one(n, 'tournament starts', 'tournaments start')} in ${X} in ${m} ${y}`;
+    return c && r ? `${start}: ${c} classical and ${r} rapid.` : `${start}.`;
+  },
+  es: (X, m, y, c, r) => {
+    const n = c + r;
+    const when = `En ${m.toLowerCase()} de ${y} ${one(n, 'empieza', 'empiezan')} en ${X} ${n} ${one(n, 'torneo', 'torneos')} de ajedrez`;
+    if (c && r) return `${when}: ${c} ${one(c, 'clásico', 'clásicos')} y ${r} ${one(r, 'rápido', 'rápidos')}.`;
+    return `${when} ${c ? 'clásico' : 'rápido'}.`;
+  },
+  pt: (X, m, y, c, r) => {
+    const n = c + r;
+    const when = `Em ${m.toLowerCase()} de ${y} ${one(n, 'começa', 'começam')} em ${X} ${n} ${one(n, 'torneio', 'torneios')} de xadrez`;
+    if (c && r) return `${when}: ${c} ${one(c, 'clássico', 'clássicos')} e ${r} ${one(r, 'rápido', 'rápidos')}.`;
+    return `${when} ${c ? 'clássico' : 'rápido'}.`;
+  },
+  de: (X, m, y, c, r) => {
+    const n = c + r;
+    const when = `Im ${m} ${y} ${one(n, 'beginnt', 'beginnen')} in ${X} ${n} ${one(n, 'Schachturnier', 'Schachturniere')}`;
+    if (c && r) return `${when}, davon ${c} mit klassischer und ${r} mit Schnellschach-Bedenkzeit.`;
+    return `${when} mit ${c ? 'klassischer Bedenkzeit' : 'Schnellschach-Bedenkzeit'}.`;
+  },
+  cs: (X, m, y, c, r) => {
+    const n = c + r;
+    const when = `${X}, ${m.toLowerCase()} ${y} – začínající šachové turnaje: celkem ${n}`;
+    if (c && r) return `${when}, z toho klasických ${c} a rapid ${r}.`;
+    if (n === 1) return `${when} (${c ? 'klasický' : 'rapid'}).`;
+    return `${when}, všechny ${c ? 'klasické' : 'rapid'}.`;
+  },
+  // Every Finnish month name ends in "kuu", so "-ssa" always makes "in January".
+  fi: (X, m, y, c, r) => {
+    const n = c + r;
+    const when = `${m}ssa ${y} maassa ${X} alkaa ${n}`;
+    if (c && r) return `${when} ${one(n, 'shakkiturnaus', 'shakkiturnausta')}: ${c} ${one(c, 'klassinen', 'klassista')} ja ${r} ${one(r, 'nopea', 'nopeaa')}.`;
+    return `${when} ${c ? one(n, 'klassinen', 'klassista') : one(n, 'nopea', 'nopeaa')} ${one(n, 'shakkiturnaus', 'shakkiturnausta')}.`;
+  },
+};
+
+export function monthSummary(lang: string, country: string, month: string, year: string, classical: number, rapid: number): string {
+  if (classical + rapid === 0) return '';
+  return (MONTH_WRITERS[lang] ?? MONTH_WRITERS.en)(country, month, year, classical, rapid).replace(/ {2,}/g, ' ');
+}

@@ -1,4 +1,5 @@
 import { CONTINENT_MAP } from '../lib/continents';
+import { monthSlug } from '../lib/countryMonths.js';
 import { getFavorites, FAVORITES_CHANGED_EVENT } from './favorites';
 import { durationDays, formatDateRange, formatDuration } from '../lib/dates';
 
@@ -29,12 +30,14 @@ interface ListConfig {
   // removed by the user, only added to by month/duration/tc/search.
   lockedCountry?: string;
   lockedContinent?: string;
+  lockedMonth?: string; // '2027-01' on a country's month page
+  monthLinkBase?: string; // month headings link to the pages under this path
   lockedLabel?: string;
 }
 
 export function initTournamentList(cfg: ListConfig) {
   const PAGE_SIZE = cfg.pageSize;
-  const { basePath, tDays, tDay, tClassical, tRapid, tTrendTooltip, tMonths, dateLocale, tCountries, countrySlugs, lockedCountry, lockedContinent, lockedLabel } = cfg;
+  const { basePath, tDays, tDay, tClassical, tRapid, tTrendTooltip, tMonths, dateLocale, tCountries, countrySlugs, lockedCountry, lockedContinent, lockedMonth, monthLinkBase, lockedLabel } = cfg;
   const prefix = basePath ? `/${basePath}` : '';
 
   const list = document.getElementById('tournament-list')!;
@@ -194,12 +197,13 @@ export function initTournamentList(cfg: ListConfig) {
     const result = allData.filter((t: any) => {
       const matchLockedCountry = !lockedCountry || t.country === lockedCountry;
       const matchLockedContinent = !lockedContinent || getContinent(t.countryCode) === lockedContinent;
+      const matchLockedMonth = !lockedMonth || t.startDate.startsWith(lockedMonth);
       const matchMonth = !month || new Date(t.startDate + 'T00:00:00').getMonth() + 1 === parseInt(month);
       const days = durationDays(t.startDate, t.endDate);
       const matchDuration = !duration || (duration === 'long' ? days >= 7 : days < 7);
       const matchTc = !tc || t.timeControl === tc;
       const matchSearch = !search || `${t.name} ${t.city} ${t.country}`.toLowerCase().includes(search);
-      return matchLockedCountry && matchLockedContinent && matchMonth && matchDuration && matchTc && matchSearch;
+      return matchLockedCountry && matchLockedContinent && matchLockedMonth && matchMonth && matchDuration && matchTc && matchSearch;
     });
 
     result.sort((a: any, b: any) => {
@@ -222,7 +226,8 @@ export function initTournamentList(cfg: ListConfig) {
     const year = d.getFullYear();
     const monthName = tMonths[monthIndex] || d.toLocaleDateString(dateLocale, { month: 'long' });
     const label = `${monthName} ${year}`;
-    return `<li class="month-separator"><span class="month-separator-label">${label}</span></li>`;
+    const inner = monthLinkBase ? `<a href="${monthLinkBase}${monthSlug(t.startDate)}/">${label}</a>` : label;
+    return `<li class="month-separator"><span class="month-separator-label">${inner}</span></li>`;
   }
 
   // ── Festival banner inside the list (country and continent pages) ──
@@ -256,7 +261,7 @@ export function initTournamentList(cfg: ListConfig) {
     // Month separators only make sense while the list is in chronological order.
     // When sorting by player count the rows aren't grouped by month, so the
     // separators become noise — suppress them in that view.
-    const showSeparators = sortKey !== 'players';
+    const showSeparators = sortKey !== 'players' && !lockedMonth;
     const html = next
       .map((t: any) => {
         let sep = '';

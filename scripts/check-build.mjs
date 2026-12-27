@@ -2,6 +2,7 @@
 // Fails the deploy if something structural broke, instead of publishing it.
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { monthPages, goneMonths } from '../src/lib/countryMonths.js';
 import { isExpired, isRunning } from '../src/lib/tournamentStatus.js';
 
 const dist = process.argv[2] || 'dist';
@@ -65,8 +66,27 @@ for (const t of sample.slice(0, 10)) {
 const finland = read('country/finland/index.html');
 check(/class="country-summary"/.test(finland), 'country page has its summary line');
 
+// Every country and month in the feed has its page in every language, listing
+// all of its tournaments; only the useful ones are offered to search engines.
+const months = monthPages([...live, ...json('data/featured.json')]);
+const missingMonths = [...months.keys()].flatMap((k) => LANGS.map((l) => `${l}country/${k}/index.html`)).filter((p) => !existsSync(join(dist, p)));
+check(missingMonths.length === 0, `${months.size} month pages exist in all ${LANGS.length} locales${missingMonths.length ? ': missing ' + missingMonths.slice(0, 3).join(', ') : ''}`);
+const wrongIndexing = [...months].filter(([k, indexable]) => {
+  const html = read(`country/${k}/index.html`);
+  return /content="noindex/.test(html) === indexable || sitemap.includes(`.com/country/${k}/<`) !== indexable;
+});
+check(wrongIndexing.length === 0, `month pages: noindex and sitemap agree${wrongIndexing.length ? ': ' + wrongIndexing.slice(0, 3).map(([k]) => k).join(', ') : ''}`);
+const monthsWithoutLink = [...months.keys()].filter((k) => !read(`country/${k.split('/')[0]}/index.html`).includes(`href="/country/${k}/"`));
+check(monthsWithoutLink.length === 0, `every month page is linked from its country page${monthsWithoutLink.length ? ': ' + monthsWithoutLink.slice(0, 3).join(', ') : ''}`);
+const gone = goneMonths(archive, months, dataDate);
+const badGone = gone.filter(([k, c]) => !existsSync(join(dist, 'country', k, 'index.html')) || !read(`country/${k}/index.html`).includes(`url=/country/${c}/`) || !existsSync(join(dist, 'country', c, 'index.html')) || sitemap.includes(`/country/${k}/<`));
+check(badGone.length === 0, `${gone.length} past month pages redirect to their country${badGone.length ? ': ' + badGone.slice(0, 3).join(' ') : ''}`);
+const linkedFromMonths = new Set([...months.keys()].flatMap((k) => [...read(`country/${k}/index.html`).matchAll(/href="\/tournament\/([^"/]+)\//g)].map((m) => decodeURIComponent(m[1]))));
+const unlinked = live.filter((t) => t.countryCode && !linkedFromMonths.has(t.slug));
+check(unlinked.length === 0, `every live tournament is linked from a month page${unlinked.length ? `: ${unlinked.length} missing, e.g. ${unlinked[0].slug}` : ''}`);
+
 // Internal links end in a slash (otherwise GitHub Pages redirects each one).
-const pages = ['index.html', 'es/index.html', 'fi/index.html', 'country/finland/index.html', 'continent/europe/index.html', 'about/index.html', 'privacy/index.html'];
+const pages = ['index.html', 'es/index.html', 'fi/index.html', 'country/finland/index.html', `country/${[...months.keys()][0]}/index.html`, 'continent/europe/index.html', 'about/index.html', 'privacy/index.html'];
 for (const p of pages) {
   const bad = [...read(p).matchAll(/href="(\/[^"#?]*)"/g)].map((m) => m[1])
     .filter((h) => !h.endsWith('/') && !/\.[a-z0-9]+$/i.test(h));

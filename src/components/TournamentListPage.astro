@@ -2,6 +2,7 @@
 import TournamentCard from './TournamentCard.astro';
 import NcfBanner from './NcfBanner.astro';
 import { CONTINENT_SLUGS } from '../lib/locationSlug.ts';
+import { monthSlug } from '../lib/countryMonths.js';
 
 export interface Props {
   t: Record<string, any>;
@@ -28,6 +29,10 @@ export interface Props {
   // (month/duration/time-control/search).
   lockedCountry?: string;
   lockedContinent?: string;
+  // '2027-01' on a country's month page: no month filter and no month headings.
+  lockedMonth?: string;
+  // The country page's own path: month headings link to its month pages.
+  monthLinkBase?: string;
   lockedLabel?: string;
   activeContinentCode?: string;
   selectedCountryValue?: string;
@@ -41,7 +46,7 @@ const {
   countries, countryCounts, countrySlugs, countryLocalizedMap,
   continentsSorted, allCount, monthCounts, monthNames, lastUpdated,
   dataUrl, renderOnLoad,
-  lockedCountry, lockedContinent, lockedLabel,
+  lockedCountry, lockedContinent, lockedMonth, monthLinkBase, lockedLabel,
   activeContinentCode = '', selectedCountryValue = '', listBanner = false,
 } = Astro.props;
 
@@ -61,6 +66,8 @@ const listConfig = {
   renderOnLoad,
   lockedCountry,
   lockedContinent,
+  lockedMonth,
+  monthLinkBase,
   lockedLabel,
 };
 ---
@@ -82,7 +89,7 @@ const listConfig = {
       ))}
     </select>
   </div>
-  <div class="filter-group">
+  <div class="filter-group" hidden={!!lockedMonth}>
     <label for="f-month">{t.filter_month}</label>
     <select id="f-month">
       <option value="">{t.filter_any_month}</option>
@@ -166,8 +173,8 @@ const listConfig = {
           const d = new Date(item.startDate + 'T00:00:00');
           const monthKey = `${d.getFullYear()}-${d.getMonth()}`;
           const monthLabel = d.toLocaleDateString(t.date_locale, { month: 'long', year: 'numeric' });
-          const sep = monthKey !== lastMonth
-            ? <li class="month-separator"><span class="month-separator-label">{monthLabel}</span></li>
+          const sep = monthKey !== lastMonth && !lockedMonth
+            ? <li class="month-separator"><span class="month-separator-label">{monthLinkBase ? <a href={`${monthLinkBase}${monthSlug(item.startDate)}/`}>{monthLabel}</a> : monthLabel}</span></li>
             : null;
           lastMonth = monthKey;
           const card = <TournamentCard tournament={item} classicalLabel={t.filter_classical} rapidLabel={t.filter_rapid} countryLabel={countryLocalizedMap[item.country]} dateLocale={t.date_locale} daysLabel={t.days} dayLabel={t.day} trendTooltip={t.players_trend_tooltip} />;

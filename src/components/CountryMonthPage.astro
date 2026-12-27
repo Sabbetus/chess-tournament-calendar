@@ -1,0 +1,193 @@
+---
+import Base from '../layouts/Base.astro';
+import TournamentListPage from './TournamentListPage.astro';
+import { featuredData } from '../lib/featured.ts';
+import tournamentsData from '../../public/data/tournaments.json';
+import archiveData from '../../public/data/archive.json';
+import fideArchiveData from '../../public/data/fide_archive.json';
+import metaData from '../../public/data/meta.json';
+import { getTranslations, countryName } from '../i18n/index.ts';
+import { monthSummary } from '../lib/countrySummary.ts';
+import { getContinent } from '../lib/continents.ts';
+import type { CountryGroup } from '../lib/locationGroups.ts';
+import { monthsOf, monthSlug, monthLabel, isIndexableMonth } from '../lib/countryMonths.js';
+import MonthChips from './MonthChips.astro';
+import { slugifyLocation, CONTINENT_SLUGS } from '../lib/locationSlug.ts';
+
+// One country, one month: /country/norway/january-2027/. Both routes (English
+// and [lang]) render this. Every tournament of the month is in the page itself,
+// so nothing waits behind "Load more".
+export interface Props {
+  group: CountryGroup;
+  month: string; // '2027-01'
+  lang: string;
+}
+const { group, month, lang } = Astro.props;
+const t = getTranslations(lang);
+const base = lang === 'en' ? '' : `/${lang}`;
+const countryBase = `${base}/country/${group.slug}/`;
+const label = monthLabel(month, t.months);
+const months = monthsOf(group.items);
+const JSONLD_CAP = 100;
+
+// The curated festival entry is pinned on top, in its own country and month only.
+const monthItems = group.items
+  .filter((item: any) => item.startDate.slice(0, 7) === month)
+  .sort((a, b) => a.startDate.localeCompare(b.startDate));
+const featuredForPage = monthItems.filter((item: any) => item.source === 'manual');
+const items = monthItems.filter((item: any) => item.source !== 'manual');
+const continentSlug = CONTINENT_SLUGS[group.continentCode];
+const CONTINENT_NAMES: Record<string, string> = {
+  EU: t.continent_EU, AS: t.continent_AS, NA: t.continent_NA,
+  SA: t.continent_SA, AF: t.continent_AF, OC: t.continent_OC,
+};
+const continentName = CONTINENT_NAMES[group.continentCode];
+
+const allForCounts = [...(tournamentsData as any[]), ...(featuredData as any[])];
+const continentCounts: Record<string, number> = {};
+for (const item of allForCounts) {
+  const c = getContinent(item.countryCode || '');
+  if (c !== 'XX') continentCounts[c] = (continentCounts[c] || 0) + 1;
+}
+const continentsSorted = Object.entries(continentCounts)
+  .sort((a, b) => b[1] - a[1])
+  .map(([code, count]) => ({ code, name: CONTINENT_NAMES[code] || code, count }));
+
+const countryCounts: Record<string, number> = {};
+const countryCodes: Record<string, string> = {};
+const countrySlugs: Record<string, string> = {};
+for (const item of allForCounts) {
+  if (item.country && item.countryCode) {
+    countryCounts[item.country] = (countryCounts[item.country] || 0) + 1;
+    countryCodes[item.country] = item.countryCode;
+    countrySlugs[item.country] = slugifyLocation(item.country);
+  }
+}
+const countries = Object.keys(countryCounts)
+  .map((name) => ({ value: name, label: countryName(name, countryCodes[name], lang) }))
+  .sort((a, b) => a.label.localeCompare(b.label, t.date_locale));
+const countryLocalizedMap: Record<string, string> = {};
+for (const { value, label } of countries) countryLocalizedMap[value] = label;
+
+const lastUpdated = new Date(metaData.lastUpdated).toLocaleString(t.date_locale, {
+  day: 'numeric', month: 'short', year: 'numeric',
+  hour: '2-digit', minute: '2-digit', timeZone: 'UTC', timeZoneName: 'short'
+});
+
+const ogImage = new URL('og-image.png', Astro.site).href;
+
+function toEventSchema(item: any) {
+  const tcLabel = item.timeControl === 'Rapid' ? t.filter_rapid : t.filter_classical;
+  const localizedCountry = countryName(item.country, item.countryCode, lang);
+  return {
+    "@type": "Event",
+    "name": item.name,
+    "startDate": item.startDate,
+    "endDate": item.endDate,
+    "description": item.description
+      || `${item.name}: ${tcLabel} ${t.meta_chess_tournament}${item.city ? ', ' + item.city : ''}${localizedCountry ? ', ' + localizedCountry : ''}.`,
+    "image": ogImage,
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "location": {
+      "@type": "Place",
+      "name": item.city || item.country,
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": item.city || undefined,
+        "addressCountry": item.countryCode || undefined,
+      },
+    },
+    "url": item.websiteUrl || item.registrationUrl || undefined,
+    "organizer": item.organizer
+      ? { "@type": "Organization", "name": item.organizer }
+      : undefined,
+  };
+}
+
+const eventSchema = {
+  "@context": "https://schema.org",
+  "@graph": monthItems.slice(0, JSONLD_CAP).map(toEventSchema),
+};
+
+const dataUrl = `${import.meta.env.BASE_URL}data/tournaments-min.json?v=${new Date(metaData.lastUpdated).getTime()}`;
+
+// Only English and German capitalize month names inside a sentence.
+const inlineLabel = ['en', 'de'].includes(lang) ? label : label.toLowerCase();
+const heading = `${t.location_tournaments_in} ${group.displayName}, ${inlineLabel}`;
+const fullTitle = `${heading} — ${t.site_title}`;
+const pageTitle = fullTitle.length <= 70 ? fullTitle : heading;
+const rapidCount = monthItems.filter((i: any) => i.timeControl === 'Rapid').length;
+const summary = monthSummary(lang, group.displayName, t.months[Number(month.slice(5, 7))], month.slice(0, 4), monthItems.length - rapidCount, rapidCount);
+// The sentence plus a few of the places played in, so each month reads differently.
+const places = [...new Set(monthItems.map((i: any) => i.city).filter((c: any) => c && c.length <= 30))].slice(0, 4);
+const pageDesc = [summary, places.length ? `${places.join(', ')}.` : '', t.footer_updated].filter(Boolean).join(' ');
+const currentPath = `country/${group.slug}/${monthSlug(month)}`;
+
+const breadcrumbItems: any[] = [
+  { "@type": "ListItem", "position": 1, "name": t.site_title, "item": "https://chesstournamentcalendar.com/" },
+];
+if (continentSlug && continentName) {
+  breadcrumbItems.push({
+    "@type": "ListItem", "position": 2, "name": continentName,
+    "item": `https://chesstournamentcalendar.com${base}/continent/${continentSlug}/`,
+  });
+}
+breadcrumbItems.push({
+  "@type": "ListItem", "position": breadcrumbItems.length + 1, "name": group.displayName,
+  "item": `https://chesstournamentcalendar.com${countryBase}`,
+});
+breadcrumbItems.push({ "@type": "ListItem", "position": breadcrumbItems.length + 1, "name": label });
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": breadcrumbItems,
+};
+---
+
+<Base banner="none" title={pageTitle} description={pageDesc} lang={lang} currentPath={currentPath} noindex={!isIndexableMonth(monthItems.length, months.length)}>
+  <script type="application/ld+json" set:html={JSON.stringify(eventSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+
+  <nav class="breadcrumb">
+    <a href={`${base}/`}>{t.back_to_calendar}</a>
+    {continentSlug && continentName && <>{' · '}<a href={`${base}/continent/${continentSlug}/`}>{continentName}</a></>}
+    {' · '}<a href={countryBase}>{group.displayName}</a>
+  </nav>
+
+  <h1 class="location-heading month-heading">
+    {group.countryCode && <img src={`/flags/${group.countryCode.toLowerCase()}.png`} alt="" width="28" height="21" />}
+    {heading}
+  </h1>
+  <p class="country-summary">{summary}</p>
+
+  <TournamentListPage
+    listBanner
+    t={t}
+    lang={lang}
+    basePath={lang === 'en' ? '' : lang}
+    featured={featuredForPage}
+    initialTournaments={items}
+    totalCount={items.length}
+    pageSize={Math.max(items.length, 1)}
+    countries={countries}
+    countryCounts={countryCounts}
+    countrySlugs={countrySlugs}
+    countryLocalizedMap={countryLocalizedMap}
+    continentsSorted={continentsSorted}
+    allCount={allForCounts.length}
+    monthCounts={{}}
+    monthNames={{}}
+    lastUpdated={lastUpdated}
+    dataUrl={dataUrl}
+    renderOnLoad={lang !== 'en'}
+    lockedCountry={group.englishName}
+    lockedMonth={month}
+    lockedLabel={`${group.displayName} · ${label}`}
+    activeContinentCode={group.continentCode}
+    selectedCountryValue={group.englishName}
+  >
+    <MonthChips slot="after-tabs" t={t} base={countryBase} months={months} current={month} />
+  </TournamentListPage>
+</Base>

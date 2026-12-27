@@ -1,0 +1,31 @@
+---
+import { monthLabel } from '../lib/countryMonths.js';
+
+// Links to a country's month pages. `current` is the month being shown, if any.
+export interface Props {
+  t: Record<string, any>;
+  base: string; // the country page's path, ending in a slash
+  months: { month: string; slug: string; count: number }[];
+  current?: string;
+}
+const { t, base, months, current } = Astro.props;
+---
+{months.length > 1 && (
+  <nav class="month-links" aria-label={t.by_month}>
+    <h2 class="section-label">{t.by_month}</h2>
+    <div class="country-chip-list">
+      {months.map((m) => (
+        <a href={`${base}${m.slug}/`} class="country-chip" aria-current={m.month === current ? 'page' : undefined}>
+          {monthLabel(m.month, t.months)} <span class="count">({m.count})</span>
+        </a>
+      ))}
+    </div>
+  </nav>
+)}
+
+<script>
+  // Phones: the row scrolls sideways, so bring the current month into view.
+  const chip = document.querySelector<HTMLElement>('.month-links [aria-current]');
+  const row = chip?.parentElement;
+  if (chip && row) row.scrollLeft += chip.getBoundingClientRect().left - row.getBoundingClientRect().left - (row.clientWidth - chip.offsetWidth) / 2;
+</script>

@@ -1,0 +1,19 @@
+---
+import CountryMonthPage from '../../../../components/CountryMonthPage.astro';
+import { featuredData } from '../../../../lib/featured.ts';
+import tournamentsData from '../../../../../public/data/tournaments.json';
+import { SUPPORTED_LANGS } from '../../../../i18n/index.ts';
+import { getCountryGroups } from '../../../../lib/locationGroups.ts';
+import { monthsOf } from '../../../../lib/countryMonths.js';
+
+export function getStaticPaths() {
+  const items = [...(tournamentsData as any[]), ...(featuredData as any[])];
+  return SUPPORTED_LANGS.filter((l) => l !== 'en').flatMap((lang) =>
+    getCountryGroups(items, lang).flatMap((group) =>
+      monthsOf(group.items).map((m) => ({ params: { lang, country: group.slug, month: m.slug }, props: { group, month: m.month, lang } }))
+    )
+  );
+}
+const { group, month, lang } = Astro.props;
+---
+<CountryMonthPage group={group} month={month} lang={lang} />

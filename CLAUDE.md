@@ -41,7 +41,8 @@ client list needs to render, add it there too or it won't exist at runtime.
 
 Player-count trends: the scraper snapshots `playersRegistered` into
 `playerHistory` each run and derives `playersTrend` as the delta vs. ~48h ago
-(`PLAYER_TREND_HOURS`). A tournament discovered less than 48h ago has no
+(`PLAYER_TREND_HOURS`). The history is dropped once a tournament is over
+(`trim_finished`), to keep `archive.json` well under GitHub's 100 MB file limit. A tournament discovered less than 48h ago has no
 baseline and gets `null`.
 
 ## Gotchas
@@ -66,6 +67,15 @@ the client list hydrates from `tournaments-min.json`, which contains scraped
 data only — a manual entry would silently vanish on hydration. It shows on the
 homepage, its continent page, its own country page, and (by an explicit rule)
 every European country page.
+
+**Month pages** (`/country/norway/january-2027/`) exist for every country and
+month with an upcoming tournament. The rules (URL, which are indexable, what
+past ones redirect to) are in `src/lib/countryMonths.js`; both routes render
+`src/components/CountryMonthPage.astro`. `submit_indexnow.py` mirrors the
+indexable rule.
+
+**Site size**: GitHub Pages allows 1 GB. Finished tournaments keep a page for 30
+days after they end (`src/lib/retention.js`), which holds the build near 800 MB.
 
 **Tooltips**: use the custom `data-tooltip` attribute, which the shared
 `#hover-tooltip` element + JS handler picks up. Do not use the native `title`

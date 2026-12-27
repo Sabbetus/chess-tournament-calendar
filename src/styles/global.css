@@ -183,6 +183,7 @@ main {
   border: 1px solid var(--border);
   border-radius: var(--radius);
 }
+.filter-group[hidden] { display: none; }
 .filter-group {
   display: flex;
   flex-direction: column;
@@ -436,6 +437,9 @@ main {
   color: #5bbfcf;
   white-space: nowrap;
 }
+
+/* The heading leads to the month's own page on country pages; it keeps its look. */
+.month-separator-label a { color: inherit; }
 
 /* ── Instant hover tooltip ── */
 #hover-tooltip {
@@ -761,6 +765,21 @@ main {
 }
 .country-chip:hover { border-color: var(--accent); text-decoration: none; }
 .country-chip .count { color: var(--text-muted); }
+
+/* A country's month pages, under the tabs. On phones one line that scrolls
+   sideways, so the list itself isn't pushed down. */
+/* Long headings wrap beside the flag, not under it. */
+.month-heading { flex-wrap: nowrap; }
+.month-heading img { flex-shrink: 0; }
+.month-links { margin: 0.9rem 0 1.1rem; }
+.month-links .section-label { margin-top: 0; }
+.month-links .country-chip-list { margin-bottom: 0; }
+.month-links .country-chip { white-space: nowrap; }
+.month-links .country-chip[aria-current] { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 640px) {
+  .month-links .country-chip-list { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .month-links .country-chip-list::-webkit-scrollbar { display: none; }
+}
 
 /* ── Tournament detail page ── */
 .concluded-notice {
