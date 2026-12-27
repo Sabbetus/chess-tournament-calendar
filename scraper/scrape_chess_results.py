@@ -622,6 +622,22 @@ def _record_player_snapshot(entry, now, players):
     ]
 
 
+def trim_finished(archive, today=None):
+    """Drop the player-count history of tournaments that are over.
+
+    It only feeds the 48h trend, which means nothing once play has ended, yet
+    across the finished tournaments it was half of archive.json, which GitHub
+    refuses to accept above 100 MB."""
+    today = today or date.today().isoformat()
+    for t in archive:
+        if max(t["startDate"], t.get("endDate") or "") < today:
+            if t.get("playerHistory"):
+                t["playerHistory"] = []
+            if t.get("mergedTrend") is not None:
+                t["mergedTrend"] = None
+    return archive
+
+
 def merge_into_archive(scraped, archive):
     today = date.today().isoformat()
     now = datetime.utcnow()
@@ -1003,6 +1019,7 @@ def main():
     # disappears (or a group that shrinks below the threshold) un-merges again.
     mark_merged_sections(merged)
     featured_live = link_featured(merged)
+    trim_finished(merged)
     with open(ARCHIVE_PATH, "w", encoding="utf-8") as f:
         json.dump(merged, f, ensure_ascii=False, indent=2)
     print(f"[INFO] Archive updated: {len(merged)} total entries ({sum(1 for t in merged if t['status'] == 'upcoming')} upcoming, {sum(1 for t in merged if t['status'] == 'concluded')} concluded). Written to {ARCHIVE_PATH}")

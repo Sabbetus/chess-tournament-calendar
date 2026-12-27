@@ -98,5 +98,17 @@ class MergedSections(unittest.TestCase):
         self.assertEqual(archive[0]["sections"], 2)
 
 
+class TrimFinished(unittest.TestCase):
+    def test_only_finished_tournaments_lose_their_history(self):
+        h = [{"ts": "2026-12-20T00:00:00Z", "players": 5}]
+        def t(start, end):
+            return {"startDate": start, "endDate": end, "playerHistory": list(h), "mergedTrend": 3, "playersRegistered": 5}
+        over, last_day, upcoming = t("2026-12-20", "2026-12-26"), t("2026-12-20", "2026-12-27"), t("2027-01-20", "2027-01-26")
+        s.trim_finished([over, last_day, upcoming], today="2026-12-27")
+        self.assertEqual((over["playerHistory"], over["mergedTrend"], over["playersRegistered"]), ([], None, 5))
+        self.assertEqual(last_day["playerHistory"], h)
+        self.assertEqual(upcoming["playerHistory"], h)
+
+
 if __name__ == "__main__":
     unittest.main()
