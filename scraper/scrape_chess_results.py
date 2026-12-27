@@ -846,6 +846,10 @@ def mark_merged_sections(archive):
         groups.setdefault(_merge_key(t), []).append(t)
 
     for t in archive:
+        # Once under way a group keeps its last merge: its pages stay in search
+        # results while it is played, and the absorbed URLs keep redirecting.
+        if t.get("status") == "concluded":
+            continue
         for field in ("mergedInto", "sections", "ageGroups", "mergedName",
                       "mergedPlayers", "mergedTrend"):
             t.pop(field, None)

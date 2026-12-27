@@ -2,15 +2,12 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { readFileSync } from 'node:fs';
 import { retentionCutoff, isRetained } from './src/lib/retention.js';
-import { isDelisted } from './src/lib/tournamentStatus.js';
+import { isDelisted, isExpired } from './src/lib/tournamentStatus.js';
 
-// Concluded tournaments are noindex'd and excluded from the sitemap — they are
+// Finished tournaments (see isExpired) are noindex'd and excluded from the sitemap — they are
 // thin, stale pages (no results/standings) that would only dilute crawl budget.
 const archive = JSON.parse(readFileSync(new URL('./public/data/archive.json', import.meta.url)));
 const fideArchive = JSON.parse(readFileSync(new URL('./public/data/fide_archive.json', import.meta.url)));
-const concludedSlugs = new Set(
-  [...archive, ...fideArchive].filter((t) => t.status === 'concluded').map((t) => t.slug)
-);
 // Same for tournaments their source no longer lists (see isDelisted).
 const delistedSlugs = new Set(
   [...archive, ...fideArchive].filter(isDelisted).map((t) => t.slug)
@@ -23,6 +20,9 @@ const delistedSlugs = new Set(
 // time, which is the best signal we have for those.
 const meta = JSON.parse(readFileSync(new URL('./public/data/meta.json', import.meta.url)));
 const lastmod = new Date(meta.lastUpdated).toISOString();
+const expiredSlugs = new Set(
+  [...archive, ...fideArchive].filter((t) => isExpired(t, meta.lastUpdated.slice(0, 10))).map((t) => t.slug)
+);
 
 // Slugs that still get a tournament page (see src/lib/retention.js). Redirects
 // are only kept when both ends exist, otherwise they would send visitors to a
@@ -109,7 +109,7 @@ export default defineConfig({
         const m = page.match(/\/tournament\/([^/]+)\/?$/);
         if (!m) return true;
         const slug = decodeURIComponent(m[1]);
-        return !concludedSlugs.has(slug) && !delistedSlugs.has(slug) && !mergedSlugs.has(slug);
+        return !expiredSlugs.has(slug) && !delistedSlugs.has(slug) && !mergedSlugs.has(slug);
       },
       serialize: (item) => {
         const m = item.url.match(/\/tournament\/([^/]+)\/?$/);

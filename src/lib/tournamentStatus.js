@@ -11,3 +11,27 @@ export function isDelisted(tournament) {
   return tournament.status === 'upcoming'
     && (tournament.consecutiveMisses ?? 0) >= MAX_CONSECUTIVE_MISSES;
 }
+
+// The archive's "concluded" means the start date has arrived, not that play is
+// over. People look a tournament up most while it is being played, so its page
+// stays in search results until this many days after the last day.
+export const INDEX_GRACE_DAYS = 3;
+
+const lastDay = (t) => (t.endDate && t.endDate > t.startDate ? t.endDate : t.startDate);
+
+// Being played on `today` (YYYY-MM-DD, the data's own refresh date). Misses stop
+// counting on the start date, so a high count means it was cancelled before it.
+export function isRunning(tournament, today) {
+  return tournament.status === 'concluded'
+    && (tournament.consecutiveMisses ?? 0) < MAX_CONSECUTIVE_MISSES
+    && today <= lastDay(tournament);
+}
+
+// Started, and no longer worth a place in search results: noindex and out of the sitemap.
+export function isExpired(tournament, today) {
+  if (tournament.status !== 'concluded') return false;
+  if ((tournament.consecutiveMisses ?? 0) >= MAX_CONSECUTIVE_MISSES) return true;
+  const d = new Date(`${lastDay(tournament)}T00:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + INDEX_GRACE_DAYS);
+  return today > d.toISOString().slice(0, 10);
+}

@@ -89,5 +89,14 @@ class LinkFeatured(unittest.TestCase):
         self.assertEqual(s.build_output(archive), [])
 
 
+class MergedSections(unittest.TestCase):
+    def test_a_started_group_keeps_its_merge(self):
+        archive = [{"id": "1", "slug": "a", "status": "concluded", "sections": 2, "mergedName": "A (U10, U12)"},
+                   {"id": "2", "slug": "b", "status": "concluded", "mergedInto": "a"}]
+        s.mark_merged_sections(archive)
+        self.assertEqual(archive[1]["mergedInto"], "a")
+        self.assertEqual(archive[0]["sections"], 2)
+
+
 if __name__ == "__main__":
     unittest.main()

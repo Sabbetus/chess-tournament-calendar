@@ -8,7 +8,8 @@ import { featuredData } from '../../lib/featured.ts';
 import metaData from '../../../public/data/meta.json';
 import { retentionCutoff, isRetained } from '../../lib/retention.js';
 import { getTranslations } from '../../i18n/index.ts';
-import { isDelisted } from '../../lib/tournamentStatus.js';
+import { isDelisted, isExpired, isRunning } from '../../lib/tournamentStatus.js';
+import { tournamentTitle } from '../../lib/tournamentTitle.ts';
 import { durationDays, formatDateRange, formatShortRange, formatDuration } from '../../lib/dates.ts';
 import { slugifyLocation, CONTINENT_SLUGS } from '../../lib/locationSlug.ts';
 import { getContinent } from '../../lib/continents.ts';
@@ -86,10 +87,13 @@ function playersTrend(tournament: any): number | null {
 // trend are pre-aggregated across every section by the scraper.
 const trend = rawTournament.sections ? (rawTournament.mergedTrend ?? null) : playersTrend(t);
 const mapQuery = encodeURIComponent(`${t.city}, ${t.country}`);
-const isConcluded = t.status === 'concluded';
+const dataDate = metaData.lastUpdated.slice(0, 10);
+const isRunningNow = isRunning(t, dataDate);
+const isConcluded = t.status === 'concluded' && !isRunningNow;
 const delisted = isDelisted(t);
-// Neither kind of page should be indexed or described as a live event.
-const inactive = isConcluded || delisted;
+// Neither kind of page should be indexed or described as a live event. A
+// tournament under way, or only just over, still is (see tournamentStatus.js).
+const inactive = isExpired(t, dataDate) || delisted;
 
 const gcalUrl = (() => {
   const fmt = (d: string) => d.replace(/-/g, '');
@@ -107,13 +111,9 @@ const gcalUrl = (() => {
 })();
 
 const base = import.meta.env.BASE_URL;
-const titleSuffix = ' — Chess Tournament Calendar';
-const titleName = t.name.length > 69 - titleSuffix.length
-  ? t.name.slice(0, 69 - titleSuffix.length - 1).trimEnd() + '…'
-  : t.name;
-const pageTitle = `${titleName}${titleSuffix}`;
 const tcLabel = t.timeControl === 'Rapid' ? tr.filter_rapid : tr.filter_classical;
 const tcClass = t.timeControl === 'Rapid' ? 'badge-rapid' : 'badge-classical';
+const pageTitle = tournamentTitle(t, t.country, tr.date_locale);
 const pageDesc = `${t.name}: ${dateRange}, ${t.city ? t.city + ', ' : ''}${t.country}. ${tcLabel} ${tr.meta_chess_tournament} ${tr.meta_tail}.`;
 const currentPath = `tournament/${t.slug}`;
 const regUrl = t.registrationUrl || t.websiteUrl || undefined;
@@ -196,6 +196,10 @@ const eventSchema = {
 
   {delisted && (
     <div class="concluded-notice">{tr.delisted_notice}</div>
+  )}
+
+  {isRunningNow && (
+    <div class="concluded-notice">{tr.running_notice}</div>
   )}
 
   {isConcluded && (

@@ -2,6 +2,7 @@
 // Fails the deploy if something structural broke, instead of publishing it.
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { isExpired, isRunning } from '../src/lib/tournamentStatus.js';
 
 const dist = process.argv[2] || 'dist';
 const read = (p) => readFileSync(join(dist, p), 'utf8');
@@ -35,14 +36,22 @@ for (const t of sample) {
 }
 check(true, `${sample.length} sampled live tournaments exist in all ${LANGS.length} locales`);
 
-// Concluded tournaments that still have a page must be noindex and out of the sitemap.
+const dataDate = json('public/data/meta.json').lastUpdated.slice(0, 10);
+
+// Finished tournaments that still have a page must be noindex and out of the sitemap.
 const sitemap = readdirSync(dist).filter((f) => /^sitemap-\d+\.xml$/.test(f)).map((f) => read(f)).join('\n');
-const concluded = archive.filter((t) => t.status === 'concluded' && existsSync(join(dist, 'tournament', t.slug, 'index.html')));
+const concluded = archive.filter((t) => isExpired(t, dataDate) && !t.mergedInto && existsSync(join(dist, 'tournament', t.slug, 'index.html')));
 const concludedSample = concluded.filter((_, i) => i % Math.max(1, Math.floor(concluded.length / 40)) === 0);
 check(concludedSample.length > 0, `found ${concluded.length} concluded pages to sample`);
 for (const t of concludedSample) {
   check(/<meta name="robots" content="noindex/.test(read(`tournament/${t.slug}/index.html`)), `concluded ${t.slug} is noindex`);
   if (inSitemap(sitemap, t.slug)) check(false, `concluded ${t.slug} is in the sitemap`);
+}
+
+// Tournaments being played right now stay indexable and in the sitemap.
+const running = archive.filter((t) => isRunning(t, dataDate) && !t.mergedInto);
+for (const t of running.filter((_, i) => i % Math.max(1, Math.floor(running.length / 10)) === 0)) {
+  check(!/content="noindex/.test(read(`tournament/${t.slug}/index.html`)) && inSitemap(sitemap, t.slug), `running ${t.slug} is indexable and in the sitemap`);
 }
 
 // Live tournaments are indexable and appear in the sitemap.

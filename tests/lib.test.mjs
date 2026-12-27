@@ -55,3 +55,29 @@ test('country summary reads as a sentence in every language', () => {
     assert.match(countrySummary(l, 'X', 0, 1), /X/);
   }
 });
+
+import { isExpired, isRunning, INDEX_GRACE_DAYS } from '../src/lib/tournamentStatus.js';
+import { tournamentTitle } from '../src/lib/tournamentTitle.ts';
+
+test('a started tournament stays searchable until a few days after its last day', () => {
+  const t = { status: 'concluded', startDate: '2026-12-26', endDate: '2026-12-30', consecutiveMisses: 0 };
+  assert.equal(INDEX_GRACE_DAYS, 3);
+  assert.equal(isRunning(t, '2026-12-30'), true);
+  assert.equal(isRunning(t, '2026-12-31'), false);
+  assert.equal(isExpired(t, '2027-01-02'), false);
+  assert.equal(isExpired(t, '2027-01-03'), true);
+  assert.equal(isExpired({ ...t, status: 'upcoming' }, '2027-02-01'), false);
+  // An impossible end date counts as a one-day event; a cancelled one never runs.
+  assert.equal(isRunning({ ...t, endDate: '2026-10-05' }, '2026-12-27'), false);
+  assert.equal(isRunning({ ...t, consecutiveMisses: 9 }, '2026-12-27'), false);
+  assert.equal(isExpired({ ...t, consecutiveMisses: 9 }, '2026-12-27'), true);
+});
+
+test('tournament titles carry place and dates, and never cut the name', () => {
+  const t = (name, city, startDate, endDate) => ({ name, city, startDate, endDate });
+  assert.equal(tournamentTitle(t('Midtjylland Open 2027', 'Herning', '2027-03-20', '2027-03-23'), 'Denmark', 'en-GB'), 'Midtjylland Open 2027 – Herning, Denmark, 20–23 Mar 2027');
+  assert.equal(tournamentTitle(t('Reykjavik Open 2027', 'Reykjavik', '2027-03-17', '2027-03-17'), 'Iceland', 'en-GB'), 'Reykjavik Open 2027 – Iceland, 17 Mar 2027');
+  assert.equal(tournamentTitle(t('SSS - Laax 2027', 'Hotel Laaxerhof, Via Murschetg 35, 7032 Laax', '2027-06-14', '2027-06-20'), 'Switzerland', 'en-GB'), 'SSS - Laax 2027 – Switzerland, 14–20 Jun 2027');
+  const long = 'x'.repeat(50);
+  assert.ok(tournamentTitle(t(long, 'Oslo', '2027-01-01', '2027-01-01'), 'Norway', 'en-GB').startsWith(long + ' – '));
+});
