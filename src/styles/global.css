@@ -886,6 +886,12 @@ main {
   flex: 0 0 100px;
   width: 100px;
 }
+/* Phones, on the festival's page (the only one with a Rounds card): the margin
+   fills the rest of the Dates row, so Duration moves down next to Rounds. 290px
+   is just over the widest Dates card (280px, Portuguese). */
+@media (max-width: 640px) {
+  .fact-grid:has(.fact-card-rounds) .fact-card:first-child { margin-right: calc(100% - 290px); }
+}
 
 .fact-label {
   font-size: 0.62rem;
