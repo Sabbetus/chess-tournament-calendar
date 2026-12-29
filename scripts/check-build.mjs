@@ -4,6 +4,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { monthPages, goneMonths } from '../src/lib/countryMonths.js';
 import { statesWithPages, stateSlug, indianState } from '../src/lib/indiaStates.js';
+import { localLanguage, indexedLanguages } from '../src/lib/localLanguage.js';
 import { isExpired, isRunning } from '../src/lib/tournamentStatus.js';
 
 const dist = process.argv[2] || 'dist';
@@ -77,13 +78,21 @@ for (const t of sample.slice(0, 10)) {
   check(!/content="noindex/.test(read(`tournament/${t.slug}/index.html`)), `live ${t.slug} is not noindex`);
 }
 
-// Search engines are pointed at the English tournament pages only.
-const badCanonical = sample.filter((t) => LANGS.some((l) => {
+// Search engines get a tournament page in English and in its country's language,
+// linked as translations; any other language names the English one as canonical.
+const byLocal = Object.groupBy(live, (t) => localLanguage(t.countryCode) ?? 'none');
+const canonSample = Object.values(byLocal).flatMap((ts) => ts.slice(0, 6));
+const badCanonical = canonSample.filter((t) => LANGS.some((l) => {
   const html = read(`${l}tournament/${t.slug}/index.html`);
-  return !html.includes(`<link rel="canonical" href="https://chesstournamentcalendar.com/tournament/${encodeURI(t.slug)}/"`) || html.includes('hreflang="');
+  const langs = indexedLanguages(t.countryCode);
+  const own = langs.includes(l.slice(0, 2) || 'en');
+  const url = (p) => `https://chesstournamentcalendar.com/${p}tournament/${encodeURI(t.slug)}/`;
+  const alternates = [...html.matchAll(/hreflang="(\w\w)"/g)].map((m) => m[1]);
+  return !html.includes(`<link rel="canonical" href="${url(own ? l : '')}"`)
+    || alternates.join() !== (own && langs.length > 1 ? langs.join() : '')
+    || sitemap.includes(`.com/${l}tournament/${encodeURIComponent(t.slug)}/<`) !== own;
 }));
-check(badCanonical.length === 0, `tournament pages are canonical in English${badCanonical.length ? ': not ' + badCanonical[0].slug : ''}`);
-check(!/\.com\/(es|pt|de|cs|fi)\/tournament\//.test(sitemap), 'no translated tournament pages in the sitemap');
+check(Object.keys(byLocal).length === 6 && badCanonical.length === 0, `tournament pages are offered in English and the local language${badCanonical.length ? ': not ' + badCanonical[0].slug : ''}`);
 for (const l of LANGS) {
   const home = read(`${l}index.html`);
   const prefix = l ? `/${l}` : '/';

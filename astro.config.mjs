@@ -3,6 +3,7 @@ import sitemap from '@astrojs/sitemap';
 import { readFileSync } from 'node:fs';
 import { retentionCutoff, isRetained, englishRetention } from './src/lib/retention.js';
 import { statesWithPages, stateSlug } from './src/lib/indiaStates.js';
+import { localLanguage } from './src/lib/localLanguage.js';
 import { monthPages, goneMonths } from './src/lib/countryMonths.js';
 import { isDelisted, isExpired } from './src/lib/tournamentStatus.js';
 
@@ -110,6 +111,7 @@ const monthRedirects = Object.fromEntries(
       .map((prefix) => [`${prefix}/country/${key}`, `${prefix}/country/${country}/`]))
 );
 
+const countryBySlug = new Map([...archive, ...fideArchive, ...featured].map((t) => [t.slug, t.countryCode]));
 const statePaths = new Set(statesWithPages(archive).map((s) => `india/${stateSlug(s)}`));
 
 export default defineConfig({
@@ -130,9 +132,10 @@ export default defineConfig({
         if (month) return liveMonths.get(month[1]) === true || statePaths.has(month[1]);
         const m = page.match(/\/tournament\/([^/]+)\/?$/);
         if (!m) return true;
-        // Translated tournament pages name the English one as canonical.
-        if (!page.startsWith('https://chesstournamentcalendar.com/tournament/')) return false;
         const slug = decodeURIComponent(m[1]);
+        // Translated tournament pages only in the local language (localLanguage.js).
+        const lang = page.match(/\.com\/(\w\w)\/tournament\//)?.[1];
+        if (lang && localLanguage(countryBySlug.get(slug)) !== lang) return false;
         return !expiredSlugs.has(slug) && !delistedSlugs.has(slug) && !mergedSlugs.has(slug);
       },
       serialize: (item) => {

@@ -74,9 +74,10 @@ past ones redirect to) are in `src/lib/countryMonths.js`; both routes render
 `src/components/CountryMonthPage.astro`. `submit_indexnow.py` mirrors the
 indexable rule.
 
-**Tournament pages are canonical in English.** The translated ones stay for
-visitors but are out of the sitemap and have no hreflang (`englishCanonical` in
-`Base.astro`). Home, country, continent and month pages are indexed per language.
+**Tournament pages are indexed in English plus the language of their country**
+(`src/lib/localLanguage.js`, mirrored in `submit_indexnow.py`). Other
+translations stay for visitors, name the English page as canonical and are out
+of the sitemap. Home, country, continent and month pages are indexed in all.
 
 **Indian state pages** (`/country/india/maharashtra/`, English only) exist because
 India is the largest audience. The source has no state field: `src/lib/indiaStates.js`

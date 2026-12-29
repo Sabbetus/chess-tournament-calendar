@@ -149,3 +149,12 @@ test('title year covers both years at the end of the year', () => {
   assert.equal(titleYear('2026-12-29T00:00:00Z'), '2026/2027');
   assert.equal(titleYear('2027-01-01T00:00:00Z'), '2027');
 });
+
+import { indexedLanguages } from '../src/lib/localLanguage.js';
+
+test('a tournament is indexed in English and the language of its country', () => {
+  assert.deepEqual(indexedLanguages('AT'), ['en', 'de']);
+  assert.deepEqual(indexedLanguages('MX'), ['en', 'es']);
+  assert.deepEqual(indexedLanguages('IN'), ['en']);
+  assert.deepEqual(indexedLanguages(null), ['en']);
+});

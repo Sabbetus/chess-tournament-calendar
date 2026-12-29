@@ -1,4 +1,5 @@
 ---
+import { indexedLanguages } from '../../../lib/localLanguage.js';
 import Base from '../../../layouts/Base.astro';
 import { eventSchema as tournamentEvent, eventKind } from '../../../lib/eventSchema.ts';
 import NcfBanner from '../../../components/NcfBanner.astro';
@@ -168,7 +169,7 @@ const breadcrumbSchema = {
 const eventSchema = { "@context": "https://schema.org", ...tournamentEvent(t, lang, pageDesc) };
 ---
 
-<Base banner="none" title={pageTitle} description={pageDesc} lang={lang} currentPath={currentPath} noindex={inactive} englishCanonical>
+<Base banner="none" title={pageTitle} description={pageDesc} lang={lang} currentPath={currentPath} noindex={inactive} indexedLangs={indexedLanguages(t.countryCode)}>
   {!inactive && <script type="application/ld+json" set:html={JSON.stringify(eventSchema)} />}
   {!inactive && <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />}
 

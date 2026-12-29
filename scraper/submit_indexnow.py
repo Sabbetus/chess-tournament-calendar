@@ -23,6 +23,26 @@ MONTHS = ["january", "february", "march", "april", "may", "june", "july",
           "august", "september", "october", "november", "december"]
 
 
+# Mirrors src/lib/localLanguage.js: a tournament page is offered to search
+# engines in English and in the language of its country.
+LANGUAGE_COUNTRIES = {
+    "es": "ES AR BO CL CO CR CU DO EC GT HN MX NI PA PE PR PY SV UY VE",
+    "pt": "PT BR AO CV MZ",
+    "de": "DE AT CH LI LU",
+    "cs": "CZ SK",
+    "fi": "FI",
+}
+LOCAL_LANGUAGE = {c: lang for lang, codes in LANGUAGE_COUNTRIES.items() for c in codes.split()}
+
+
+def tournament_urls(t):
+    urls = [f"https://{HOST}/tournament/{t['slug']}/"]
+    lang = LOCAL_LANGUAGE.get(t.get("countryCode"))
+    if lang:
+        urls.append(f"https://{HOST}/{lang}/tournament/{t['slug']}/")
+    return urls
+
+
 def slugify_location(name):
     # Mirrors src/lib/locationSlug.ts's slugifyLocation exactly.
     n = unicodedata.normalize("NFD", name)
@@ -116,10 +136,9 @@ def load_slugs():
 
     # Only currently-live (upcoming) tournament pages -- concluded tournaments
     # are intentionally noindex, so they shouldn't be submitted for indexing.
-    slugs = [t["slug"] for t in all_items if t.get("slug")]
-    for slug in slugs:
-        # English only: the translations point to it as canonical.
-        urls.append(f"https://{HOST}/tournament/{slug}/")
+    for t in all_items:
+        if t.get("slug"):
+            urls += tournament_urls(t)
 
     urls += location_urls(all_items)
 

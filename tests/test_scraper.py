@@ -120,5 +120,14 @@ class LinkedTournaments(unittest.TestCase):
         self.assertEqual(u.linked_slugs([text], {"a-1", "41º-open-2", "c-4"}), {"a-1", "41º-open-2"})
 
 
+class IndexNow(unittest.TestCase):
+    def test_language_list_matches_the_site(self):
+        import re, submit_indexnow as i
+        js = (Path(__file__).resolve().parent.parent / "src/lib/localLanguage.js").read_text()
+        self.assertEqual(dict(re.findall(r"^  (\w\w): '([A-Z ]+)',", js, re.M)), i.LANGUAGE_COUNTRIES)
+        self.assertEqual(len(i.tournament_urls({"slug": "a", "countryCode": "AT"})), 2)
+        self.assertEqual(len(i.tournament_urls({"slug": "a", "countryCode": "IN"})), 1)
+
+
 if __name__ == "__main__":
     unittest.main()

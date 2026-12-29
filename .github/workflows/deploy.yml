@@ -157,12 +157,16 @@ jobs:
                 | ($cur[0] // [] | map(.slug))
                 | map(select(. as $s | ($old | index($s)) == null))
                 | .[]')
-            # Trailing slash matches the canonical/sitemap form — submitting the
-            # unslashed URL would hand IndexNow a 301 redirect instead.
-            for s in $NEW; do
-              # English only: the translations point to it as canonical.
-              URLS="$URLS $BASE/tournament/$s/"
-            done
+            # English plus the language of the country (submit_indexnow.py).
+            URLS="$URLS $(NEW="$NEW" python3 -c "
+          import os, sys
+          sys.path.insert(0, 'scraper')
+          from submit_indexnow import load_items, tournament_urls
+          new = set(os.environ['NEW'].split())
+          for t in load_items():
+              if t.get('slug') in new:
+                  print(*tournament_urls(t), sep='\n')
+          ")"
           fi
 
           COUNT=$(printf '%s\n' $URLS | grep -c .)
