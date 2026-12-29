@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { readFileSync } from 'node:fs';
 import { retentionCutoff, isRetained, englishRetention } from './src/lib/retention.js';
+import { statesWithPages, stateSlug } from './src/lib/indiaStates.js';
 import { monthPages, goneMonths } from './src/lib/countryMonths.js';
 import { isDelisted, isExpired } from './src/lib/tournamentStatus.js';
 
@@ -109,6 +110,8 @@ const monthRedirects = Object.fromEntries(
       .map((prefix) => [`${prefix}/country/${key}`, `${prefix}/country/${country}/`]))
 );
 
+const statePaths = new Set(statesWithPages(archive).map((s) => `india/${stateSlug(s)}`));
+
 export default defineConfig({
   site: 'https://chesstournamentcalendar.com',
   base: '/',
@@ -124,7 +127,7 @@ export default defineConfig({
     sitemap({
       filter: (page) => {
         const month = page.match(/\/country\/([^/]+\/[^/]+)\/?$/);
-        if (month) return liveMonths.get(month[1]) === true;
+        if (month) return liveMonths.get(month[1]) === true || statePaths.has(month[1]);
         const m = page.match(/\/tournament\/([^/]+)\/?$/);
         if (!m) return true;
         const slug = decodeURIComponent(m[1]);

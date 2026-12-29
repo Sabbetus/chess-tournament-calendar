@@ -74,6 +74,10 @@ past ones redirect to) are in `src/lib/countryMonths.js`; both routes render
 `src/components/CountryMonthPage.astro`. `submit_indexnow.py` mirrors the
 indexable rule.
 
+**Indian state pages** (`/country/india/maharashtra/`, English only) exist because
+India is the largest audience. The source has no state field: `src/lib/indiaStates.js`
+reads it from the venue text and PIN code, and leaves out what it can't tell.
+
 **Site size**: GitHub Pages allows 1 GB. Finished tournaments keep a page for 30
 days after they end (`src/lib/retention.js`), which holds the build near 850 MB.
 English pages stay 45 days, and those linked from The Chess Herald's articles

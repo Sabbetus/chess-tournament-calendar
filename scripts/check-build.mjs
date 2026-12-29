@@ -3,6 +3,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { monthPages, goneMonths } from '../src/lib/countryMonths.js';
+import { statesWithPages, stateSlug, indianState } from '../src/lib/indiaStates.js';
 import { isExpired, isRunning } from '../src/lib/tournamentStatus.js';
 
 const dist = process.argv[2] || 'dist';
@@ -99,8 +100,20 @@ const linkedFromMonths = new Set([...months.keys()].flatMap((k) => [...read(`cou
 const unlinked = live.filter((t) => t.countryCode && !linkedFromMonths.has(t.slug));
 check(unlinked.length === 0, `every live tournament is linked from a month page${unlinked.length ? `: ${unlinked.length} missing, e.g. ${unlinked[0].slug}` : ''}`);
 
+// Indian state pages: linked from the India page, in the sitemap, and listing
+// exactly their own upcoming tournaments.
+const states = statesWithPages(archive);
+const india = read('country/india/index.html');
+const badStates = states.filter((s) => {
+  const path = `country/india/${stateSlug(s)}/`;
+  const listed = new Set([...read(`${path}index.html`).split('id="tournament-list"')[1].split('id="load-more"')[0].matchAll(/href="\/tournament\/([^"/]+)\//g)].map((m) => decodeURIComponent(m[1])));
+  const own = live.filter((t) => indianState(t) === s);
+  return (own.length > 0 && !india.includes(`href="/${path}"`)) || !sitemap.includes(`.com/${path}<`) || listed.size !== own.length || own.some((t) => !listed.has(t.slug));
+});
+check(states.length > 15 && badStates.length === 0, `${states.length} Indian state pages list their tournaments${badStates.length ? ': wrong ' + badStates.join(', ') : ''}`);
+
 // Internal links end in a slash (otherwise GitHub Pages redirects each one).
-const pages = ['index.html', 'es/index.html', 'fi/index.html', 'country/finland/index.html', `country/${[...months.keys()][0]}/index.html`, 'continent/europe/index.html', 'about/index.html', 'privacy/index.html'];
+const pages = ['index.html', 'es/index.html', 'fi/index.html', 'country/finland/index.html', `country/${[...months.keys()][0]}/index.html`, 'country/india/maharashtra/index.html', 'continent/europe/index.html', 'about/index.html', 'privacy/index.html'];
 for (const p of pages) {
   const bad = [...read(p).matchAll(/href="(\/[^"#?]*)"/g)].map((m) => m[1])
     .filter((h) => !h.endsWith('/') && !/\.[a-z0-9]+$/i.test(h));

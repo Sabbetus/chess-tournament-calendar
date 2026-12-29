@@ -1,0 +1,20 @@
+---
+import { stateSlug } from '../lib/indiaStates.js';
+
+// Links to the Indian state pages: [state, number of upcoming tournaments].
+export interface Props {
+  states: [string, number][];
+  current?: string;
+}
+const { states, current } = Astro.props;
+---
+<nav class="month-links" aria-label="By state">
+  <h2 class="section-label">By state</h2>
+  <div class="country-chip-list">
+    {states.filter(([state, count]) => count > 0 || state === current).map(([state, count]) => (
+      <a href={`/country/india/${stateSlug(state)}/`} class="country-chip" aria-current={state === current ? 'page' : undefined}>
+        {state} <span class="count">({count})</span>
+      </a>
+    ))}
+  </div>
+</nav>

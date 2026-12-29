@@ -1,0 +1,153 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { eventSchema as tournamentEvent } from '../../../lib/eventSchema.ts';
+import TournamentListPage from '../../../components/TournamentListPage.astro';
+import { featuredData } from '../../../lib/featured.ts';
+import tournamentsData from '../../../../public/data/tournaments.json';
+import archiveData from '../../../../public/data/archive.json';
+import fideArchiveData from '../../../../public/data/fide_archive.json';
+import metaData from '../../../../public/data/meta.json';
+import { getTranslations, countryName } from '../../../i18n/index.ts';
+import { getContinent } from '../../../lib/continents.ts';
+import StateChips from '../../../components/StateChips.astro';
+import { statePages, stateCounts } from '../../../lib/liveStates.ts';
+import { stateSlug, STATE_CITIES } from '../../../lib/indiaStates.js';
+import { countrySummary } from '../../../lib/countrySummary.ts';
+import { countryDescription, YEAR } from '../../../lib/pageMeta.ts';
+import { slugifyLocation, CONTINENT_SLUGS } from '../../../lib/locationSlug.ts';
+
+// One Indian state: /country/india/maharashtra/. English only, like the searches
+// it is for. A state keeps its page when it has nothing upcoming.
+export function getStaticPaths() {
+  return statePages.map(([state, items]) => ({ params: { state: stateSlug(state) }, props: { state, items } }));
+}
+const { state, items } = Astro.props as { state: string; items: any[] };
+const lang = 'en';
+const t = getTranslations(lang);
+const JSONLD_CAP = 100;
+const group = { slug: 'india', continentCode: 'AS' };
+const featuredForPage: any[] = [];
+const continentSlug = CONTINENT_SLUGS[group.continentCode];
+const CONTINENT_NAMES: Record<string, string> = {
+  EU: t.continent_EU, AS: t.continent_AS, NA: t.continent_NA,
+  SA: t.continent_SA, AF: t.continent_AF, OC: t.continent_OC,
+};
+const continentName = CONTINENT_NAMES[group.continentCode];
+
+const allForCounts = [...(tournamentsData as any[]), ...(featuredData as any[])];
+const continentCounts: Record<string, number> = {};
+for (const item of allForCounts) {
+  const c = getContinent(item.countryCode || '');
+  if (c !== 'XX') continentCounts[c] = (continentCounts[c] || 0) + 1;
+}
+const continentsSorted = Object.entries(continentCounts)
+  .sort((a, b) => b[1] - a[1])
+  .map(([code, count]) => ({ code, name: CONTINENT_NAMES[code] || code, count }));
+
+const countryCounts: Record<string, number> = {};
+const countryCodes: Record<string, string> = {};
+const countrySlugs: Record<string, string> = {};
+for (const item of allForCounts) {
+  if (item.country && item.countryCode) {
+    countryCounts[item.country] = (countryCounts[item.country] || 0) + 1;
+    countryCodes[item.country] = item.countryCode;
+    countrySlugs[item.country] = slugifyLocation(item.country);
+  }
+}
+const countries = Object.keys(countryCounts)
+  .map((name) => ({ value: name, label: countryName(name, countryCodes[name], lang) }))
+  .sort((a, b) => a.label.localeCompare(b.label, t.date_locale));
+const countryLocalizedMap: Record<string, string> = {};
+for (const { value, label } of countries) countryLocalizedMap[value] = label;
+
+const lastUpdated = new Date(metaData.lastUpdated).toLocaleString(t.date_locale, {
+  day: 'numeric', month: 'short', year: 'numeric',
+  hour: '2-digit', minute: '2-digit', timeZone: 'UTC', timeZoneName: 'short'
+});
+
+const eventSchema = {
+  "@context": "https://schema.org",
+  "@graph": items.slice(0, JSONLD_CAP).map((item: any) => tournamentEvent(item, lang)),
+};
+
+const dataUrl = `${import.meta.env.BASE_URL}data/tournaments-min.json?v=${new Date(metaData.lastUpdated).getTime()}`;
+
+const cities = STATE_CITIES[state as keyof typeof STATE_CITIES];
+const heading = `Chess tournaments in ${state}, India`;
+const pageTitle = `Chess tournaments in ${state} ${YEAR}${cities ? `: ${cities}` : ''}`;
+const rapidCount = items.filter((i) => i.timeControl === 'Rapid').length;
+const summary = countrySummary(lang, state, items.length - rapidCount, rapidCount);
+const pageDesc = countryDescription(lang, state, items);
+const currentPath = `country/india/${stateSlug(state)}`;
+const monthCounts: Record<number, number> = {};
+for (const item of items) {
+  const m = Number(item.startDate.slice(5, 7));
+  monthCounts[m] = (monthCounts[m] || 0) + 1;
+}
+const MONTH_NAMES = Object.fromEntries((t.months as string[]).map((name, i) => [i, name]).slice(1));
+
+const breadcrumbItems: any[] = [
+  { "@type": "ListItem", "position": 1, "name": t.site_title, "item": "https://chesstournamentcalendar.com/" },
+];
+if (continentSlug && continentName) {
+  breadcrumbItems.push({
+    "@type": "ListItem", "position": 2, "name": continentName,
+    "item": `https://chesstournamentcalendar.com/continent/${continentSlug}/`,
+  });
+}
+breadcrumbItems.push({
+  "@type": "ListItem", "position": breadcrumbItems.length + 1, "name": "India",
+  "item": "https://chesstournamentcalendar.com/country/india/",
+});
+breadcrumbItems.push({ "@type": "ListItem", "position": breadcrumbItems.length + 1, "name": state });
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": breadcrumbItems,
+};
+---
+
+<Base banner="none" title={pageTitle} description={pageDesc} lang={lang} currentPath={currentPath} englishOnly>
+  <script type="application/ld+json" set:html={JSON.stringify(eventSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+
+  <nav class="breadcrumb">
+    <a href="/">{t.back_to_calendar}</a>{' · '}<a href={`/continent/${continentSlug}/`}>{continentName}</a>{' · '}<a href="/country/india/">India</a>
+  </nav>
+
+  <h1 class="location-heading month-heading">
+    <img src="/flags/in.png" alt="" width="28" height="21" />
+    {heading}
+  </h1>
+  {summary && <p class="country-summary">{summary}</p>}
+
+  <TournamentListPage
+    listBanner
+    t={t}
+    lang={lang}
+    basePath=""
+    featured={featuredForPage}
+    initialTournaments={items}
+    totalCount={items.length}
+    pageSize={Math.max(items.length, 1)}
+    countries={countries}
+    countryCounts={countryCounts}
+    countrySlugs={countrySlugs}
+    countryLocalizedMap={{}}
+    continentsSorted={continentsSorted}
+    allCount={allForCounts.length}
+    monthCounts={monthCounts}
+    monthNames={MONTH_NAMES}
+    lastUpdated={lastUpdated}
+    dataUrl={dataUrl}
+    renderOnLoad={false}
+    lockedCountry="India"
+    lockedRegion={stateSlug(state)}
+    lockedLabel={state}
+    activeContinentCode="AS"
+    selectedCountryValue="India"
+  >
+    <StateChips slot="after-tabs" states={stateCounts} current={state} />
+  </TournamentListPage>
+</Base>

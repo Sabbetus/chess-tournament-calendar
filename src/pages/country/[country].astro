@@ -1,6 +1,5 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { tournamentCount } from '../../lib/tournamentCount.ts';
 import { eventSchema as tournamentEvent } from '../../lib/eventSchema.ts';
 import TournamentListPage from '../../components/TournamentListPage.astro';
 import { featuredData } from '../../lib/featured.ts';
@@ -9,8 +8,11 @@ import archiveData from '../../../public/data/archive.json';
 import fideArchiveData from '../../../public/data/fide_archive.json';
 import metaData from '../../../public/data/meta.json';
 import { getTranslations } from '../../i18n/index.ts';
+import { placeTitle, countryDescription } from '../../lib/pageMeta.ts';
 import { countrySummary } from '../../lib/countrySummary.ts';
 import { monthsOf } from '../../lib/countryMonths.js';
+import StateChips from '../../components/StateChips.astro';
+import { stateCounts } from '../../lib/liveStates.ts';
 import MonthChips from '../../components/MonthChips.astro';
 import { getContinent } from '../../lib/continents.ts';
 import { getCountryGroups } from '../../lib/locationGroups.ts';
@@ -106,26 +108,8 @@ const eventSchema = {
 const initialTournaments = items.slice(0, PAGE_SIZE);
 const dataUrl = `${import.meta.env.BASE_URL}data/tournaments-min.json?v=${new Date(metaData.lastUpdated).getTime()}`;
 
-const titlePrefix = `${t.location_tournaments_in} `;
-const titleSuffix = ` — ${t.site_title}`;
-const maxNameLen = 69 - titlePrefix.length - titleSuffix.length;
-const titleCountryName = group.displayName.length > maxNameLen
-  ? group.displayName.slice(0, maxNameLen - 1).trimEnd() + '…'
-  : group.displayName;
-const pageTitle = `${titlePrefix}${titleCountryName}${titleSuffix}`;
-// Meta descriptions this short (~95 chars with just the count) were flagged
-// by Bing as too thin — padding out with the soonest real tournament's date
-// adds genuine content instead of filler, and pushes length into the normal
-// 120-160 char range search engines expect.
-const soonestDate = [items[0]?.startDate, ...homeFeatured.map((f: any) => f.startDate)]
-  .filter(Boolean)
-  .sort()[0];
-const soonestFormatted = soonestDate
-  ? new Date(soonestDate + 'T00:00:00').toLocaleDateString(t.date_locale, { day: 'numeric', month: 'short', year: 'numeric' })
-  : null;
-const pageDesc = `${t.location_desc_prefix} ${group.displayName}: ${tournamentCount(items.length + homeFeatured.length, lang)}. ` +
-  (soonestFormatted ? `${t.meta_next_event} ${soonestFormatted}. ` : '') +
-  t.footer_updated;
+const pageTitle = placeTitle(t.location_tournaments_in, group.displayName, lang);
+const pageDesc = countryDescription(lang, group.displayName, [...items, ...homeFeatured]);
 // One plain sentence under the heading with the counts split by time control.
 // Empty (and omitted) when the country has nothing upcoming.
 const pageItems = [...items, ...homeFeatured];
@@ -219,6 +203,9 @@ const breadcrumbSchema = {
     selectedCountryValue={group.englishName}
     monthLinkBase={countryBase}
   >
-    <MonthChips slot="after-tabs" t={t} base={countryBase} months={monthsOf(group.items)} />
+    <div slot="after-tabs">
+      {group.slug === 'india' && <StateChips states={stateCounts} />}
+      <MonthChips t={t} base={countryBase} months={monthsOf(group.items)} />
+    </div>
   </TournamentListPage>
 </Base>

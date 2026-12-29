@@ -127,3 +127,25 @@ test('only a town is used as a town', () => {
   assert.equal(townName('Various'), '');
   assert.equal(townName(null), '');
 });
+
+import { indianState, statesWithPages } from '../src/lib/indiaStates.js';
+import { titleYear } from '../src/lib/titleYear.js';
+
+test('Indian state is read from the venue, then the name and organizer', () => {
+  const at = (city, name = 'Open', organizer = null) => indianState({ countryCode: 'IN', city, name, organizer });
+  assert.equal(at('Kakade Palace Mangal karyalay,Pune'), 'Maharashtra');
+  assert.equal(at('Some Hall, Main Road 560012'), 'Karnataka');
+  assert.equal(at('St Anthonys Delhi Public School, Trichy road'), 'Tamil Nadu');
+  assert.equal(at('Arya Samaj Bhawan Rajinder Nagar, New Delhi'), 'Delhi');
+  assert.equal(at('HCL Tech, Sector 126, Noida', 'Delhi State Chess Tournament'), 'Uttar Pradesh');
+  assert.equal(at('', 'Nagpur District Under-09 Girls'), 'Maharashtra');
+  assert.equal(at('School Hall', 'Open', 'Coimbatore Chess Club'), 'Tamil Nadu');
+  assert.equal(at('https://maps.app.goo.gl/x', 'Prize Money Chess'), null);
+  assert.equal(indianState({ countryCode: 'LK', city: 'Salem', name: 'x' }), null);
+  assert.deepEqual(statesWithPages(Array(8).fill({ countryCode: 'IN', city: 'Pune' }).concat({ countryCode: 'IN', city: 'Goa' })), ['Maharashtra']);
+});
+
+test('title year covers both years at the end of the year', () => {
+  assert.equal(titleYear('2026-12-29T00:00:00Z'), '2026/2027');
+  assert.equal(titleYear('2027-01-01T00:00:00Z'), '2027');
+});

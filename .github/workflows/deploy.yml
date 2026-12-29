@@ -144,6 +144,9 @@ jobs:
           ")
           URLS="$URLS $LOCATION_URLS"
 
+          # Indian state pages, read from the sitemap that was just published.
+          URLS="$URLS $(curl -s --max-time 60 "$BASE/sitemap-0.xml" | grep -oE "$BASE/country/india/[a-z-]+/" | sort -u || true)"
+
           # New tournament slugs = present in current data but not the prior commit.
           if git rev-parse HEAD~1 >/dev/null 2>&1; then
             git show HEAD~1:public/data/tournaments.json > /tmp/prev.json 2>/dev/null || echo '[]' > /tmp/prev.json

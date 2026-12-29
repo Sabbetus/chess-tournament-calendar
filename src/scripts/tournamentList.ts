@@ -31,13 +31,14 @@ interface ListConfig {
   lockedCountry?: string;
   lockedContinent?: string;
   lockedMonth?: string; // '2027-01' on a country's month page
+  lockedRegion?: string; // an Indian state's slug on its own page
   monthLinkBase?: string; // month headings link to the pages under this path
   lockedLabel?: string;
 }
 
 export function initTournamentList(cfg: ListConfig) {
   const PAGE_SIZE = cfg.pageSize;
-  const { basePath, tDays, tDay, tClassical, tRapid, tTrendTooltip, tMonths, dateLocale, tCountries, countrySlugs, lockedCountry, lockedContinent, lockedMonth, monthLinkBase, lockedLabel } = cfg;
+  const { basePath, tDays, tDay, tClassical, tRapid, tTrendTooltip, tMonths, dateLocale, tCountries, countrySlugs, lockedCountry, lockedContinent, lockedMonth, lockedRegion, monthLinkBase, lockedLabel } = cfg;
   const prefix = basePath ? `/${basePath}` : '';
 
   const list = document.getElementById('tournament-list')!;
@@ -198,12 +199,13 @@ export function initTournamentList(cfg: ListConfig) {
       const matchLockedCountry = !lockedCountry || t.country === lockedCountry;
       const matchLockedContinent = !lockedContinent || getContinent(t.countryCode) === lockedContinent;
       const matchLockedMonth = !lockedMonth || t.startDate.startsWith(lockedMonth);
+      const matchLockedRegion = !lockedRegion || t.region === lockedRegion;
       const matchMonth = !month || new Date(t.startDate + 'T00:00:00').getMonth() + 1 === parseInt(month);
       const days = durationDays(t.startDate, t.endDate);
       const matchDuration = !duration || (duration === 'long' ? days >= 7 : days < 7);
       const matchTc = !tc || t.timeControl === tc;
       const matchSearch = !search || `${t.name} ${t.city} ${t.country}`.toLowerCase().includes(search);
-      return matchLockedCountry && matchLockedContinent && matchLockedMonth && matchMonth && matchDuration && matchTc && matchSearch;
+      return matchLockedCountry && matchLockedContinent && matchLockedMonth && matchLockedRegion && matchMonth && matchDuration && matchTc && matchSearch;
     });
 
     result.sort((a: any, b: any) => {

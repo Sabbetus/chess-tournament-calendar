@@ -1,4 +1,5 @@
 import type { APIRoute } from 'astro';
+import { indianState, stateSlug } from '../../lib/indiaStates.js';
 import tournaments from '../../../public/data/tournaments.json';
 
 // Slimmed feed for the client-side list: only the fields the filters, sorting,
@@ -14,6 +15,8 @@ export const GET: APIRoute = () => {
     city: t.city ? t.city.split(',')[0].trim() : t.city,
     country: t.country,
     countryCode: t.countryCode,
+    // Indian tournaments: the state's slug, for the state pages.
+    region: t.countryCode === 'IN' ? stateSlug(indianState(t) ?? '') || undefined : undefined,
     startDate: t.startDate,
     endDate: t.endDate,
     timeControl: t.timeControl,

@@ -7,6 +7,8 @@ import archiveData from '../../../public/data/archive.json';
 import fideArchiveData from '../../../public/data/fide_archive.json';
 import { featuredData } from '../../lib/featured.ts';
 import metaData from '../../../public/data/meta.json';
+import { hasStatePage } from '../../lib/liveStates.ts';
+import { indianState, stateSlug } from '../../lib/indiaStates.js';
 import { liveMonthPages } from '../../lib/liveMonths.ts';
 import { monthSlug, monthLabel } from '../../lib/countryMonths.js';
 import slugRedirects from '../../../public/data/slug_redirects.json';
@@ -133,7 +135,8 @@ const primaryLabel = t.source === 'manual'
   ? tr.visit_website
   : t.source === 'fide-ratings'
     ? (t.organizerUrl ? tr.visit_organizer : tr.more_details_fide)
-    : tr.more_details;
+    // Once play has started, that is what people come for.
+    : t.status === 'concluded' ? tr.pairings_results : tr.more_details;
 
 const CONTINENT_NAMES: Record<string, string> = {
   EU: tr.continent_EU, AS: tr.continent_AS, NA: tr.continent_NA,
@@ -158,11 +161,20 @@ if (t.countryCode) {
     "item": `https://chesstournamentcalendar.com/country/${slugifyLocation(t.country)}/`,
   });
 }
+// Indian tournaments: the state's page, when the venue tells which one.
+const state = indianState(t);
+const stateLink = hasStatePage(state) ? `/country/india/${stateSlug(state!)}/` : null;
+if (stateLink) {
+  breadcrumbItems.push({
+    "@type": "ListItem", "position": breadcrumbItems.length + 1, "name": state,
+    "item": `https://chesstournamentcalendar.com${stateLink}`,
+  });
+}
 // Its country's page for the month it starts in, when there is one (upcoming months only).
 const monthKey = `${slugifyLocation(t.country || '')}/${monthSlug(t.startDate)}`;
 const monthLink = t.countryCode && liveMonthPages.has(monthKey) ? `/country/${monthKey}/` : null;
 const monthName = monthLabel(t.startDate.slice(0, 7), tr.months);
-if (monthLink) {
+if (monthLink && !stateLink) {
   breadcrumbItems.push({
     "@type": "ListItem", "position": breadcrumbItems.length + 1, "name": monthName,
     "item": `https://chesstournamentcalendar.com${monthLink}`,
@@ -186,6 +198,7 @@ const eventSchema = { "@context": "https://schema.org", ...tournamentEvent(t, la
   <nav class="breadcrumb">
     <a href={base}>{tr.back_to_calendar}</a>
     {t.countryCode && <>{' · '}<a href={`${base}country/${slugifyLocation(t.country)}/`}>{t.country}</a></>}
+    {stateLink && <>{' · '}<a href={stateLink}>{state}</a></>}
     {monthLink && <>{' · '}<a href={monthLink}>{monthName}</a></>}
   </nav>
 

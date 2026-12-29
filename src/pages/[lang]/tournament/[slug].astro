@@ -121,7 +121,8 @@ const primaryLabel = t.source === 'manual'
   ? tr.visit_website
   : t.source === 'fide-ratings'
     ? (t.organizerUrl ? tr.visit_organizer : tr.more_details_fide)
-    : tr.more_details;
+    // Once play has started, that is what people come for.
+    : t.status === 'concluded' ? tr.pairings_results : tr.more_details;
 
 const CONTINENT_NAMES: Record<string, string> = {
   EU: tr.continent_EU, AS: tr.continent_AS, NA: tr.continent_NA,
