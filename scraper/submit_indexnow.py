@@ -118,9 +118,8 @@ def load_slugs():
     # are intentionally noindex, so they shouldn't be submitted for indexing.
     slugs = [t["slug"] for t in all_items if t.get("slug")]
     for slug in slugs:
+        # English only: the translations point to it as canonical.
         urls.append(f"https://{HOST}/tournament/{slug}/")
-        for lang in LANGS:
-            urls.append(f"https://{HOST}/{lang}/tournament/{slug}/")
 
     urls += location_urls(all_items)
 

@@ -1,0 +1,32 @@
+---
+// Links from the front page to country pages. The dropdown isn't a link, so
+// without these search engines find no way from here to any country.
+// "top": the busiest ones in a row; "all": every country, folded, below the list.
+export interface Props {
+  t: Record<string, any>;
+  basePath: string;
+  countries: { value: string; label: string }[];
+  counts: Record<string, number>;
+  slugs: Record<string, string>;
+  show: 'top' | 'all';
+}
+const { t, basePath, countries, counts, slugs, show } = Astro.props;
+const TOP = 10;
+const list = show === 'top' ? [...countries].sort((a, b) => counts[b.value] - counts[a.value]).slice(0, TOP) : countries;
+const href = (name: string) => `${basePath ? `/${basePath}` : ''}/country/${slugs[name]}/`;
+---
+{show === 'top' ? (
+  <nav class="month-links" aria-label={t.top_countries}>
+    <h2 class="section-label">{t.top_countries}</h2>
+    <div class="country-chip-list">
+      {list.map((c) => <a href={href(c.value)} class="country-chip">{c.label} <span class="count">({counts[c.value]})</span></a>)}
+    </div>
+  </nav>
+) : (
+  <details class="all-countries">
+    <summary>{t.filter_all_countries} ({list.length})</summary>
+    <div class="country-chip-list">
+      {list.map((c) => <a href={href(c.value)} class="country-chip">{c.label} <span class="count">({counts[c.value]})</span></a>)}
+    </div>
+  </details>
+)}

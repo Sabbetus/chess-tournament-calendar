@@ -130,6 +130,8 @@ export default defineConfig({
         if (month) return liveMonths.get(month[1]) === true || statePaths.has(month[1]);
         const m = page.match(/\/tournament\/([^/]+)\/?$/);
         if (!m) return true;
+        // Translated tournament pages name the English one as canonical.
+        if (!page.startsWith('https://chesstournamentcalendar.com/tournament/')) return false;
         const slug = decodeURIComponent(m[1]);
         return !expiredSlugs.has(slug) && !delistedSlugs.has(slug) && !mergedSlugs.has(slug);
       },

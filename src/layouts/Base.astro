@@ -12,6 +12,10 @@ export interface Props {
   // This page has no translations (an older finished tournament): no redirect
   // to one, no hreflang, and the language links lead to the front pages.
   englishOnly?: boolean;
+  // Tournament pages: search engines get the English page only. The translations
+  // stay for visitors but differ in little more than labels, and Google picked a
+  // language almost at random (a Finnish page for a tournament in India).
+  englishCanonical?: boolean;
   // Festival banner above the header ('inline'), or left out ('none': the
   // tournament pages place it under the map themselves).
   banner?: 'inline' | 'none';
@@ -23,11 +27,13 @@ const {
   currentPath = '',
   noindex = false,
   englishOnly = false,
+  englishCanonical = false,
   banner = 'inline',
 } = Astro.props;
 const t = getTranslations(lang);
 const base = import.meta.env.BASE_URL;
-const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+const canonicalURL = new URL(englishCanonical ? langUrl('en', currentPath) : Astro.url.pathname, Astro.site);
+const hasAlternates = !englishOnly && !englishCanonical;
 const ogImageURL = new URL('og-image.png', Astro.site);
 
 const langLabels: Record<string, string> = {
@@ -51,10 +57,10 @@ const pawnIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"
   <link rel="icon" type="image/png" sizes="96x96" href={`${base}favicon-96x96.png`} />
 
   <!-- hreflang alternates -->
-  {!englishOnly && SUPPORTED_LANGS.map(l => (
+  {hasAlternates && SUPPORTED_LANGS.map(l => (
     <link rel="alternate" hreflang={l} href={`https://chesstournamentcalendar.com${langUrl(l, currentPath)}`} />
   ))}
-  {!englishOnly && <link rel="alternate" hreflang="x-default" href={`https://chesstournamentcalendar.com${currentPath ? `/${currentPath}/` : '/'}`} />}
+  {hasAlternates && <link rel="alternate" hreflang="x-default" href={`https://chesstournamentcalendar.com${currentPath ? `/${currentPath}/` : '/'}`} />}
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />

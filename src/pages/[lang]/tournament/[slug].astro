@@ -168,7 +168,7 @@ const breadcrumbSchema = {
 const eventSchema = { "@context": "https://schema.org", ...tournamentEvent(t, lang, pageDesc) };
 ---
 
-<Base banner="none" title={pageTitle} description={pageDesc} lang={lang} currentPath={currentPath} noindex={inactive}>
+<Base banner="none" title={pageTitle} description={pageDesc} lang={lang} currentPath={currentPath} noindex={inactive} englishCanonical>
   {!inactive && <script type="application/ld+json" set:html={JSON.stringify(eventSchema)} />}
   {!inactive && <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />}
 

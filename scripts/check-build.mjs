@@ -77,6 +77,21 @@ for (const t of sample.slice(0, 10)) {
   check(!/content="noindex/.test(read(`tournament/${t.slug}/index.html`)), `live ${t.slug} is not noindex`);
 }
 
+// Search engines are pointed at the English tournament pages only.
+const badCanonical = sample.filter((t) => LANGS.some((l) => {
+  const html = read(`${l}tournament/${t.slug}/index.html`);
+  return !html.includes(`<link rel="canonical" href="https://chesstournamentcalendar.com/tournament/${encodeURI(t.slug)}/"`) || html.includes('hreflang="');
+}));
+check(badCanonical.length === 0, `tournament pages are canonical in English${badCanonical.length ? ': not ' + badCanonical[0].slug : ''}`);
+check(!/\.com\/(es|pt|de|cs|fi)\/tournament\//.test(sitemap), 'no translated tournament pages in the sitemap');
+for (const l of LANGS) {
+  const home = read(`${l}index.html`);
+  const prefix = l ? `/${l}` : '/';
+  const slugs = [...new Set([...home.matchAll(new RegExp(`href="${prefix}country/([^/"]+)/"`, 'g'))].map((m) => m[1]))];
+  const dead = slugs.filter((s) => !existsSync(join(dist, l, 'country', s, 'index.html')));
+  check(slugs.length > 60 && dead.length === 0, `/${l} links to ${slugs.length} country pages${dead.length ? ', missing ' + dead.join(', ') : ''}`);
+}
+
 // The country page explains how many tournaments are upcoming.
 const finland = read('country/finland/index.html');
 check(/class="country-summary"/.test(finland), 'country page has its summary line');

@@ -1,5 +1,6 @@
 ---
 import { YEAR } from '../../lib/pageMeta.ts';
+import CountryLinks from '../../components/CountryLinks.astro';
 import Base from '../../layouts/Base.astro';
 import { eventSchema as tournamentEvent } from '../../lib/eventSchema.ts';
 import TournamentListPage from '../../components/TournamentListPage.astro';
@@ -105,5 +106,8 @@ const basePath = lang;
     lastUpdated={lastUpdated}
     dataUrl={dataUrl}
     renderOnLoad={true}
-  />
+  >
+    <CountryLinks slot="after-tabs" show="top" t={t} basePath={basePath} countries={countries} counts={countryCounts} slugs={countrySlugs} />
+  </TournamentListPage>
+  <CountryLinks show="all" t={t} basePath={basePath} countries={countries} counts={countryCounts} slugs={countrySlugs} />
 </Base>

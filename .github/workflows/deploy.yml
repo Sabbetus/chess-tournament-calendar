@@ -160,8 +160,8 @@ jobs:
             # Trailing slash matches the canonical/sitemap form — submitting the
             # unslashed URL would hand IndexNow a 301 redirect instead.
             for s in $NEW; do
+              # English only: the translations point to it as canonical.
               URLS="$URLS $BASE/tournament/$s/"
-              for l in $LANGS; do URLS="$URLS $BASE/$l/tournament/$s/"; done
             done
           fi
 

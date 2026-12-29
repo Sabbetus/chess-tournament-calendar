@@ -780,6 +780,12 @@ main {
 .country-chip:hover { border-color: var(--accent); text-decoration: none; }
 .country-chip .count { color: var(--text-muted); }
 
+/* Front page: every country, folded, below the list. */
+.all-countries { margin: 1.5rem 0 0; }
+.all-countries summary { cursor: pointer; font-size: 0.85rem; color: var(--text-muted); padding: 0.4rem 0; }
+.all-countries summary:hover { color: var(--text); }
+.all-countries .country-chip-list { margin: 0.6rem 0 0; gap: 0.35rem; }
+
 /* A country's month pages, under the tabs. On phones one line that scrolls
    sideways, so the list itself isn't pushed down. */
 /* Long headings wrap beside the flag, not under it. */
