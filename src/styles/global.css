@@ -1311,3 +1311,8 @@ footer p a:hover { color: var(--text); }
   .ncf-list-break .ncf-slot { min-height: 252px; }
   .ncf-list-break .ncf-slot:not(.ncf-filled)::before { height: 252px; margin: 0; }
 }
+
+/* ── Phones: one side margin for everything ── */
+@media (max-width: 640px) {
+  .header-inner, main, .footer-inner, .ncf-top { padding-left: 14px; padding-right: 14px; }
+}
