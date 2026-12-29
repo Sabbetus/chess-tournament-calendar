@@ -2,6 +2,7 @@
 import TournamentCard from './TournamentCard.astro';
 import NcfBanner from './NcfBanner.astro';
 import { CONTINENT_SLUGS } from '../lib/locationSlug.ts';
+import { stateSlug } from '../lib/indiaStates.js';
 import { monthSlug } from '../lib/countryMonths.js';
 
 export interface Props {
@@ -33,6 +34,9 @@ export interface Props {
   lockedMonth?: string;
   // An Indian state's slug on its own page (the feed's `region`).
   lockedRegion?: string;
+  // India and its state pages: [state, upcoming tournaments], for a state dropdown
+  // that opens the state's page, like the country one.
+  states?: [string, number][];
   // The country page's own path: month headings link to its month pages.
   monthLinkBase?: string;
   lockedLabel?: string;
@@ -48,7 +52,7 @@ const {
   countries, countryCounts, countrySlugs, countryLocalizedMap,
   continentsSorted, allCount, monthCounts, monthNames, lastUpdated,
   dataUrl, renderOnLoad,
-  lockedCountry, lockedContinent, lockedMonth, lockedRegion, monthLinkBase, lockedLabel,
+  lockedCountry, lockedContinent, lockedMonth, lockedRegion, states, monthLinkBase, lockedLabel,
   activeContinentCode = '', selectedCountryValue = '', listBanner = false,
 } = Astro.props;
 
@@ -92,6 +96,17 @@ const listConfig = {
       ))}
     </select>
   </div>
+  {states && (
+    <div class="filter-group">
+      <label for="f-state">State</label>
+      <select id="f-state">
+        <option value="" selected={!lockedRegion}>All states</option>
+        {[...states].sort((a, b) => a[0].localeCompare(b[0])).map(([state, count]) => (
+          <option value={stateSlug(state)} selected={stateSlug(state) === lockedRegion}>{state} ({count})</option>
+        ))}
+      </select>
+    </div>
+  )}
   <div class="filter-group" hidden={!!lockedMonth}>
     <label for="f-month">{t.filter_month}</label>
     <select id="f-month">

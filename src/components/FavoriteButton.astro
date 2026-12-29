@@ -1,0 +1,33 @@
+---
+// The star on a country or state page. Favorites float to the top of the
+// country and state dropdowns (src/scripts/tournamentList.ts). A state is
+// stored as "india/maharashtra", a country as its slug.
+export interface Props {
+  slug: string;
+  t: Record<string, any>;
+}
+const { slug, t } = Astro.props;
+---
+<button
+  id="favorite-toggle"
+  class="favorite-toggle"
+  data-slug={slug}
+  data-label-add={t.favorite_add}
+  data-label-remove={t.favorite_remove}
+  aria-pressed="false"
+>
+  <span class="star-icon">☆</span><span class="favorite-label">{t.favorite_add}</span>
+</button>
+<script>
+  import { isFavorite, toggleFavorite } from '../scripts/favorites.ts';
+  const btn = document.getElementById('favorite-toggle') as HTMLButtonElement;
+  const slug = btn.dataset.slug!;
+  function render(fav: boolean) {
+    btn.setAttribute('aria-pressed', String(fav));
+    btn.classList.toggle('active', fav);
+    btn.querySelector('.star-icon')!.textContent = fav ? '★' : '☆';
+    btn.querySelector('.favorite-label')!.textContent = fav ? btn.dataset.labelRemove! : btn.dataset.labelAdd!;
+  }
+  render(isFavorite(slug));
+  btn.addEventListener('click', () => render(toggleFavorite(slug)));
+</script>

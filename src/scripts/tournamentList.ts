@@ -55,25 +55,29 @@ export function initTournamentList(cfg: ListConfig) {
   // itself only happens from the country page's own star button -- here we
   // just reflect that state: a "★ " marker on favorited options, floated
   // above the rest (keeping each group's original relative order).
-  function refreshCountryDropdown() {
+  // The state dropdown on the India pages works the same way.
+  const fState = document.getElementById('f-state') as HTMLSelectElement | null;
+  function markFavorites(select: HTMLSelectElement, slugOf: (value: string) => string | undefined) {
     const favs = new Set(getFavorites());
-    const allOption = fCountry.querySelector('option[value=""]') as HTMLOptionElement | null;
-    const options = Array.from(fCountry.querySelectorAll('option[value]:not([value=""])')) as HTMLOptionElement[];
-    const selectedVal = fCountry.value;
+    const allOption = select.querySelector('option[value=""]') as HTMLOptionElement | null;
+    const options = Array.from(select.querySelectorAll('option[value]:not([value=""])')) as HTMLOptionElement[];
+    const selectedVal = select.value;
+    const isFav = (o: HTMLOptionElement) => favs.has(slugOf(o.value) ?? '');
     for (const opt of options) {
       if (opt.dataset.label === undefined) opt.dataset.label = opt.textContent || '';
-      const slug = countrySlugs[opt.value];
-      const isFav = !!slug && favs.has(slug);
-      opt.textContent = (isFav ? '★ ' : '') + opt.dataset.label;
+      opt.textContent = (isFav(opt) ? '★ ' : '') + opt.dataset.label;
     }
-    const favored = options.filter((o) => favs.has(countrySlugs[o.value]));
-    const rest = options.filter((o) => !favs.has(countrySlugs[o.value]));
-    if (allOption) fCountry.appendChild(allOption);
-    for (const o of [...favored, ...rest]) fCountry.appendChild(o);
-    fCountry.value = selectedVal;
+    const original = [...options].sort((a, b) => Number(a.dataset.order ??= String(options.indexOf(a))) - Number(b.dataset.order ??= String(options.indexOf(b))));
+    if (allOption) select.appendChild(allOption);
+    for (const o of [...original.filter(isFav), ...original.filter((o) => !isFav(o))]) select.appendChild(o);
+    select.value = selectedVal;
   }
-  refreshCountryDropdown();
-  window.addEventListener(FAVORITES_CHANGED_EVENT, refreshCountryDropdown);
+  function refreshFavorites() {
+    markFavorites(fCountry, (v) => countrySlugs[v]);
+    if (fState) markFavorites(fState, (v) => `india/${v}`);
+  }
+  refreshFavorites();
+  window.addEventListener(FAVORITES_CHANGED_EVENT, refreshFavorites);
 
   const fMonth = document.getElementById('f-month')!;
   const fDurationEl = document.getElementById('f-duration');
@@ -409,6 +413,9 @@ export function initTournamentList(cfg: ListConfig) {
   fCountry?.addEventListener('change', () => {
     const val = (fCountry as HTMLSelectElement).value;
     window.location.href = val ? `${prefix}/country/${countrySlugs[val]}/` : `${prefix}/`;
+  });
+  fState?.addEventListener('change', () => {
+    window.location.href = `${prefix}/country/india/${fState.value ? `${fState.value}/` : ''}`;
   });
   fMonth?.addEventListener('change', () => whenReady(renderFromScratch));
   let searchDebounce: ReturnType<typeof setTimeout> | undefined;

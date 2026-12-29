@@ -199,6 +199,11 @@ main {
   gap: 0.2rem;
   min-width: 130px;
 }
+/* The India pages have one dropdown more: keep them all on one desktop row. */
+@media (min-width: 901px) {
+  .filters:has(#f-state) #f-country, .filters:has(#f-state) #f-state { max-width: 175px; }
+  .filters:has(#f-state) #f-search { width: 140px; }
+}
 /* Mobile-only sort control (desktop uses sortable column headers) */
 .sort-mobile { display: none; }
 .filter-group label {

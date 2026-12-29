@@ -9,6 +9,7 @@ import fideArchiveData from '../../../../public/data/fide_archive.json';
 import metaData from '../../../../public/data/meta.json';
 import { getTranslations, countryName } from '../../../i18n/index.ts';
 import { getContinent } from '../../../lib/continents.ts';
+import FavoriteButton from '../../../components/FavoriteButton.astro';
 import StateChips from '../../../components/StateChips.astro';
 import { statePages, stateCounts } from '../../../lib/liveStates.ts';
 import { stateSlug, STATE_CITIES } from '../../../lib/indiaStates.js';
@@ -118,7 +119,7 @@ const breadcrumbSchema = {
 
   <h1 class="location-heading month-heading">
     <img src="/flags/in.png" alt="" width="28" height="21" />
-    {heading}
+    <span>{heading} <FavoriteButton slug={`india/${stateSlug(state)}`} t={t} /></span>
   </h1>
   {summary && <p class="country-summary">{summary}</p>}
 
@@ -144,6 +145,7 @@ const breadcrumbSchema = {
     renderOnLoad={false}
     lockedCountry="India"
     lockedRegion={stateSlug(state)}
+    states={stateCounts}
     lockedLabel={state}
     activeContinentCode="AS"
     selectedCountryValue="India"
