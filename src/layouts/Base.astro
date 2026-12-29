@@ -92,11 +92,11 @@ const pawnIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"
        language for. A saved preference (set here, or by clicking the
        language switcher) always wins over the page they happened to land
        on; only first-ever visits fall back to browser-language detection.
-       Detection never sends anyone to English: English is also the answer
-       when the browser says nothing useful, and search engine crawlers look
-       like English browsers, so it used to hide every translated page from
-       them. Nothing is saved in that case either, or the guess would become
-       a preference and redirect the next visit. -->
+       Detection sends people to English in one case: they came from another
+       site (a search engine, usually) and their browser lists English. Google
+       often shows, say, our Finnish page to someone in India. Crawlers come
+       without a referrer, so they still get every translation. English is
+       never saved, or the guess would become a preference. -->
   <script define:vars={{ currentPath, lang, englishOnly }}>
     (function() {
       if (englishOnly) return;
@@ -120,7 +120,12 @@ const pawnIconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"
         if (code === 'en') break;
         if (map[code]) { detected = map[code]; break; }
       }
-      if (detected === 'en') return;
+      if (detected === 'en') {
+        var fromOutside = document.referrer && document.referrer.indexOf(location.origin + '/') !== 0;
+        var readsEnglish = langs.some(function(l) { return l.split('-')[0].toLowerCase() === 'en'; });
+        if (lang !== 'en' && fromOutside && readsEnglish) window.location.replace(pathFor('en') + location.search + location.hash);
+        return;
+      }
       localStorage.setItem('ctc-lang', detected);
       if (detected !== lang) window.location.replace(pathFor(detected) + location.search + location.hash);
     })();
