@@ -10,7 +10,6 @@ import metaData from '../../../../public/data/meta.json';
 import { getTranslations, countryName } from '../../../i18n/index.ts';
 import { getContinent } from '../../../lib/continents.ts';
 import FavoriteButton from '../../../components/FavoriteButton.astro';
-import StateChips from '../../../components/StateChips.astro';
 import { statePages, stateCounts } from '../../../lib/liveStates.ts';
 import { stateSlug, STATE_CITIES } from '../../../lib/indiaStates.js';
 import { countrySummary } from '../../../lib/countrySummary.ts';
@@ -150,6 +149,8 @@ const breadcrumbSchema = {
     activeContinentCode="AS"
     selectedCountryValue="India"
   >
-    <StateChips slot="after-tabs" states={stateCounts} current={state} />
+    <div slot="after-tabs" class="month-links">
+      <a href="/country/india/" class="country-chip">← All tournaments in India <span class="count">({countryCounts['India'] ?? 0})</span></a>
+    </div>
   </TournamentListPage>
 </Base>
