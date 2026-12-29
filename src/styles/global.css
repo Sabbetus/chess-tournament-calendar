@@ -1314,5 +1314,5 @@ footer p a:hover { color: var(--text); }
 
 /* ── Phones: one side margin for everything ── */
 @media (max-width: 640px) {
-  .header-inner, main, .footer-inner, .ncf-top { padding-left: 14px; padding-right: 14px; }
+  .header-inner, main, .footer-inner, .ncf-top { padding-left: 15px; padding-right: 15px; }
 }
